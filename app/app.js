@@ -768,7 +768,7 @@
   }
 
   function montrerNavigation(ecran) {
-    const lecture = !ecran || /^\/(lecon|documents)\//.test(ecran.cle);
+    const lecture = !ecran || /^\/documents\//.test(ecran.cle);
     navigationBas.hidden = lecture;
     document.body.classList.toggle("avec-navigation", !lecture);
     for (const lien of navigationBas.querySelectorAll("[data-onglet]")) {
@@ -861,6 +861,7 @@
   }
 
   zoneOnglets.addEventListener("focusin", montrerOnglets);
+  navigationBas.addEventListener("focusin", montrerOnglets);
 
   function reposerBarre() {
     barre.classList.remove("barre--flottante", "barre--onglets", "barre--onglets-rangees");
