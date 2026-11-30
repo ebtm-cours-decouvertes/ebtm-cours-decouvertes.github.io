@@ -70,6 +70,7 @@ const PAIRES = [
   ["passage noté « À vivre »", "encre", "note-vivre", 4.5],
   ["passage noté « Pour prier »", "encre", "note-prier", 4.5],
   ["passage noté « Ça m’encourage »", "encre", "note-encourage", 4.5],
+  ["passage noté « À retenir »", "encre", "note-retenir", 4.5],
   // « Retirer » sous une ligne de « Mes notes » (texte à la couleur du fond, sur le rouge), et
   // « OK » de la fenêtre d'une note (violet sur la carte).
   ["bouton « Retirer »", "fond", "danger", 4.5],
@@ -91,6 +92,9 @@ const PAIRES = [
   ["pastille « Ça m’encourage » sur page", "point-encourage", "fond", 3],
   ["pastille « Ça m’encourage » choix enfoncé", "point-encourage", "fond", 3],
   ["pastille « Ça m’encourage » sur passage", "point-encourage", "note-encourage", 3],
+  ["pastille « À retenir » sur page", "point-retenir", "fond", 3],
+  ["pastille « À retenir » choix enfoncé", "point-retenir", "fond", 3],
+  ["pastille « À retenir » sur passage", "point-retenir", "note-retenir", 3],
   // Le petit message du bas : couleurs du texte et du fond inversées.
   ["message du bas", "fond", "encre", 4.5],
   // Design « Épure » (26 novembre 2026) : bouton principal, filet épais, leçon en cours,

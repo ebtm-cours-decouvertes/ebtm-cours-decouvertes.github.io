@@ -849,6 +849,13 @@
   let derniereY = 0;
   let course = 0;
 
+  let defilementDuLecteur = false;
+  const gesteDuLecteur = () => {
+    defilementDuLecteur = true;
+  };
+  for (const type of ["touchstart", "wheel", "keydown", "pointerdown"])
+    window.addEventListener(type, gesteDuLecteur, { passive: true, capture: true });
+
   function montrerOnglets() {
     barre.classList.remove("barre--onglets-rangees");
   }
@@ -866,6 +873,7 @@
   function reposerBarre() {
     barre.classList.remove("barre--flottante", "barre--onglets", "barre--onglets-rangees");
     ongletsRangeables = false;
+    defilementDuLecteur = false;
     derniereY = 0;
     course = 0;
     lectureEnCours = null;
@@ -939,6 +947,10 @@
     const delta = y - derniereY;
     derniereY = y;
     if (delta === 0) return;
+    if (!defilementDuLecteur) {
+      course = 0;
+      return;
+    }
     if (y <= 0) {
       course = 0;
       montrerOnglets();
@@ -1921,6 +1933,7 @@
     { cle: "vivre", nom: "À vivre", ecrire: true, invite: "Ce que je veux changer…" },
     { cle: "prier", nom: "Pour prier", ecrire: true, invite: "Ma prière…" },
     { cle: "encourage", nom: "Ça m’encourage", ecrire: false, invite: "Pourquoi ce passage m’encourage…" },
+    { cle: "retenir", nom: "À retenir", ecrire: false, invite: "Pourquoi je veux le retenir…" },
   ];
   const etiquetteDe = (cle) => ETIQUETTES.find((e) => e.cle === cle) || ETIQUETTES[1];
 

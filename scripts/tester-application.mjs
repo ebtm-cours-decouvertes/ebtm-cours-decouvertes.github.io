@@ -716,9 +716,15 @@ test("2 · Navigation et transitions", "« Cours » depuis un autre onglet ramè
   await aller(page, "/");
   await toucher(page, 'a.ligne-lecon[href="#/lecon/3"]');
   await repos(page);
-  await page.evaluate(() => window.scrollTo(0, 1200));
-  await pause(300);
-  await page.evaluate(() => window.scrollBy(0, -40)); // la barre du bas revient
+  // Une vraie lecture (molette) : les barres se rangent, puis reviennent à la remontée.
+  await page.mouse.move(180, 400);
+  for (let i = 0; i < 30; i++) {
+    await page.mouse.wheel(0, 40);
+    await pause(20);
+  }
+  await pause(900);
+  t.verifier(await page.evaluate(() => document.getElementById("barre").classList.contains("barre--onglets-rangees")), "en lisant vers le bas, les barres ne se rangent pas");
+  await page.mouse.wheel(0, -40);
   await pause(900);
   const lue = await page.evaluate(() => window.scrollY);
   await toucher(page, '#navigation [data-onglet="/notes"]');
@@ -728,8 +734,15 @@ test("2 · Navigation et transitions", "« Cours » depuis un autre onglet ramè
   const apres = await page.evaluate(() => ({ adresse: location.hash, y: window.scrollY }));
   t.verifier(apres.adresse.startsWith("#/lecon/3"), `depuis Notes, « Cours » mène à ${apres.adresse} au lieu de la leçon 3`);
   t.verifier(Math.abs(apres.y - lue) < 80, `la leçon ne reprend pas à sa place (${Math.round(lue)} px avant, ${Math.round(apres.y)} px après)`);
-  await page.evaluate(() => window.scrollBy(0, -40));
-  await pause(900);
+  // La page replacée par le navigateur n'est pas une lecture : les barres restent affichées
+  // (demande de Sébastien, 30 novembre 2026). Safari la replace après l'affichage de la leçon,
+  // Chrome avant : on fait ici ce que fait Safari, un déplacement sans geste du lecteur.
+  await page.evaluate(() => window.scrollBy(0, 300));
+  await pause(600);
+  t.verifier(
+    await page.evaluate(() => !document.getElementById("barre").classList.contains("barre--onglets-rangees") && document.getElementById("navigation").getBoundingClientRect().bottom <= window.innerHeight),
+    "de retour dans la leçon, les barres arrivent rangées"
+  );
   await toucher(page, '#navigation [data-onglet="/"]');
   await controlerSante(t, page, "Cours dans la leçon");
   t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", "dans la leçon, « Cours » ne ramène pas à la liste");
@@ -1484,10 +1497,10 @@ test("4 · Notes", "confirmations en deux temps : le focus va à « Annuler », 
   await controlerSante(t, page, "confirmations annulées");
 });
 
-test("4 · Notes", "les cinq types, puis l'onglet Notes et « Voir dans la leçon »", async (t) => {
+test("4 · Notes", "les six types, puis l'onglet Notes et « Voir dans la leçon »", async (t) => {
   const page = await t.page();
   await aller(page, "/lecon/1");
-  const passages = [["geôlier", "comprends"], ["responsables", "question"], ["importante", "vivre"], ["jugement", "prier"], ["délivré", "encourage"]];
+  const passages = [["geôlier", "comprends"], ["responsables", "question"], ["importante", "vivre"], ["jugement", "prier"], ["délivré", "encourage"], ["sauvetage", "retenir"]];
   for (const [mot, type] of passages) {
     const r = await noter(page, mot, type);
     if (!t.verifier(!r.erreur, r.erreur)) continue;
@@ -1500,7 +1513,7 @@ test("4 · Notes", "les cinq types, puis l'onglet Notes et « Voir dans la leço
   const notes = await notesEnregistrees(page);
   t.verifier(notes.length === passages.length, `${notes.length} note(s) enregistrée(s) pour ${passages.length} passages notés`);
   t.verifier((await page.locator("mark.note-passage").count()) === passages.length, `${await page.locator("mark.note-passage").count()} passage(s) coloré(s) pour ${passages.length} notes`);
-  await controlerSante(t, page, "cinq notes posées");
+  await controlerSante(t, page, "six notes posées");
 
   // Un passage déjà noté : la sélection rouvre la note, elle n'en crée pas une deuxième.
   await selectionner(page, "geôlier");
@@ -1514,7 +1527,8 @@ test("4 · Notes", "les cinq types, puis l'onglet Notes et « Voir dans la leço
   for (const m of [...r.cibles, ...r.debordements, ...r.soulignes, ...r.roses]) t.defaut(`onglet Notes : ${m}`);
   await toucher(page, 'a.ligne-lecon[href="#/notes/1"]');
   await controlerSante(t, page, "notes de la leçon 1");
-  t.verifier((await page.locator("a.ligne-lecon--dossier").count()) === 5, `${await page.locator("a.ligne-lecon--dossier").count()} dossier(s) affiché(s) pour cinq types de note`);
+  t.verifier((await page.locator("a.ligne-lecon--dossier").count()) === 6, `${await page.locator("a.ligne-lecon--dossier").count()} dossier(s) affiché(s) pour six types de note`);
+  t.verifier((await page.locator('a.ligne-lecon--dossier[href="#/notes/1/retenir"]').count()) === 1, "pas de dossier « À retenir » dans l'onglet Notes");
   await toucher(page, 'a.ligne-lecon--dossier[href="#/notes/1/question"]');
   await controlerSante(t, page, "dossier « Ma question »");
   if (!t.verifier((await page.locator(".ligne-note").count()) === 1, "le dossier « Ma question » ne montre pas sa note")) return;
