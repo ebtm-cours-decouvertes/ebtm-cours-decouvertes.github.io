@@ -709,6 +709,37 @@ test("2 · Navigation et transitions", "barre du bas : les quatre onglets et le 
   t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", `depuis Plus, le retour mène à ${await page.evaluate(() => location.hash)} au lieu de l'accueil`);
 });
 
+test("2 · Navigation et transitions", "« Cours » depuis un autre onglet ramène à la leçon lue, puis à la liste", async (t) => {
+  // Demandé par Sébastien le 30 novembre 2026 : depuis Notes, « Cours » ramenait à la liste.
+  // Témoin vérifié à l'écriture : sur le code d'avant, ce test échoue au premier contrôle.
+  const page = await t.page();
+  await aller(page, "/");
+  await toucher(page, 'a.ligne-lecon[href="#/lecon/3"]');
+  await repos(page);
+  await page.evaluate(() => window.scrollTo(0, 1200));
+  await pause(300);
+  await page.evaluate(() => window.scrollBy(0, -40)); // la barre du bas revient
+  await pause(900);
+  const lue = await page.evaluate(() => window.scrollY);
+  await toucher(page, '#navigation [data-onglet="/notes"]');
+  await controlerSante(t, page, "Notes depuis une leçon");
+  await toucher(page, '#navigation [data-onglet="/"]');
+  await controlerSante(t, page, "Cours depuis Notes");
+  const apres = await page.evaluate(() => ({ adresse: location.hash, y: window.scrollY }));
+  t.verifier(apres.adresse.startsWith("#/lecon/3"), `depuis Notes, « Cours » mène à ${apres.adresse} au lieu de la leçon 3`);
+  t.verifier(Math.abs(apres.y - lue) < 80, `la leçon ne reprend pas à sa place (${Math.round(lue)} px avant, ${Math.round(apres.y)} px après)`);
+  await page.evaluate(() => window.scrollBy(0, -40));
+  await pause(900);
+  await toucher(page, '#navigation [data-onglet="/"]');
+  await controlerSante(t, page, "Cours dans la leçon");
+  t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", "dans la leçon, « Cours » ne ramène pas à la liste");
+  await toucher(page, '#navigation [data-onglet="/notes"]');
+  await controlerSante(t, page, "Notes depuis la liste");
+  await toucher(page, '#navigation [data-onglet="/"]');
+  await controlerSante(t, page, "Cours depuis Notes, sans leçon ouverte");
+  t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", "sans leçon ouverte, « Cours » ne mène pas à la liste");
+});
+
 test("2 · Navigation et transitions", "ouvrir une leçon, changer d'onglet, revenir à sa place", async (t) => {
   const page = await t.page({ hauteur: 600 });
   await aller(page, "/");

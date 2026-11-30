@@ -3318,6 +3318,18 @@
   });
 
   let changementDOnglet = false;
+
+  function remonterDansLeCours() {
+    for (let rang = rangCourant - 1; rang >= 0; rang--) {
+      const ecran = situer(pile[rang] || "/");
+      if (ecran.onglet !== "/") continue;
+      if (ecran.cle === "/") return false;
+      history.go(rang - rangCourant);
+      return true;
+    }
+    return false;
+  }
+
   function allerVersOnglet(chemin) {
     const cible = situer(chemin);
     if (!ecranCourant) return;
@@ -3328,6 +3340,7 @@
     changementDOnglet = true;
 
     montrerNavigation(cible);
+    if (cible.cle === "/" && ecranCourant.onglet !== "/" && remonterDansLeCours()) return;
     if (remonterVers(cible.cle)) return;
     if (ecranCourant.onglet === "/" || cible.cle === "/") {
       location.hash = `#${chemin}`;
