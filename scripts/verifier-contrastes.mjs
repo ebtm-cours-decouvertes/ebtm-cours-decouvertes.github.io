@@ -37,6 +37,8 @@ const PAIRES = [
   ["texte courant", "encre", "fond", 4.5],
   ["texte courant sur carte", "encre", "carte", 4.5],
   ["texte adouci", "texte-doux", "fond", 4.5],
+  // Le contour des lettres de « Cours », en tête de l'accueil : grand texte, 3 pour 1.
+  ["contour de « Cours » sur l’accueil", "contour-titre", "fond", 3],
   ["texte adouci sur carte", "texte-doux", "carte", 4.5],
   ["titres et liens", "violet", "fond", 4.5],
   ["titres et liens sur carte", "violet", "carte", 4.5],

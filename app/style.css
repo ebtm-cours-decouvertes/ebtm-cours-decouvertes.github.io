@@ -27,9 +27,10 @@
   --violet: #6e1a6e;
   --magenta: #b0175f;
 
-  --logo-degrade: radial-gradient(110% 70% at 105% 105%, #d40775, transparent 62%),
-    radial-gradient(90% 60% at -10% -5%, #4f1352, transparent 70%),
-    linear-gradient(165deg, #6e1c70, #982898 60%, #b3157f);
+  --filigrane: linear-gradient(165deg, #6e1c70, #b3157f);
+  --filigrane-opacite: 0.22;
+
+  --contour-titre: #111111;
   --encre: #111111;
   --texte-doux: #666666;
   --fond: #ffffff;
@@ -124,6 +125,10 @@
   --violet: #d9a6e6;
   --magenta: #f28db8;
   --encre: #f2eef3;
+
+  --filigrane: linear-gradient(165deg, #d9a6e6, #f28db8);
+  --filigrane-opacite: 0.1;
+  --contour-titre: #8f8794;
   --texte-doux: #a79faa;
   --fond: #141114;
   --carte: #1d181e;
@@ -579,54 +584,49 @@ main h1:focus {
 }
 
 .accueil-tete {
-  --logo-rond: clamp(44px, 16vw, 64px);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-top: 2.25rem;
+  container-type: inline-size;
+  position: relative;
+  overflow: hidden;
+  margin: 0 -1.5rem;
+  padding: 3.25rem 1.5rem 0;
 }
 
-.logo-rond {
-  flex: none;
-  width: var(--logo-rond);
-  height: var(--logo-rond);
-  border: 1px solid var(--encre);
-  border-radius: 50%;
-  background: var(--logo-degrade);
-  display: grid;
-  place-items: center;
-}
-
-.logo-rond__dessin {
-  width: 82%;
+.accueil-tete__filigrane {
+  position: absolute;
+  top: 6px;
+  right: -10.5cqi;
+  width: 88.7cqi;
   aspect-ratio: 500 / 265;
-  background: var(--sur-bouton);
+  background: var(--filigrane);
+  opacity: var(--filigrane-opacite);
   -webkit-mask: center / contain no-repeat;
   mask: center / contain no-repeat;
 }
 
 .titre-accueil {
+  position: relative;
+  font-size: calc(100cqi / 3.86);
+  font-weight: 800;
+  font-stretch: 75%;
 
-  font-size: min(3rem, 14vw, calc((100vw - 4rem - var(--logo-rond)) / 5.6));
-  line-height: 0.98;
-  letter-spacing: -0.04em;
+  font-variation-settings: "opsz" 96;
+  line-height: 0.9;
+  letter-spacing: -0.03em;
 }
 
-.titre-accueil__petit,
-.titre-accueil__grand {
+.titre-accueil__contour,
+.titre-accueil__plein {
   display: block;
 }
 
-.titre-accueil__petit {
-  font-size: 0.42em;
-  font-weight: 700;
-  line-height: 1.15;
-  letter-spacing: -0.01em;
+.titre-accueil__contour {
+  font-size: 0.766em;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--contour-titre);
 }
 
-.titre-accueil__grand {
-  font-weight: 800;
+.titre-accueil__plein {
+  margin-top: -0.12em;
 }
 
 .titre-page {

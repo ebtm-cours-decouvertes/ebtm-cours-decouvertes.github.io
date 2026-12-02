@@ -757,8 +757,12 @@ test("2 · Navigation et transitions", "ouvrir une leçon, changer d'onglet, rev
   const page = await t.page({ hauteur: 600 });
   await aller(page, "/");
   await page.evaluate(() => window.scrollTo(0, 260));
-  const avant = await page.evaluate(() => window.scrollY);
+  // La position de départ se lit au moment où l'on quitte la liste : pour toucher la leçon 9,
+  // « toucher » fait défiler la page s'il le faut (depuis le grand titre du 2 décembre 2026, elle
+  // est hors de l'écran à 260 px) ; lue avant, elle donnait un faux écart.
+  await page.evaluate(() => addEventListener("click", () => (window.__departListe = window.scrollY), { capture: true, once: true }));
   await toucher(page, 'a.ligne-lecon[href="#/lecon/9"]');
+  const avant = await page.evaluate(() => window.__departListe);
   await controlerSante(t, page, "ouverture de la leçon 9");
   t.verifier((await page.evaluate(() => location.hash)) === "#/lecon/9", "toucher la leçon 9 ne l'ouvre pas");
   t.verifier((await page.evaluate(() => window.scrollY)) < 5, "la leçon ne s'ouvre pas en haut de page");

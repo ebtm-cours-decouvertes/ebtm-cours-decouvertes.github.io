@@ -626,9 +626,9 @@
 
   function teteAccueil() {
     return html`<div class="accueil-tete">
-          <h1 class="titre-accueil"><span class="titre-accueil__petit">Cours</span> <span class="titre-accueil__grand">Découvertes</span></h1>
-          <span class="logo-rond" role="img" aria-label="EBTM"><span class="logo-rond__dessin"
-            style="-webkit-mask-image: url('${sourceLogoSilhouette()}'); mask-image: url('${sourceLogoSilhouette()}')"></span></span>
+          <span class="accueil-tete__filigrane" aria-hidden="true"
+            style="-webkit-mask-image: url('${sourceLogoSilhouette()}'); mask-image: url('${sourceLogoSilhouette()}')"></span>
+          <h1 class="titre-accueil"><span class="titre-accueil__contour">Cours</span> <span class="titre-accueil__plein">Découvertes</span></h1>
         </div>`;
   }
 
