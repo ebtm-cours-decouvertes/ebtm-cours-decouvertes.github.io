@@ -345,6 +345,8 @@ html:has(main.ecran--entre) .barre--onglets {
 
 .bouton-retour {
   flex: none;
+
+  max-width: calc(100% + 0.5rem);
   display: inline-flex;
   align-items: center;
   gap: 0.2rem;
@@ -359,8 +361,20 @@ html:has(main.ecran--entre) .barre--onglets {
 }
 
 .bouton-retour .icone {
+  flex: none;
   width: 1.25rem;
   height: 1.25rem;
+}
+
+#zone-navigation {
+  min-width: 0;
+}
+
+.bouton-retour__nom {
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
 }
 
 @media (hover: hover) {

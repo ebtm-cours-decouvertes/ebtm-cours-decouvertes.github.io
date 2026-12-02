@@ -485,12 +485,17 @@
 
   const lienRetour = (cle, nom, { retour = false } = {}) =>
     `<a class="bouton-retour" href="#${cle}" ${retour ? "data-retour" : ""}>${icone(TRACES.chevronGauche, 20, 2)}<span
-      class="visuellement-cache">Retour à </span>${nom}</a>`;
+      class="visuellement-cache">Retour à </span><span class="bouton-retour__nom">${nom}</span></a>`;
   const RETOUR = lienRetour("/", "Leçons");
   const RETOUR_EGLISE = lienRetour("/eglise", "L’église");
+
   const nomEcranNotes = (cle) => {
-    const lecon = cle.match(/^\/notes\/(\d+)/);
-    return lecon ? `Leçon ${lecon[1]}` : "Notes";
+    const [, numero, type] = cle.match(/^\/notes\/(\d+)(?:\/([^/]+))?/) || [];
+    const etiquette = type && ETIQUETTES.find((e) => e.cle === type);
+    if (etiquette) return etiquette.nom;
+    const lecon = numero && index && index.lecons.find((l) => l.numero === Number(numero));
+    if (lecon) return echapper(lecon.titre);
+    return numero ? `Leçon ${numero}` : "Notes";
   };
   const retourNotes = (cle) => lienRetour(cle, nomEcranNotes(cle), { retour: true });
 
