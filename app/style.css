@@ -1110,13 +1110,38 @@ a[href^="#/"] {
   word-break: break-all;
 }
 
-.orientation__bouton {
-  margin-bottom: 0.5rem;
+.installation {
+  max-width: 30rem;
+  margin: 0 auto;
 }
 
-.orientation__etapes {
-  margin-bottom: 1rem;
-  text-align: left;
+.installation__texte {
+  margin: 1.25rem 0 1.5rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.installation .etapes-pastilles {
+  margin: 0 0 1rem;
+}
+
+.installation__icone {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.installation__icone img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1px solid var(--bord);
+}
+
+.installation__icone figcaption {
+  font-size: 0.95rem;
 }
 
 .lecture {
@@ -2226,7 +2251,8 @@ body.avec-navigation .annonce {
   margin-top: 1.5rem;
 }
 
-.notes-aide__etapes {
+.notes-aide__etapes,
+.etapes-pastilles {
   counter-reset: etape;
   list-style: none;
   margin: 0.9rem 0 0;
@@ -2235,7 +2261,8 @@ body.avec-navigation .annonce {
   line-height: 1.55;
 }
 
-.notes-aide__etapes li {
+.notes-aide__etapes li,
+.etapes-pastilles li {
   counter-increment: etape;
   position: relative;
   margin: 0.6rem 0;
@@ -2243,6 +2270,7 @@ body.avec-navigation .annonce {
 }
 
 .notes-aide__etapes li::before,
+.etapes-pastilles li::before,
 .notes-aide__repere {
   display: inline-grid;
   place-items: center;
@@ -2255,7 +2283,8 @@ body.avec-navigation .annonce {
   font-style: normal;
 }
 
-.notes-aide__etapes li::before {
+.notes-aide__etapes li::before,
+.etapes-pastilles li::before {
   content: counter(etape);
   position: absolute;
   left: 0;

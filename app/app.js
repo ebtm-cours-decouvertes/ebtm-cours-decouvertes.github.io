@@ -577,10 +577,16 @@
     if (location.hash === "#/" || location.hash === "") afficherAccueil();
   });
 
-  window.addEventListener("appinstalled", () => {
+  let installationFaite = false;
+  function noterInstallation() {
     installationDifferee = null;
     refuserInvite();
-  });
+    if (installationFaite) return;
+    installationFaite = true;
+    if (arriveeParQrCode() && (location.hash === "#/" || location.hash === "")) afficherAccueil();
+  }
+
+  window.addEventListener("appinstalled", noterInstallation);
 
   const CLE_ORDINATEUR = "cours-decouvertes-ecran-ordinateur";
 
@@ -618,19 +624,43 @@
     return location.search.includes("installer");
   }
 
+  function teteAccueil() {
+    return html`<div class="accueil-tete">
+          <h1 class="titre-accueil"><span class="titre-accueil__petit">Cours</span> <span class="titre-accueil__grand">Découvertes</span></h1>
+          <span class="logo-rond" role="img" aria-label="EBTM"><span class="logo-rond__dessin"
+            style="-webkit-mask-image: url('${sourceLogoSilhouette()}'); mask-image: url('${sourceLogoSilhouette()}')"></span></span>
+        </div>`;
+  }
+
   function ecranInstallation() {
+
+    if (installationFaite) {
+      return html`
+      <section class="installation">
+        ${teteAccueil()}
+        <p class="installation__texte" role="status">
+          L’application est installée. Elle se trouve sur l’écran d’accueil de votre téléphone,
+          sous le nom « Cours déc. ».
+        </p>
+        <figure class="installation__icone">
+          <img src="icones/icone-maskable-512.png" alt="Icône de l’application : une croix blanche sur un rond violet et rose" width="64" height="64" />
+          <figcaption>Cours déc.</figcaption>
+        </figure>
+      </section>
+    `;
+    }
     const etapes = installationDifferee
-      ? html`<button type="button" class="bouton-principal orientation__bouton" data-invite="installer">Installer</button>`
+      ? html`<button type="button" class="bouton-principal" data-invite="installer">Installer</button>`
       : surIPhone()
-        ? etapesIPhone("invite__etapes orientation__etapes")
-        : html`<ol class="invite__etapes orientation__etapes">
+        ? etapesIPhone("etapes-pastilles")
+        : html`<ol class="etapes-pastilles">
             <li>Ouvrez le menu de votre navigateur.</li>
             <li>Touchez « Installer » ou « Ajouter à l’écran d’accueil ».</li>
           </ol>`;
     return html`
-      <section class="orientation">
-        <h1 class="page-titre">Cours découvertes</h1>
-        <p class="orientation__texte">
+      <section class="installation">
+        ${teteAccueil()}
+        <p class="installation__texte">
           Installez l’application sur votre téléphone : vous l’aurez toujours sur vous, même sans
           connexion, et vos réponses y seront conservées.
         </p>
@@ -718,7 +748,7 @@
     const { outcome } = await installationDifferee.userChoice;
 
     installationDifferee = null;
-    if (outcome === "accepted") refuserInvite();
+    if (outcome === "accepted") noterInstallation();
   });
 
   const CROIX = `<svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"
@@ -988,6 +1018,10 @@
     const sombre = choix === "sombre" || (choix === "systeme" && SOMBRE_SYSTEME.matches);
     if (sombre) document.documentElement.dataset.apparence = "sombre";
     else delete document.documentElement.dataset.apparence;
+
+    const fond = getComputedStyle(document.documentElement).getPropertyValue("--fond").trim();
+    const couleurTheme = document.querySelector('meta[name="theme-color"]');
+    if (couleurTheme && fond) couleurTheme.setAttribute("content", fond);
   }
 
   SOMBRE_SYSTEME.addEventListener("change", () => {
@@ -1247,11 +1281,7 @@
 
     afficherDans(
       html`
-        <div class="accueil-tete">
-          <h1 class="titre-accueil"><span class="titre-accueil__petit">Cours</span> <span class="titre-accueil__grand">Découvertes</span></h1>
-          <span class="logo-rond" role="img" aria-label="EBTM"><span class="logo-rond__dessin"
-            style="-webkit-mask-image: url('${sourceLogoSilhouette()}'); mask-image: url('${sourceLogoSilhouette()}')"></span></span>
-        </div>
+        ${teteAccueil()}
         ${stockageIndisponible ? avertissementStockage() : ""}
         ${inviteInstallation()}
         <ul class="liste-lignes">${lignes}</ul>
