@@ -323,7 +323,7 @@ html:has(main.ecran--entre) .barre--onglets {
   box-shadow: var(--onglets-ombre);
 }
 
-.barre--onglets-rangees #zone-onglets {
+.barre--rangee-mobile.barre--onglets-rangees #zone-onglets {
   transform: translate3d(0, -100%, 0);
 }
 

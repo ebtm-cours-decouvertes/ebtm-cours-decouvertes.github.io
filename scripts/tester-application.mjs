@@ -709,6 +709,43 @@ test("2 · Navigation et transitions", "barre du bas : les quatre onglets et le 
   t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", `depuis Plus, le retour mène à ${await page.evaluate(() => location.hash)} au lieu de l'accueil`);
 });
 
+test("2 · Navigation et transitions", "Versets et Questions : la rangée reste, la barre du bas part en descendant", async (t) => {
+  // Choix de Sébastien le 2 décembre 2026 (vidéo « barres-quatre-options ») : en descendant, la
+  // barre du bas part dans les trois onglets ; la rangée Lecture / Versets / Questions seulement
+  // en lisant.
+  // Écran bas et leçon 4 (les versets les plus longs) : l'onglet Versets doit pouvoir défiler.
+  // Témoin vérifié à l'écriture : il échoue sur « tout affiché » comme sur « tout caché ».
+  const page = await t.page({ hauteur: 480 });
+  await aller(page, "/");
+  await toucher(page, 'a.ligne-lecon[href="#/lecon/4"]');
+  await repos(page);
+  for (const onglet of ["versets", "questions", "lecture"]) {
+    // En haut de page, la rangée revient toujours : l'onglet suivant est touchable.
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await pause(500);
+    await toucher(page, `#onglet-${onglet}`);
+    await repos(page);
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await pause(300);
+    await page.mouse.move(180, 400);
+    for (let i = 0; i < 20; i++) {
+      await page.mouse.wheel(0, 40);
+      await pause(20);
+    }
+    await pause(900);
+    const etat = await page.evaluate(() => ({
+      y: window.scrollY,
+      // La rangée est visible si son bas dépasse celui de l'en-tête (rangée, elle passe dessous).
+      rangeeVisible: document.getElementById("zone-onglets").getBoundingClientRect().bottom > document.querySelector(".entete").getBoundingClientRect().bottom + 20,
+      basVisible: document.getElementById("navigation").getBoundingClientRect().top < window.innerHeight,
+    }));
+    t.verifier(etat.y > 60, `onglet ${onglet} : la page n'a pas défilé (${Math.round(etat.y)} px), test sans valeur`);
+    t.verifier(!etat.basVisible, `onglet ${onglet} : en descendant, la barre du bas reste affichée`);
+    if (onglet === "lecture") t.verifier(!etat.rangeeVisible, "en lisant vers le bas, la rangée ne se range pas");
+    else t.verifier(etat.rangeeVisible, `onglet ${onglet} : en descendant, la rangée se range`);
+  }
+});
+
 test("2 · Navigation et transitions", "« Cours » depuis un autre onglet ramène à la leçon lue, puis à la liste", async (t) => {
   // Demandé par Sébastien le 30 novembre 2026 : depuis Notes, « Cours » ramenait à la liste.
   // Témoin vérifié à l'écriture : sur le code d'avant, ce test échoue au premier contrôle.

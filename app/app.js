@@ -895,9 +895,11 @@
     barre.classList.remove("barre--onglets-rangees");
   }
 
-  function rendreOngletsRangeables() {
-    ongletsRangeables = Boolean(zoneOnglets.querySelector(".onglets"));
-    barre.classList.toggle("barre--onglets", ongletsRangeables);
+  function rendreOngletsRangeables(onglet) {
+    const avecRangee = Boolean(zoneOnglets.querySelector(".onglets"));
+    barre.classList.toggle("barre--onglets", avecRangee);
+    barre.classList.toggle("barre--rangee-mobile", avecRangee && onglet === "lecture");
+    ongletsRangeables = avecRangee;
     derniereY = Math.max(0, window.scrollY);
     course = 0;
   }
@@ -906,7 +908,7 @@
   navigationBas.addEventListener("focusin", montrerOnglets);
 
   function reposerBarre() {
-    barre.classList.remove("barre--flottante", "barre--onglets", "barre--onglets-rangees");
+    barre.classList.remove("barre--flottante", "barre--onglets", "barre--onglets-rangees", "barre--rangee-mobile");
     ongletsRangeables = false;
     defilementDuLecteur = false;
     derniereY = 0;
@@ -1386,7 +1388,7 @@
     brancherQuestions(principal, lecon, suivante);
 
     reprendreLecture(`${numero}/${onglet}`);
-    rendreOngletsRangeables();
+    rendreOngletsRangeables(onglet);
 
     if (noteAMontrer) {
       montrerNoteDansLecon(noteAMontrer);
