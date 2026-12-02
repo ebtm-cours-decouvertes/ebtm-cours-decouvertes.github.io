@@ -2819,9 +2819,9 @@
         </li>`
       )
       .join("");
+
     afficherDans(
       html`
-        <p class="surtitre">Leçon ${lecon.numero}</p>
         <h1 class="titre-sous-page">${echapper(lecon.titre)}</h1>
         ${dossiers ? html`<ul class="liste-lignes">${dossiers}</ul>` : html`<p class="notes-vide">Plus aucune note dans cette leçon.</p>`}
       `,
@@ -2852,9 +2852,9 @@
         </li>`;
       })
       .join("");
+
     afficherDans(
       html`
-        <p class="surtitre">Leçon ${lecon.numero} · ${echapper(lecon.titre)}</p>
         <h1 class="titre-sous-page">${etiquette.nom}</h1>
         ${lignes ? html`<ul class="liste-notes">${lignes}</ul>` : html`<p class="notes-vide">Plus aucune note ici.</p>`}
       `,
