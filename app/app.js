@@ -1288,7 +1288,7 @@
         ${inviteInstallation()}
         <ul class="liste-lignes">${lignes}</ul>
         <ul class="liste-lignes liste-lignes--a-part">
-          <li><a class="ligne-lecon" href="#/a-propos"><span class="ligne-lecon__titre">À propos du cours</span>${CHEVRON}</a></li>
+          <li><a class="ligne-lecon ligne-lecon--fine" href="#/a-propos"><span class="ligne-lecon__titre">À propos du cours</span>${CHEVRON}</a></li>
         </ul>
       `,
       ""

@@ -808,6 +808,14 @@ a[href^="#/"] {
   overflow-wrap: break-word;
 }
 
+.ligne-lecon--icone .ligne-lecon__titre,
+.ligne-lecon--fine .ligne-lecon__titre {
+  font-family: var(--police-titres);
+  font-size: 1.25rem;
+  font-weight: 200;
+  letter-spacing: -0.02em;
+}
+
 .ligne-lecon__etat {
   flex: none;
   color: var(--texte-doux);
