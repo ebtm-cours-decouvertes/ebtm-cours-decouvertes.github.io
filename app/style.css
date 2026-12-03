@@ -124,9 +124,6 @@
   --echelle: 1;
   --ombre: 0 1px 2px rgba(43, 31, 46, 0.06), 0 4px 14px rgba(43, 31, 46, 0.06);
 
-  --barre-filet-flottant: transparent;
-  --barre-ombre-flottante: 0 1px 3px rgba(43, 31, 46, 0.05), 0 6px 20px rgba(43, 31, 46, 0.09);
-
   --onglets-ombre: 0 1px 3px rgba(43, 31, 46, 0.1), 0 6px 18px rgba(43, 31, 46, 0.16);
 
   --onglets-verre-dose: 80%;
@@ -200,8 +197,6 @@
   --note-retenir: #332a5e;
   --point-retenir: #aa9af2;
   --ombre: none;
-  --barre-filet-flottant: var(--bord);
-  --barre-ombre-flottante: none;
   --onglets-ombre: 0 0 0 1px var(--bord);
   --onglets-verre-dose: 80%;
   --onglets-reflet-haut: rgba(255, 255, 255, 0.08);
@@ -292,17 +287,30 @@ button {
   transform: translate3d(0, 0, 0);
 }
 
-.barre--flottante {
-  border-bottom-color: var(--barre-filet-flottant);
-  box-shadow: var(--barre-ombre-flottante);
+.barre--flottante::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--bas-entete, 100%);
+  height: 40px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    var(--fond) 0%,
+    color-mix(in srgb, var(--fond) 85%, transparent) 20%,
+    color-mix(in srgb, var(--fond) 60%, transparent) 45%,
+    color-mix(in srgb, var(--fond) 30%, transparent) 70%,
+    color-mix(in srgb, var(--fond) 10%, transparent) 88%,
+    transparent 100%
+  );
 }
 
 .barre:not(:has(.bouton-retour, .bouton-barre:not([hidden]), .onglets)) {
   visibility: hidden;
 }
 
-.barre--onglets,
-.barre--onglets.barre--flottante {
+.barre--onglets {
   background: transparent;
   border-bottom-color: transparent;
   box-shadow: none;
@@ -316,13 +324,15 @@ button {
 .barre--onglets .entete {
   position: relative;
   z-index: 1;
-
   border-bottom: 1px solid transparent;
 }
 
-.barre--onglets.barre--flottante .entete {
-  border-bottom: 1px solid var(--barre-filet-flottant);
-  box-shadow: var(--barre-ombre-flottante);
+.barre--rangee-mobile.barre--onglets-rangees::before {
+  z-index: 1;
+}
+
+.barre--rangee-mobile.barre--onglets-rangees .onglets::before {
+  box-shadow: none;
 }
 
 .barre--onglets #zone-onglets {
@@ -355,6 +365,7 @@ html:has(main.ecran--entre) .barre--onglets {
 
 .barre--onglets .onglets::before {
   box-shadow: inset 0 1px 0 var(--onglets-reflet-haut), var(--onglets-ombre);
+  transition: box-shadow var(--barre-mouvement) var(--barre-courbe);
 }
 
 .barre--rangee-mobile.barre--onglets-rangees #zone-onglets {

@@ -801,7 +801,14 @@
   }
   window.addEventListener("resize", ajusterHauteurBarre);
 
-  if ("ResizeObserver" in window) new ResizeObserver(ajusterHauteurBarre).observe(barre);
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(ajusterHauteurBarre).observe(barre);
+
+    const entete = barre.querySelector(".entete");
+    new ResizeObserver(() => {
+      barre.style.setProperty("--bas-entete", `${entete.getBoundingClientRect().height}px`);
+    }).observe(entete, { box: "border-box" });
+  }
 
   let retourVersListe = false;
   const ecransGardes = new Map();
