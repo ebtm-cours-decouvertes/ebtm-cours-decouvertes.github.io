@@ -628,17 +628,19 @@ main h1:focus {
 }
 
 .accueil-tete {
+  --tete-haut: 3.25rem;
+  --tete-cote: 1.5rem;
   container-type: inline-size;
   position: relative;
   overflow: hidden;
-  margin: 0 -1.5rem;
-  padding: 3.25rem 1.5rem 0;
+  margin: 0 calc(-1 * var(--tete-cote));
+  padding: var(--tete-haut) var(--tete-cote) 0;
 }
 
 .accueil-tete__filigrane {
   position: absolute;
-  top: 6px;
-  right: -10.5cqi;
+  top: max(calc(var(--tete-haut) - 12.99cqi), 6px);
+  left: calc(var(--tete-cote) + 28.58cqi);
   width: 88.7cqi;
   aspect-ratio: 500 / 265;
   background: var(--filigrane);
@@ -649,6 +651,8 @@ main h1:focus {
 
 .titre-accueil {
   position: relative;
+
+  margin-top: max(0px, calc(12.99cqi + 6px - var(--tete-haut)));
   font-size: calc(100cqi / 3.86);
   font-weight: 800;
   font-stretch: 75%;
