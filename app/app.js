@@ -2758,7 +2758,7 @@
     const corbeille = retirees.length
       ? html`<ul class="liste-lignes liste-lignes--a-part">
           <li>
-            <a class="ligne-lecon ligne-lecon--detail" href="#/notes/supprimees">
+            <a class="ligne-lecon ligne-lecon--detail ligne-lecon--fine" href="#/notes/supprimees">
               <span class="ligne-lecon__titre">Récemment supprimées</span>
               ${CHEVRON}
               <span class="ligne-lecon__detail">${nombreDeNotes(retirees.length)}</span>
