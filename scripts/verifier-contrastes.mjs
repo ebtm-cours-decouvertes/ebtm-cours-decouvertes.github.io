@@ -28,6 +28,19 @@ function luminance(hex) {
   return 0.2126 * canal(r) + 0.7152 * canal(g) + 0.0722 * canal(b);
 }
 
+// Un passage noté qui s'allume (« Voir dans la leçon ») : son fond mêlé de violet, comme le fait
+// color-mix(in srgb, …) dans style.css, à la dose de --note-allume-dose.
+const NOTES = ["comprends", "question", "vivre", "prier", "encourage", "retenir"];
+function melange(fond, teinte, part) {
+  const rvb = (hex) => [0, 2, 4].map((i) => parseInt(hex.replace("#", "").slice(i, i + 2), 16));
+  const [a, b] = [rvb(fond), rvb(teinte)];
+  return "#" + a.map((v, i) => Math.round(v * (1 - part) + b[i] * part).toString(16).padStart(2, "0")).join("");
+}
+for (const table of [clair, sombre]) {
+  const part = parseFloat(table["note-allume-dose"]) / 100;
+  for (const n of NOTES) table[`note-${n}-allume`] = melange(table[`note-${n}`], table.violet, part);
+}
+
 const contraste = (a, b) => {
   const [x, y] = [luminance(a), luminance(b)].sort((p, q) => q - p);
   return (x + 0.05) / (y + 0.05);
@@ -73,6 +86,13 @@ const PAIRES = [
   ["passage noté « Pour prier »", "encre", "note-prier", 4.5],
   ["passage noté « Ça m’encourage »", "encre", "note-encourage", 4.5],
   ["passage noté « À retenir »", "encre", "note-retenir", 4.5],
+  // Le même passage, allumé un instant à l'arrivée par « Voir dans la leçon » (3 décembre 2026).
+  ["passage allumé « Pas compris »", "encre", "note-comprends-allume", 4.5],
+  ["passage allumé « Ma question »", "encre", "note-question-allume", 4.5],
+  ["passage allumé « À vivre »", "encre", "note-vivre-allume", 4.5],
+  ["passage allumé « Pour prier »", "encre", "note-prier-allume", 4.5],
+  ["passage allumé « Ça m’encourage »", "encre", "note-encourage-allume", 4.5],
+  ["passage allumé « À retenir »", "encre", "note-retenir-allume", 4.5],
   // « Retirer » sous une ligne de « Mes notes » (texte à la couleur du fond, sur le rouge), et
   // « OK » de la fenêtre d'une note (violet sur la carte).
   ["bouton « Retirer »", "fond", "danger", 4.5],

@@ -2048,8 +2048,10 @@
     return copie.textContent.length;
   }
 
+  const ENGLOBABLES = new Set(["EM", "STRONG"]);
+
   function envelopper(bloc, debut, fin, note) {
-    const marques = [];
+    const couverts = new Set();
     let cumul = 0;
     for (const noeud of noeudsTexte(bloc)) {
       const d = cumul;
@@ -2063,13 +2065,40 @@
       if (a > 0) morceau = morceau.splitText(a);
 
       if (!morceau.data.trim() && morceau.data.includes("\n")) continue;
+      couverts.add(morceau);
+    }
+
+    const rempli = (element) =>
+      ENGLOBABLES.has(element.tagName) && noeudsTexte(element).every((n) => couverts.has(n));
+    const hauts = [];
+    for (const noeud of couverts) {
+      let haut = noeud;
+      while (haut.parentElement !== bloc && rempli(haut.parentElement)) haut = haut.parentElement;
+      if (!hauts.includes(haut)) hauts.push(haut);
+    }
+
+    const groupes = [];
+    for (const haut of hauts) {
+      let precedent = haut.previousSibling;
+      while (precedent && precedent.nodeName === "BR") precedent = precedent.previousSibling;
+      const dernier = groupes[groupes.length - 1];
+      if (dernier && precedent === dernier[dernier.length - 1]) dernier.push(haut);
+      else groupes.push([haut]);
+    }
+    const marques = groupes.map((groupe) => {
       const marque = document.createElement("mark");
       marque.className = `note-passage note--${note.etiquette}`;
       marque.dataset.note = note.id;
-      morceau.replaceWith(marque);
-      marque.append(morceau);
-      marques.push(marque);
-    }
+      const dernier = groupe[groupe.length - 1];
+      groupe[0].before(marque);
+      for (let n = marque.nextSibling; n; ) {
+        const suivant = n.nextSibling;
+        marque.append(n);
+        if (n === dernier) break;
+        n = suivant;
+      }
+      return marque;
+    });
     if (marques.length) {
       const nom = document.createElement("span");
       nom.className = "visuellement-cache hors-texte";

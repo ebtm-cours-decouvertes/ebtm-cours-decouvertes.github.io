@@ -109,6 +109,8 @@
   --note-retenir: #e3ddfa;
   --point-retenir: #6c56c9;
 
+  --note-allume-dose: 32%;
+
   --echelle: 1;
   --ombre: 0 1px 2px rgba(43, 31, 46, 0.06), 0 4px 14px rgba(43, 31, 46, 0.06);
 
@@ -1926,8 +1928,9 @@ a.bouton-principal--secondaire {
 }
 
 .note-passage {
+  --fond-note: var(--note-question);
   color: inherit;
-  background: var(--note-question);
+  background: var(--fond-note);
   border-radius: 3px;
   padding: 0.05em 0;
   -webkit-box-decoration-break: clone;
@@ -1936,22 +1939,22 @@ a.bouton-principal--secondaire {
 }
 
 .note--comprends {
-  background: var(--note-comprends);
+  --fond-note: var(--note-comprends);
 }
 .note--question {
-  background: var(--note-question);
+  --fond-note: var(--note-question);
 }
 .note--vivre {
-  background: var(--note-vivre);
+  --fond-note: var(--note-vivre);
 }
 .note--prier {
-  background: var(--note-prier);
+  --fond-note: var(--note-prier);
 }
 .note--encourage {
-  background: var(--note-encourage);
+  --fond-note: var(--note-encourage);
 }
 .note--retenir {
-  background: var(--note-retenir);
+  --fond-note: var(--note-retenir);
 }
 
 .note-passage--montre {
@@ -1961,17 +1964,17 @@ a.bouton-principal--secondaire {
 @keyframes note-montree {
   0%,
   55% {
-    box-shadow: 0 0 0 3px var(--violet);
+    background-color: color-mix(in srgb, var(--violet) var(--note-allume-dose), var(--fond-note));
   }
   100% {
-    box-shadow: 0 0 0 3px transparent;
+    background-color: var(--fond-note);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .note-passage--montre {
     animation: none;
-    box-shadow: 0 0 0 3px var(--violet);
+    background-color: color-mix(in srgb, var(--violet) var(--note-allume-dose), var(--fond-note));
   }
 }
 

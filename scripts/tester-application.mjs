@@ -1633,6 +1633,34 @@ test("4 · Notes", "ponctuation : passages avec « ? » et guillemets, notes d'a
   t.verifier((await page.locator(".ligne-note").count()) === 1, "la note avec espace insécable n'apparaît pas dans l'onglet Notes");
 });
 
+// Vidéo de Sébastien, 3 décembre 2026 : un passage qui contient un mot en italique était coloré
+// en trois morceaux, d'où une encoche dans le fond et un cadre coupé au milieu des lignes.
+test("4 · Notes", "un passage qui contient un italique entier se colore d'un seul morceau", async (t) => {
+  const page = await t.page({ mouvement: false });
+  await aller(page, "/lecon/3");
+  const cible = await page.evaluate(() => {
+    for (const bloc of document.querySelectorAll("#panneau-lecture [data-bloc]")) {
+      const em = bloc.querySelector(":scope > em");
+      if (!em) continue;
+      const texte = [...(function* (b) { const m = document.createTreeWalker(b, NodeFilter.SHOW_TEXT); for (let n = m.nextNode(); n; n = m.nextNode()) yield n.data; })(bloc)].join("");
+      const i = texte.indexOf(em.textContent);
+      const debut = texte.lastIndexOf(" ", i - 2) + 1;
+      const fin = texte.indexOf(" ", i + em.textContent.length + 1);
+      if (debut <= 0 || fin < 0) continue;
+      return { bloc: bloc.dataset.bloc, debut, fin, texte: texte.slice(debut, fin) };
+    }
+    return null;
+  });
+  if (!t.verifier(cible, "aucun mot en italique dans la lecture de la leçon 3")) return;
+  const note = { lecon: 3, ...cible, texte: cible.texte.replace(/ /g, " "), etiquette: "retenir", ecrit: "", cree: Date.now() };
+  await page.evaluate(([cle, n]) => localStorage.setItem(cle, JSON.stringify({ notes: { nitalique: n } })), [CLE, note]);
+  await recharger(page);
+  await repos(page);
+  const morceaux = await page.locator('mark.note-passage[data-note="nitalique"]').count();
+  t.verifier(morceaux === 1, `« ${note.texte} » est coloré en ${morceaux} morceaux au lieu d'un seul`);
+  t.verifier((await page.locator('mark.note-passage[data-note="nitalique"] em').count()) === 1, "l'italique n'est pas dans le passage coloré");
+});
+
 const ENREGISTREMENTS_ABIMES = [
   ["texte qui n'est pas du JSON", "{"],
   ["null", "null"],
