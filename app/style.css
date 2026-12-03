@@ -128,6 +128,12 @@
 
   --onglets-ombre: 0 1px 3px rgba(43, 31, 46, 0.1), 0 6px 18px rgba(43, 31, 46, 0.16);
 
+  --onglets-verre-dose: 80%;
+  --onglets-reflet-haut: rgba(255, 255, 255, 0.6);
+
+  --onglets-rayon: 31px;
+  --onglets-rayon-bulle: 28px;
+
   color-scheme: light;
 }
 
@@ -194,6 +200,8 @@
   --barre-filet-flottant: var(--bord);
   --barre-ombre-flottante: none;
   --onglets-ombre: 0 0 0 1px var(--bord);
+  --onglets-verre-dose: 80%;
+  --onglets-reflet-haut: rgba(255, 255, 255, 0.08);
 }
 
 :root[data-apparence="sombre"] .figure {
@@ -343,7 +351,7 @@ html:has(main.ecran--entre) .barre--onglets {
 }
 
 .barre--onglets .onglets::before {
-  box-shadow: var(--onglets-ombre);
+  box-shadow: inset 0 1px 0 var(--onglets-reflet-haut), var(--onglets-ombre);
 }
 
 .barre--rangee-mobile.barre--onglets-rangees #zone-onglets {
@@ -991,20 +999,39 @@ a[href^="#/"] {
   position: absolute;
   inset: var(--onglets-ecart) 1.5rem;
 
-  background: var(--carte);
-  border: 1px solid var(--bord);
-  border-radius: 13px;
+  background:
+    var(--nav-reflet),
+    color-mix(in srgb, var(--carte) var(--onglets-verre-dose), transparent);
+  -webkit-backdrop-filter: blur(10px) saturate(1.8);
+  backdrop-filter: blur(10px) saturate(1.8);
+  border: 1px solid transparent;
+  border-radius: var(--onglets-rayon);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .onglets::before {
+    background: var(--nav-reflet), var(--carte);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .onglets::before {
+    background: var(--nav-reflet), var(--carte);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 .onglet {
   position: relative;
   border: none;
   background: transparent;
-  border-radius: 10px;
+  border-radius: var(--onglets-rayon-bulle);
   margin: 3px;
   padding: calc(0.55rem - 2px) 0.25rem;
   font-weight: 600;
-  font-size: 0.92rem;
+
+  font-size: 0.75rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1040,7 +1067,7 @@ a[href^="#/"] {
 
 .onglets > .bandeau-cadre {
   inset: var(--onglets-ecart) 1.5rem;
-  border-radius: 13px;
+  border-radius: var(--onglets-rayon);
   overflow: hidden;
   isolation: isolate;
 }
@@ -1054,6 +1081,10 @@ a[href^="#/"] {
   box-shadow: inset 0 0 0 1px var(--choix-contour), var(--nav-pastille-ombre);
   translate: var(--bulle-x, 0) 0;
   pointer-events: none;
+}
+
+.onglets .bandeau-bulle {
+  border-radius: var(--onglets-rayon-bulle);
 }
 
 .bandeau-bulle[hidden] {

@@ -57,6 +57,16 @@ for (const table of [clair, sombre]) {
   table["nav-bulle-vue-claire"] = melange(table["nav-verre-sur-texte"], "#ffffff", Math.max(...blancs));
 }
 
+// La rangée Lecture / Versets / Questions est du verre blanc (3 décembre 2026) : elle garde
+// --onglets-verre-dose de --carte, le reste vient du texte flouté dessous (même hypothèse prudente
+// que la barre du bas). La bulle de l'onglet choisi, elle, est pleine (--choix).
+for (const table of [clair, sombre]) {
+  const dose = parseFloat(table["onglets-verre-dose"]) / 100;
+  const texteFloute = melange(table.fond, table.encre, 0.5);
+  table["onglets-verre-sur-page"] = melange(table.fond, table.carte, dose);
+  table["onglets-verre-sur-texte"] = melange(texteFloute, table.carte, dose);
+}
+
 const contraste = (a, b) => {
   const [x, y] = [luminance(a), luminance(b)].sort((p, q) => q - p);
   return (x + 0.05) / (y + 0.05);
@@ -81,6 +91,10 @@ const PAIRES = [
   // La rangée des onglets d'une leçon est sur le fond de la barre du bas (presque blanc), mesuré
   // comme le fond de la page.
   ["compte d’un onglet sur la rangée", "texte-doux", "fond", 4.5],
+  ["libellé d’un onglet, rangée de verre sur la page", "encre", "onglets-verre-sur-page", 4.5],
+  ["libellé d’un onglet, rangée de verre sur du texte", "encre", "onglets-verre-sur-texte", 4.5],
+  ["compte d’un onglet, rangée de verre sur la page", "texte-doux", "onglets-verre-sur-page", 4.5],
+  ["compte d’un onglet, rangée de verre sur du texte", "texte-doux", "onglets-verre-sur-texte", 4.5],
   // Le contour de la bulle du choix actif (mauve pâle, comme la barre du bas) n'est pas mesuré :
   // écart assumé par Sébastien le 26 novembre 2026, voir « --choix » dans style.css.
   ["compte d’un onglet sur bandeau", "texte-doux", "teinte", 4.5],
