@@ -30,7 +30,8 @@
   --filigrane: linear-gradient(165deg, #6e1c70, #b3157f);
   --filigrane-opacite: 0.22;
 
-  --contour-titre: #111111;
+  --contour-titre: #4a4450;
+  --titre-accueil: #4a4450;
   --encre: #111111;
   --texte-doux: #666666;
   --fond: #ffffff;
@@ -46,16 +47,24 @@
   --sur-choix: #6e1a6e;
   --choix-contour: var(--nav-pastille-contour);
 
-  --nav-fond: #ffffff;
+  --nav-fond: #dfcde0;
+  --nav-fond-fin: #eecce3;
   --nav-contour: transparent;
-  --nav-ombre: inset 0 1.5px 0 rgba(255, 255, 255, 0.95), inset 0 -1.5px 0 rgba(255, 255, 255, 0.6),
-    inset 0 0 0 1px rgba(255, 255, 255, 0.5), inset 0 10px 14px -10px rgba(255, 255, 255, 0.9),
-    inset 0 -12px 16px -12px rgba(110, 26, 110, 0.22), 0 0 0 1px rgba(110, 26, 110, 0.1),
-    0 12px 32px rgba(110, 26, 110, 0.2);
 
-  --nav-pastille: rgba(255, 255, 255, 0.72);
+  --nav-verre-dose: 60%;
+  --nav-reflet: linear-gradient(180deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0) 60%);
+  --nav-ombre: inset 0 1px 0.5px rgba(255, 255, 255, 0.95), inset 0 -1px 0.5px rgba(255, 255, 255, 0.43),
+    inset 1px 0 0.5px rgba(255, 255, 255, 0.5), inset -1px 0 0.5px rgba(255, 255, 255, 0.5),
+    inset 0 10px 18px -12px rgba(255, 255, 255, 0.81), 0 0 0 0.5px rgba(110, 26, 110, 0.12),
+    0 10px 30px rgba(110, 26, 110, 0.18);
+
+  --nav-pastille: #ffffff;
   --nav-pastille-contour: rgba(29, 20, 32, 0.08);
   --nav-pastille-ombre: inset 0 1px 0 #ffffff, 0 2px 7px rgba(29, 20, 32, 0.14);
+
+  --nav-bulle: linear-gradient(180deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0.28));
+  --nav-bulle-ombre: inset 0 1px 0 rgba(255, 255, 255, 0.95), inset 0 -1px 1px rgba(255, 255, 255, 0.45),
+    0 0 0 0.5px rgba(255, 255, 255, 0.85), 0 2px 8px rgba(110, 26, 110, 0.12);
 
   --carte-ombre: 0 2px 10px rgba(29, 20, 32, 0.1);
 
@@ -131,6 +140,7 @@
   --filigrane: linear-gradient(165deg, #d9a6e6, #f28db8);
   --filigrane-opacite: 0.1;
   --contour-titre: #8f8794;
+  --titre-accueil: #f2eef3;
   --texte-doux: #a79faa;
   --fond: #141114;
   --carte: #1d181e;
@@ -138,12 +148,23 @@
   --filet-fort: #f2eef3;
   --choix: #2b242e;
   --sur-choix: #e2b5ee;
-  --nav-fond: #211c22;
+
+  --nav-fond: #3b2f3e;
+  --nav-fond-fin: #402a35;
   --nav-contour: transparent;
-  --nav-ombre: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 12px 32px rgba(0, 0, 0, 0.45);
-  --nav-pastille: #2b242e;
+  --nav-verre-dose: 62%;
+  --nav-reflet: linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 60%);
+  --nav-ombre: inset 0 1px 0.5px rgba(255, 255, 255, 0.21), inset 0 -1px 0.5px rgba(255, 255, 255, 0.1),
+    inset 1px 0 0.5px rgba(255, 255, 255, 0.11), inset -1px 0 0.5px rgba(255, 255, 255, 0.11),
+    inset 0 10px 18px -12px rgba(255, 255, 255, 0.19), 0 12px 32px rgba(0, 0, 0, 0.45);
+
+  --nav-pastille: rgba(255, 255, 255, 0.13);
   --nav-pastille-contour: #4a3b4e;
   --nav-pastille-ombre: 0 3px 10px rgba(0, 0, 0, 0.35);
+
+  --nav-bulle: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.05));
+  --nav-bulle-ombre: inset 0 1px 0 rgba(255, 255, 255, 0.3), 0 0 0 0.5px rgba(255, 255, 255, 0.22),
+    0 2px 8px rgba(0, 0, 0, 0.3);
   --nav-icone-active: #e2b5ee;
   --nav-texte: #ede6ef;
   --bord-actif: #7b7280;
@@ -461,8 +482,29 @@ html:has(main.ecran--entre) .barre--onglets {
   padding: 6px;
   border: 1px solid var(--nav-contour);
   border-radius: 38px;
-  background: var(--nav-fond);
+  background: var(--nav-reflet),
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--nav-fond) var(--nav-verre-dose), transparent),
+      color-mix(in srgb, var(--nav-fond-fin) var(--nav-verre-dose), transparent)
+    );
+  -webkit-backdrop-filter: blur(10px) saturate(1.8) brightness(1.04);
+  backdrop-filter: blur(10px) saturate(1.8) brightness(1.04);
   box-shadow: var(--nav-ombre);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .navigation {
+    background: var(--nav-reflet), linear-gradient(90deg, var(--nav-fond), var(--nav-fond-fin));
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .navigation {
+    background: var(--nav-reflet), linear-gradient(90deg, var(--nav-fond), var(--nav-fond-fin));
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
 }
 
 .navigation[hidden] {
@@ -520,8 +562,8 @@ body:has(main textarea:focus, > .barre-notes:not([hidden])) .navigation {
   left: 6px;
   width: calc((100% - 12px - 6px) / 4);
   border-radius: 31px;
-  background: var(--nav-pastille);
-  box-shadow: 0 0 0 1px var(--nav-pastille-contour), var(--nav-pastille-ombre);
+  background: var(--nav-bulle);
+  box-shadow: var(--nav-bulle-ombre);
   translate: calc(var(--onglet, 0) * (100% + 2px)) 0;
   pointer-events: none;
 }
@@ -629,6 +671,7 @@ main h1:focus {
 
 .titre-accueil__plein {
   margin-top: -0.12em;
+  color: var(--titre-accueil);
 }
 
 .titre-page {
@@ -731,20 +774,23 @@ a[href^="#/"] {
 
 .ligne-lecon__numero {
   flex: none;
-  width: 2.5rem;
+  width: 2.75rem;
+  margin-right: 0.25rem;
+  padding-right: 0.5rem;
+  border-right: 1px solid var(--bord);
   color: var(--encre);
   font-family: var(--police-titres);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 300;
   letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums;
 }
 
 .ligne-lecon__numero ~ .ligne-lecon__titre {
   font-family: var(--police-titres);
-  font-size: 1.25rem;
-  font-weight: 600;
-  letter-spacing: -0.015em;
+  font-size: 1.4rem;
+  font-weight: 200;
+  letter-spacing: -0.02em;
 }
 
 .ligne-lecon__titre {
@@ -815,7 +861,7 @@ a[href^="#/"] {
 }
 
 .ligne-lecon__numero ~ .ligne-lecon__detail {
-  padding-left: calc(2.5rem + 0.875rem);
+  padding-left: calc(2.75rem + 0.25rem + 0.875rem);
 }
 
 .ligne-lecon--icone > .icone:first-child ~ .ligne-lecon__detail {
@@ -861,6 +907,9 @@ a[href^="#/"] {
 
 .ligne-lecon--dossier .ligne-lecon__numero {
   width: 1rem;
+  margin-right: 0;
+  padding-right: 0;
+  border-right: 0;
 }
 
 .ligne-lecon--dossier .ligne-lecon__numero ~ .ligne-lecon__detail {

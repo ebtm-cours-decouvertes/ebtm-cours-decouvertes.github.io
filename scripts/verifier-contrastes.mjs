@@ -41,6 +41,22 @@ for (const table of [clair, sombre]) {
   for (const n of NOTES) table[`note-${n}-allume`] = melange(table[`note-${n}`], table.violet, part);
 }
 
+// La barre du bas est du verre teinté (« Liquid Glass teinté du logo », 3 décembre 2026) : elle
+// ne garde que --nav-verre-dose de sa teinte, le reste vient de ce qui passe dessous, flouté.
+// Mesurée sur ses deux dessous possibles : la page seule, et une ligne de texte floutée (prise,
+// au pire, pour moitié encre et moitié fond). Reflet du haut et éclaircissement du flou ignorés,
+// ce qui place la mesure du côté prudent. Puis la bulle, blanc translucide en dégradé : chaque
+// dose de blanc de --nav-bulle, posée sur la barre vue au-dessus du texte.
+for (const table of [clair, sombre]) {
+  const dose = parseFloat(table["nav-verre-dose"]) / 100;
+  const texteFloute = melange(table.fond, table.encre, 0.5);
+  table["nav-verre-sur-page"] = melange(table.fond, table["nav-fond"], dose);
+  table["nav-verre-sur-texte"] = melange(texteFloute, table["nav-fond"], dose);
+  const blancs = [...table["nav-bulle"].matchAll(/rgba\(\s*255,\s*255,\s*255,\s*([\d.]+)\)/g)].map((m) => parseFloat(m[1]));
+  table["nav-bulle-vue-pale"] = melange(table["nav-verre-sur-texte"], "#ffffff", Math.min(...blancs));
+  table["nav-bulle-vue-claire"] = melange(table["nav-verre-sur-texte"], "#ffffff", Math.max(...blancs));
+}
+
 const contraste = (a, b) => {
   const [x, y] = [luminance(a), luminance(b)].sort((p, q) => q - p);
   return (x + 0.05) / (y + 0.05);
@@ -52,6 +68,7 @@ const PAIRES = [
   ["texte adouci", "texte-doux", "fond", 4.5],
   // Le contour des lettres de « Cours », en tête de l'accueil : grand texte, 3 pour 1.
   ["contour de « Cours » sur l’accueil", "contour-titre", "fond", 3],
+  ["« Découvertes » sur l’accueil", "titre-accueil", "fond", 3],
   ["texte adouci sur carte", "texte-doux", "carte", 4.5],
   ["titres et liens", "violet", "fond", 4.5],
   ["titres et liens sur carte", "violet", "carte", 4.5],
@@ -72,7 +89,16 @@ const PAIRES = [
   // La barre du bas est pleine depuis le 27 novembre 2026 : ses libellés et l'icône de l'onglet
   // ouvert se mesurent sur son fond.
   ["libellé de la barre du bas", "nav-texte", "nav-fond", 4.5],
+  ["libellé de la barre du bas, côté magenta", "nav-texte", "nav-fond-fin", 4.5],
   ["icône de l’onglet ouvert", "nav-icone-active", "nav-fond", 3],
+  // Sans flou ou avec la transparence réduite, la barre est pleine : les deux paires ci-dessus.
+  ["libellé de la barre de verre, sur la page", "nav-texte", "nav-verre-sur-page", 4.5],
+  ["libellé de la barre de verre, sur du texte", "nav-texte", "nav-verre-sur-texte", 4.5],
+  ["icône ouverte, barre de verre sur du texte", "nav-icone-active", "nav-verre-sur-texte", 3],
+  ["libellé de l’onglet ouvert, haut de la bulle", "nav-texte", "nav-bulle-vue-claire", 4.5],
+  ["libellé de l’onglet ouvert, bas de la bulle", "nav-texte", "nav-bulle-vue-pale", 4.5],
+  ["icône de l’onglet ouvert, haut de la bulle", "nav-icone-active", "nav-bulle-vue-claire", 3],
+  ["icône de l’onglet ouvert, bas de la bulle", "nav-icone-active", "nav-bulle-vue-pale", 3],
   ["texte rouge sur carte", "danger-texte", "carte", 4.5],
   ["texte rouge sur fond", "danger-texte", "fond", 4.5],
   ["message d’erreur", "erreur-texte", "erreur-fond", 4.5],
