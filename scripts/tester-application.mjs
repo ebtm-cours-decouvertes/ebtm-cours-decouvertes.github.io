@@ -1426,11 +1426,11 @@ test("4 · Notes", "noter et écrire, rouvrir, changer de type, retirer puis ré
 
   // Retirer : confirmation, annulation, puis retrait.
   await page.locator('.feuille--note [data-retirer="demander"]').tap();
-  t.verifier((await page.locator('.feuille--note [data-retirer="confirmer"]').count()) === 1, "« Retirer cette note » ne demande pas de confirmation");
-  await page.locator('.feuille--note [data-retirer="annuler"]').tap();
+  t.verifier((await page.locator('[data-retirer="confirmer"]').count()) === 1, "« Retirer cette note » ne demande pas de confirmation");
+  await page.locator('[data-retirer="annuler"]').tap();
   t.verifier((await page.locator('.feuille--note [data-retirer="demander"]').count()) === 1, "« Annuler » ne revient pas au bouton « Retirer cette note »");
   await page.locator('.feuille--note [data-retirer="demander"]').tap();
-  await page.locator('.feuille--note [data-retirer="confirmer"]').tap();
+  await page.locator('[data-retirer="confirmer"]').tap();
   await page.waitForFunction(() => document.querySelector(".feuille--note").hidden, null, { timeout: 3000 }).catch(() => {});
   await controlerSante(t, page, "note retirée");
   t.verifier((await page.locator("mark.note-passage").count()) === 0, "la note retirée laisse le passage coloré");
@@ -1806,7 +1806,7 @@ test("6 · Sécurité", "du code collé dans une réponse ou une note ne s'exéc
     await toucher(page, ".ligne-note");
     await repos(page);
     await page.locator('.feuille--note [data-retirer="demander"]').tap();
-    await page.locator('.feuille--note [data-retirer="confirmer"]').tap();
+    await page.locator('[data-retirer="confirmer"]').tap();
     await pause(800);
     await aller(page, "/notes/supprimees");
     t.verifier(!(await piege(page)), "le code d'une note retirée s'exécute dans les notes supprimées");

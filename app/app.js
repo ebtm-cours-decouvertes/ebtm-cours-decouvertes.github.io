@@ -284,26 +284,59 @@
 
   const boutonEnDeuxTemps = (nom, libelle) =>
     `<button type="button" class="bouton-principal bouton-danger" data-${nom}="demander">${libelle}</button>`;
-  const questionEnDeuxTemps = (nom, question, oui) =>
-    `<p class="reglage__avertissement">${question}</p>` +
-    '<div class="reglage__confirmation">' +
-    `<button type="button" class="bouton-principal bouton-principal--secondaire" data-${nom}="annuler">Annuler</button>` +
-    `<button type="button" class="bouton-principal bouton-danger" data-${nom}="confirmer">${oui}</button>` +
-    "</div>";
+  const questionEnDeuxTemps = (nom, question, oui) => ({ nom, question, oui });
 
-  function choixEnDeuxTemps(zone, choix, nom, bouton, question) {
-    if (choix === "demander") {
-      zone.innerHTML = question;
-      zone.querySelector(`[data-${nom}="annuler"]`).focus();
-      return false;
-    }
-    if (choix === "annuler") {
-      zone.innerHTML = bouton;
-      zone.querySelector("button").focus();
-      return false;
-    }
-    return true;
+  const fenetreConfirmation = document.createElement("div");
+  fenetreConfirmation.className = "feuille feuille--confirmation";
+  fenetreConfirmation.hidden = true;
+  fenetreConfirmation.setAttribute("role", "alertdialog");
+  fenetreConfirmation.setAttribute("aria-modal", "true");
+  fenetreConfirmation.setAttribute("aria-labelledby", "confirmation-question");
+  fenetreConfirmation.innerHTML =
+    '<div class="feuille__carte"><p class="reglage__avertissement" id="confirmation-question"></p>' +
+    '<div class="reglage__confirmation"></div></div>';
+  document.body.appendChild(fenetreConfirmation);
+
+  let confirmationEnCours = null;
+
+  function demanderConfirmation({ nom, question, oui }, bouton) {
+    if (confirmationEnCours) fermerConfirmation(false, { aussitot: true });
+    const dessous = document.querySelector(".feuille.feuille--ouverte:not(.feuille--confirmation)");
+    fenetreConfirmation.querySelector(".reglage__avertissement").textContent = question;
+    fenetreConfirmation.querySelector(".reglage__confirmation").innerHTML =
+      `<button type="button" class="bouton-principal bouton-principal--secondaire" data-${nom}="annuler">Annuler</button>` +
+      `<button type="button" class="bouton-principal bouton-danger" data-${nom}="confirmer">${oui}</button>`;
+    return new Promise((suite) => {
+      confirmationEnCours = { suite, bouton, dessous, parHistorique: !dessous };
+      if (dessous) dessous.inert = true;
+      else entrerFenetre({ type: "confirmation" });
+      montrerFeuille(fenetreConfirmation);
+      if (!dessous) neutraliserArrierePlan(true);
+      fenetreConfirmation.querySelector(`[data-${nom}="annuler"]`).focus();
+    });
   }
+
+  function fermerConfirmation(reponse, { aussitot = false, parHistorique = false } = {}) {
+    const enCours = confirmationEnCours;
+    if (!enCours) return;
+    confirmationEnCours = null;
+    cacherFeuille(fenetreConfirmation, { aussitot });
+    if (enCours.dessous) enCours.dessous.inert = false;
+    else {
+      neutraliserArrierePlan(false);
+      if (!parHistorique) sortirFenetre();
+    }
+
+    if (!reponse && enCours.bouton && enCours.bouton.isConnected) enCours.bouton.focus({ preventScroll: true });
+    enCours.suite(reponse);
+  }
+
+  fenetreConfirmation.addEventListener("click", (evenement) => {
+    if (evenement.target === fenetreConfirmation) return fermerConfirmation(false);
+    const bouton = evenement.target.closest(".reglage__confirmation button");
+    if (!bouton) return;
+    fermerConfirmation(Object.values(bouton.dataset)[0] === "confirmer");
+  });
 
   const principal = document.getElementById("principal");
 
@@ -1167,17 +1200,19 @@
       rafraichirReglages(racine);
       return true;
     }
-    const effacer = evenement.target.closest("[data-effacer]");
+    const effacer = evenement.target.closest('[data-effacer="demander"]');
     if (!effacer) return false;
     const zone = racine.querySelector('[data-reglage="effacement"]');
-    if (choixEnDeuxTemps(zone, effacer.dataset.effacer, "effacer", BOUTON_EFFACER, CONFIRMATION_EFFACER)) {
+    demanderConfirmation(CONFIRMATION_EFFACER, effacer).then((oui) => {
+      if (!oui) return;
 
       const conserves = { taillePolice: etat.taillePolice, apparence: etat.apparence };
       etat = { ...ETAT_PAR_DEFAUT(), ...conserves };
 
       enregistrerEtat(true);
-      zone.innerHTML = '<p class="reglage__note" role="status">Vos réponses ont été effacées.</p>';
-    }
+      zone.innerHTML = '<p class="reglage__note" role="status" tabindex="-1">Vos réponses ont été effacées.</p>';
+      zone.firstChild.focus({ preventScroll: true });
+    });
     return true;
   }
 
@@ -1891,13 +1926,14 @@
     grande.src = image.src;
     grande.alt = image.alt;
     grande.classList.toggle("loupe__qr", image.classList.contains("partage__qr"));
-    loupe.hidden = false;
+
+    montrerFeuille(loupe, { aussitot: parHistorique });
     neutraliserArrierePlan(true);
     loupe.querySelector(".loupe__fermer").focus();
   }
 
-  function fermerLoupe({ parHistorique = false } = {}) {
-    loupe.hidden = true;
+  function fermerLoupe({ aussitot = false, parHistorique = false } = {}) {
+    cacherFeuille(loupe, { aussitot });
     neutraliserArrierePlan(false);
     if (declencheur) declencheur.focus();
     if (!parHistorique) sortirFenetre();
@@ -2212,17 +2248,28 @@
 
   let choixEnCours = null;
 
+  let minuterieBarre = null;
+  const barreNotesVisible = () => barreNotes.classList.contains("barre-notes--visible");
+
   function montrerBarreNotes(plage) {
+    clearTimeout(minuterieBarre);
     barreNotes.hidden = false;
 
     const passage = plage.getBoundingClientRect();
-    const hautBarre = barreNotes.getBoundingClientRect().top;
+    const trajet = new DOMMatrix(getComputedStyle(barreNotes).transform).m42;
+    const hautBarre = barreNotes.getBoundingClientRect().top - trajet;
+    barreNotes.classList.add("barre-notes--visible");
     if (passage.bottom > hautBarre - 16) window.scrollBy(0, passage.bottom - hautBarre + 32);
   }
 
   function cacherBarreNotes() {
-    barreNotes.hidden = true;
     choixEnCours = null;
+    clearTimeout(minuterieBarre);
+    if (barreNotes.hidden) return;
+    barreNotes.classList.remove("barre-notes--visible");
+    minuterieBarre = setTimeout(() => {
+      if (!barreNotesVisible()) barreNotes.hidden = true;
+    }, dureeFermetureFeuille());
   }
 
   function examinerSelection() {
@@ -2243,7 +2290,7 @@
     const memePassage =
       choixEnCours && choixEnCours.adresse === choix.adresse && choixEnCours.debut === choix.debut && choixEnCours.fin === choix.fin;
     choixEnCours = choix;
-    if (barreNotes.hidden || !memePassage) montrerBarreNotes(choix.plage);
+    if (!barreNotesVisible() || !memePassage) montrerBarreNotes(choix.plage);
   }
 
   autourDesFeuilles = {
@@ -2283,7 +2330,7 @@
   document.addEventListener("selectionchange", () => {
     clearTimeout(attenteSelection);
     if (sourisEnfoncee) {
-      if (!barreNotes.hidden) cacherBarreNotes();
+      if (barreNotesVisible()) cacherBarreNotes();
       return;
     }
     attenteSelection = setTimeout(examinerSelection, auDoigt.matches ? 350 : 120);
@@ -2452,6 +2499,9 @@
     fenetreNote.style.top = `${zoneVisible.offsetTop}px`;
     fenetreNote.style.height = `${zoneVisible.height}px`;
     fenetreNote.style.bottom = "auto";
+
+    const hauteurPage = document.documentElement.clientHeight;
+    fenetreNote.classList.toggle("feuille--clavier", zoneVisible.height * zoneVisible.scale < hauteurPage - 150);
   }
   function suivreZoneVisible(actif) {
     if (!zoneVisible) return;
@@ -2459,7 +2509,10 @@
     zoneVisible[geste]("resize", calerSurZoneVisible);
     zoneVisible[geste]("scroll", calerSurZoneVisible);
     if (actif) calerSurZoneVisible();
-    else fenetreNote.style.top = fenetreNote.style.height = fenetreNote.style.bottom = "";
+    else {
+      fenetreNote.style.top = fenetreNote.style.height = fenetreNote.style.bottom = "";
+      fenetreNote.classList.remove("feuille--clavier");
+    }
   }
 
   let pageFigee = null;
@@ -2646,24 +2699,27 @@
       peindreNotes();
       return;
     }
-    const retrait = evenement.target.closest("[data-retirer]");
+    const retrait = evenement.target.closest('[data-retirer="demander"]');
     if (!retrait) return;
-    if (choixEnDeuxTemps(zoneRetrait, retrait.dataset.retirer, "retirer", BOUTON_RETRAIT, CONFIRMATION_RETRAIT)) {
+    demanderConfirmation(CONFIRMATION_RETRAIT, retrait).then((oui) => {
+      if (!oui || !feuilleOuverte(fenetreNote)) return;
       const id = noteOuverte;
       enregistrerReponseEnAttente();
 
       mettreDeCote(id);
       peindreNotes();
       fermerNote();
-    }
+    });
   });
 
   document.addEventListener("keydown", (evenement) => {
     if (evenement.key !== "Escape") return;
+
+    if (confirmationEnCours) return fermerConfirmation(false);
     if (feuilleOuverte(reglages)) fermerReglages();
-    if (!loupe.hidden) fermerLoupe();
+    if (feuilleOuverte(loupe)) fermerLoupe();
     if (feuilleOuverte(feuille)) fermerVerset();
-    if (!barreNotes.hidden) cacherBarreNotes();
+    if (barreNotesVisible()) cacherBarreNotes();
     if (feuilleOuverte(fenetreNote)) fermerNote();
   });
 
@@ -2720,7 +2776,7 @@
     const aideNotes = () => {
       const barre = ETIQUETTES.map(
         (e) =>
-          `<span class="barre-notes__choix${e.cle === "question" ? " notes-aide__appuye" : ""}">` +
+          `<span class="barre-notes__choix${e.cle === "question" ? " notes-aide__appuye" : ""}" data-etiquette="${e.cle}">` +
           `<span class="pastille pastille--${e.cle}"></span>${e.nom}` +
           `${e.cle === "question" ? '<span class="notes-aide__repere notes-aide__repere--barre">2</span>' : ""}</span>`
       ).join("");
@@ -2788,11 +2844,14 @@
     );
 
   principal.addEventListener("click", (evenement) => {
-    const bouton = evenement.target.closest("[data-vider]");
+    const bouton = evenement.target.closest('[data-vider="demander"]');
     if (!bouton) return;
-    const zone = principal.querySelector("[data-corbeille]");
-    if (!zone) return;
-    if (!choixEnDeuxTemps(zone, bouton.dataset.vider, "vider", BOUTON_VIDER, confirmationVider(notesRetirees().length))) return;
+    demanderConfirmation(confirmationVider(notesRetirees().length), bouton).then((oui) => {
+      if (oui) viderCorbeille();
+    });
+  });
+
+  function viderCorbeille() {
     const retirees = notesRetirees();
     const gardees = retirees.map((n) => [n.id, etat.notes[n.id]]);
     for (const n of retirees) delete etat.notes[n.id];
@@ -2803,7 +2862,7 @@
     }
     annoncer(retirees.length === 1 ? "Note supprimée." : "Notes supprimées.");
     rafraichirNotes();
-  });
+  }
 
   async function afficherSupprimees() {
     const liste = await chargerIndex();
@@ -3316,6 +3375,8 @@
   function fermerFenetreActive({ memeEcran = false } = {}) {
     const fenetre = fenetreActive;
     fenetreActive = null;
+
+    fermerConfirmation(false, { aussitot: true, parHistorique: true });
     if (!fenetre) return;
     const options = { aussitot: true, parHistorique: true };
     if (fenetre.type === "note") fermerNote({ ...options, rendreFocus: memeEcran });
@@ -3496,6 +3557,21 @@
   });
   window.addEventListener("pointercancel", eteindreAppui);
   window.addEventListener("scroll", eteindreAppui, { passive: true });
+
+  let boutonAppuye = null;
+  function relacherBouton() {
+    if (boutonAppuye) boutonAppuye.classList.remove("bouton--appuye");
+    boutonAppuye = null;
+  }
+  document.addEventListener("pointerdown", (evenement) => {
+    relacherBouton();
+    const bouton = evenement.target.closest(".bouton-principal, .bouton-taille, .bouton-recuperer");
+    if (!bouton || evenement.button || bouton.disabled) return;
+    boutonAppuye = bouton;
+    bouton.classList.add("bouton--appuye");
+  });
+  for (const fin of ["pointerup", "pointercancel"]) window.addEventListener(fin, relacherBouton);
+  window.addEventListener("scroll", relacherBouton, { passive: true });
 
   let calque = null;
   function retirerCalque() {
