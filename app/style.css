@@ -1865,7 +1865,9 @@ a.bouton-principal--secondaire {
 
   flex: 1;
   min-height: 0;
-  padding: 0.9rem 0 0.2rem;
+
+  margin-inline: -1.5rem;
+  padding: 0.9rem 1.5rem 0.2rem;
   font-size: 1.05rem;
   line-height: 1.6;
 }
