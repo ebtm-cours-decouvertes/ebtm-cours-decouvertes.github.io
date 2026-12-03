@@ -880,6 +880,9 @@
 
   const COURSE_RANGER = 16;
   const COURSE_MONTRER = 10;
+
+  const COURSE_MONTRER_EXERCICES = 120;
+  let seuilMontrer = COURSE_MONTRER;
   let ongletsRangeables = false;
   let derniereY = 0;
   let course = 0;
@@ -900,6 +903,7 @@
     barre.classList.toggle("barre--onglets", avecRangee);
     barre.classList.toggle("barre--rangee-mobile", avecRangee && onglet === "lecture");
     ongletsRangeables = avecRangee;
+    seuilMontrer = onglet === "lecture" ? COURSE_MONTRER : COURSE_MONTRER_EXERCICES;
     derniereY = Math.max(0, window.scrollY);
     course = 0;
   }
@@ -999,7 +1003,7 @@
     if (course > COURSE_RANGER) {
       barre.classList.add("barre--onglets-rangees");
       course = 0;
-    } else if (course < -COURSE_MONTRER) {
+    } else if (course < -seuilMontrer) {
       montrerOnglets();
       course = 0;
     }
