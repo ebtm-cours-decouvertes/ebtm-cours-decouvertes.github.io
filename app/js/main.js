@@ -1,3 +1,4 @@
+import { chargerTextes } from "./donnees/contenu.js";
 import { installerEnregistrementAuDepart } from "./donnees/enregistrement.js";
 import { afficherAPropos } from "./ecrans/a-propos.js";
 import { afficherAccueil } from "./ecrans/accueil.js";
@@ -28,6 +29,15 @@ import { afficherNotes, afficherSupprimees, installerListe } from "./notes/liste
 import { installerRetrait } from "./notes/retrait.js";
 import { barreNotesVisible, cacherBarreNotes, installerSelection } from "./notes/selection.js";
 import { fermerReglages, installerReglages, reglages } from "./reglages.js";
+
+try {
+  await chargerTextes();
+} catch (erreur) {
+  console.error(erreur);
+  document.getElementById("principal").textContent =
+    "Cours découvertes : la première ouverture demande une connexion internet.";
+  throw erreur;
+}
 
 installerConfirmation();
 installerPage();

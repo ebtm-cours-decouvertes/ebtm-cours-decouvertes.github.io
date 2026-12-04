@@ -18,7 +18,7 @@ import {
   ajusterHauteurBarre,
   boutonAffichage,
   principal,
-  RETOUR,
+  retourLecons,
   titreBarre,
   zoneNavigation,
   zoneOnglets,
@@ -31,6 +31,7 @@ import { retourNotes } from "../notes/liste.js";
 import { montrerNoteDansLecon, peindreNotes } from "../notes/passages.js";
 import { deuxChiffres, echapper, html, insecable } from "../outils/html.js";
 import { LOUPE } from "../outils/icones.js";
+import { enumerer, t } from "../outils/textes.js";
 
 const ONGLETS = ["lecture", "versets", "questions"];
 
@@ -49,14 +50,14 @@ export async function afficherLecon(numero, ongletDemande) {
   const dernier = disponibles[disponibles.length - 1];
   const suivante = liste.lecons.find((l) => l.numero === numero + 1);
 
-  const NOMS_ONGLETS = { lecture: "Lecture", versets: "Versets", questions: "Questions" };
+  const NOMS_ONGLETS = { lecture: t("lecon.onglets.lecture"), versets: t("lecon.onglets.versets"), questions: t("lecon.onglets.questions") };
   const enTete =
     onglet === "lecture"
       ? html`<p class="lecon-numero" aria-hidden="true">${deuxChiffres(lecon.numero)}</p>
-            <h1 class="lecon-titre"><span class="visuellement-cache">Leçon ${lecon.numero} · </span>${echapper(lecon.titre)}</h1>
-            <p class="surtitre">Pages ${echapper(lecon.pages)} du livret</p>`
+            <h1 class="lecon-titre"><span class="visuellement-cache">${t("lecon.titreCache", { numero: lecon.numero })}</span>${echapper(lecon.titre)}</h1>
+            <p class="surtitre">${t("lecon.pages", { pages: echapper(lecon.pages) })}</p>`
       : html`<h1 class="visuellement-cache">
-            Leçon ${lecon.numero} · ${echapper(lecon.titre)} — ${NOMS_ONGLETS[onglet]}
+            ${t("lecon.titreOngletLecon", { numero: lecon.numero, titre: echapper(lecon.titre), onglet: NOMS_ONGLETS[onglet] })}
           </h1>`;
 
   const rangeeEnPlace = zoneOnglets.querySelector(`.onglets[data-lecon="${numero}"]`);
@@ -82,13 +83,12 @@ export async function afficherLecon(numero, ongletDemande) {
               </section>`
             : ""
         }
-      `,
-    `Leçon ${lecon.numero} · ${lecon.titre}`,
+      `,    t("lecon.titreOnglet", { numero: lecon.numero, titre: lecon.titre }),
     { garderOnglets: Boolean(rangeeEnPlace) }
   );
 
   const precedent = pile[rangCourant - 1] || "";
-  zoneNavigation.innerHTML = /^\/notes(\/|$)/.test(precedent) ? retourNotes(precedent) : RETOUR;
+  zoneNavigation.innerHTML = /^\/notes(\/|$)/.test(precedent) ? retourNotes(precedent) : retourLecons();
   titreBarre.textContent = onglet === "lecture" ? "" : lecon.titre;
   boutonAffichage.hidden = false;
   peindreNotes();
@@ -102,11 +102,11 @@ export async function afficherLecon(numero, ongletDemande) {
 
     zoneOnglets.innerHTML =
       disponibles.length > 1
-        ? html`<div class="onglets" role="tablist" aria-label="Parties de la leçon" data-lecon="${numero}"
+        ? html`<div class="onglets" role="tablist" aria-label="${t("lecon.onglets.nom")}" data-lecon="${numero}"
                 style="grid-template-columns: repeat(${disponibles.length}, 1fr)">
-              ${boutonOnglet(numero, "lecture", "Lecture", "", onglet)}
-              ${disponibles.includes("versets") ? boutonOnglet(numero, "versets", "Versets", `${lecon.versets_a_apprendre.length} à apprendre`, onglet) : ""}
-              ${disponibles.includes("questions") ? boutonOnglet(numero, "questions", "Questions", `${nbReponses(lecon)} / ${lecon.questions.length}`, onglet) : ""}
+              ${boutonOnglet(numero, "lecture", NOMS_ONGLETS.lecture, "", onglet)}
+              ${disponibles.includes("versets") ? boutonOnglet(numero, "versets", NOMS_ONGLETS.versets, t("lecon.onglets.aApprendre", { n: lecon.versets_a_apprendre.length }), onglet) : ""}
+              ${disponibles.includes("questions") ? boutonOnglet(numero, "questions", NOMS_ONGLETS.questions, `${nbReponses(lecon)} / ${lecon.questions.length}`, onglet) : ""}
             </div>`
         : "";
     const rangeeOnglets = zoneOnglets.querySelector(".onglets");
@@ -160,8 +160,8 @@ function rendreLecture(lecon, numero, avecFinDeLecon, suivante) {
         ${
           lecon.versets_a_apprendre.length
             ? html`<div class="lecture__fin">
-                <p><strong>Versets à apprendre par cœur&nbsp;:</strong> ${lecon.versets_a_apprendre.map((v) => insecable(echapper(v.reference))).join(" et ")}</p>
-                <a class="bouton-principal bouton-principal--secondaire" href="#/lecon/${numero}/versets">S’entraîner aux versets</a>
+                <p><strong>${t("lecon.versetsAApprendre")}</strong> ${enumerer(lecon.versets_a_apprendre.map((v) => insecable(echapper(v.reference))))}</p>
+                <a class="bouton-principal bouton-principal--secondaire" href="#/lecon/${numero}/versets">${t("lecon.entrainer")}</a>
               </div>`
             : ""
         }
@@ -216,7 +216,7 @@ export function rendreBloc(bloc, adresse) {
         </div>`;
     case "figure":
       return html`<figure class="figure">
-          <button type="button" class="figure__bouton" aria-label="Agrandir l’image">
+          <button type="button" class="figure__bouton" aria-label="${t("lecon.agrandirImage")}">
             <img src="contenu/figures/${echapper(bloc.fichier)}" alt="${echapper(bloc.texte)}" loading="lazy"
               ${bloc.largeur ? `width="${bloc.largeur}" height="${bloc.hauteur}"` : ""} />
             <span class="figure__loupe">${LOUPE}</span>
@@ -239,11 +239,11 @@ function rendreVersets(lecon) {
           <article class="verset-carte" data-texte="${echapper(verset.texte)}">
             <p class="verset-carte__reference">${echapper(verset.reference)}</p>
             <p class="verset-carte__texte" id="verset-texte-${i}">${echapper(verset.texte)}</p>
-            ${verset.source === "Segond 1910" ? html`<p class="verset-carte__source">Texte : Bible Louis Segond 1910</p>` : ""}
-            <div class="groupe-boutons" role="group" aria-label="Mode d’affichage du verset">
-              <button class="bouton-choix" data-mode="complet" aria-pressed="true">Texte complet</button>
-              <button class="bouton-choix" data-mode="lettres" aria-pressed="false">Premières lettres</button>
-              <button class="bouton-choix" data-mode="cache" aria-pressed="false">Caché</button>
+            ${verset.source === "Segond 1910" ? html`<p class="verset-carte__source">${t("versets.sourceSegond")}</p>` : ""}
+            <div class="groupe-boutons" role="group" aria-label="${t("versets.modes.nom")}">
+              <button class="bouton-choix" data-mode="complet" aria-pressed="true">${t("versets.modes.complet")}</button>
+              <button class="bouton-choix" data-mode="lettres" aria-pressed="false">${t("versets.modes.lettres")}</button>
+              <button class="bouton-choix" data-mode="cache" aria-pressed="false">${t("versets.modes.cache")}</button>
             </div>
           </article>
         `
@@ -260,7 +260,7 @@ function brancherVersets(racine) {
 
     const remplacement = document.createElement("p");
     remplacement.className = "visuellement-cache";
-    remplacement.textContent = "Verset masqué.";
+    remplacement.textContent = t("versets.masque");
     remplacement.hidden = true;
     zone.insertAdjacentElement("afterend", remplacement);
     carte.querySelectorAll(".bouton-choix").forEach((bouton) => {
@@ -299,11 +299,11 @@ function rendreQuestions(lecon, suivante) {
         return html`
             <div class="question">
               <p class="question__intitule">
-                <span class="etiquette">Question ${question.numero}</span>${enrichir(question.texte)}
+                <span class="etiquette">${t("questions.numero", { numero: question.numero })}</span>${enrichir(question.texte)}
               </p>
               <label class="case">
                 <input type="checkbox" id="${id}" data-recitation="${numero}" ${coche} />
-                <span>Je sais les réciter par cœur</span>
+                <span>${t("questions.reciter")}</span>
               </label>
             </div>
           `;
@@ -311,10 +311,10 @@ function rendreQuestions(lecon, suivante) {
       return html`
           <div class="question">
             <label class="question__intitule" for="${id}">
-              <span class="etiquette">Question ${question.numero}</span>${enrichir(question.texte)}
+              <span class="etiquette">${t("questions.numero", { numero: question.numero })}</span>${enrichir(question.texte)}
             </label>
             <textarea id="${id}" data-lecon="${numero}" data-question="${question.numero}" rows="3"
-              placeholder="Votre réponse…" autocomplete="off" autocapitalize="sentences">${echapper(reponse(numero, question.numero))}</textarea>
+              placeholder="${t("questions.invite")}" autocomplete="off" autocapitalize="sentences">${echapper(reponse(numero, question.numero))}</textarea>
             <p class="question__etat" aria-live="polite"></p>
           </div>
         `;
@@ -325,7 +325,7 @@ function rendreQuestions(lecon, suivante) {
       ${stockageIndisponible ? avertissementStockage() : ""}
       ${blocs}
       ${blocFinDeLecon(lecon, suivante)}
-      <p class="pied">Vos réponses restent sur cet appareil.</p>
+      <p class="pied">${t("questions.surCetAppareil")}</p>
     `;
 }
 
@@ -340,14 +340,14 @@ function rendreFinLecon(terminee, suivante, avecQuestions) {
   if (terminee) {
 
     return html`
-        <p><strong>Leçon terminée.</strong></p>
-        <a class="bouton-principal" href="#/">Toutes les leçons</a>
-        <button class="bouton-principal bouton-principal--secondaire" data-action="basculer-terminee">Marquer comme non terminée</button>
+        <p><strong>${t("lecon.fin.terminee")}</strong></p>
+        <a class="bouton-principal" href="#/">${t("lecon.fin.toutes")}</a>
+        <button class="bouton-principal bouton-principal--secondaire" data-action="basculer-terminee">${t("lecon.fin.nonTerminee")}</button>
       `;
   }
   return html`
-      <p>Quand vous avez lu la leçon${avecQuestions ? " et répondu aux questions" : ""}, marquez-la comme terminée.</p>
-      <button class="bouton-principal" data-action="basculer-terminee">Marquer la leçon comme terminée</button>
+      <p>${avecQuestions ? t("lecon.fin.inviteAvecQuestions") : t("lecon.fin.invite")}</p>
+      <button class="bouton-principal" data-action="basculer-terminee">${t("lecon.fin.marquer")}</button>
     `;
 }
 
@@ -362,7 +362,7 @@ function brancherQuestions(racine, lecon, suivante) {
       clearTimeout(minuterie);
       retirerDeLAttente(enregistrer);
       const ok = definirReponse(numero, Number(zone.dataset.question), zone.value);
-      etatZone.textContent = ok ? "" : "Attention : cet appareil refuse d’enregistrer. Votre réponse sera perdue.";
+      etatZone.textContent = ok ? "" : t("questions.refus");
       mettreAJourCompteur(lecon);
     };
     ajusterHauteur(zone);

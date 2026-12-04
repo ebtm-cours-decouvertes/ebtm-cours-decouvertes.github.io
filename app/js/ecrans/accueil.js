@@ -13,6 +13,7 @@ import { afficherDans, avertissementStockage } from "../navigation/ecran.js";
 import { dejaInstallee, surOrdinateur } from "../outils/appareil.js";
 import { deuxChiffres, echapper, html } from "../outils/html.js";
 import { CHEVRON } from "../outils/icones.js";
+import { t } from "../outils/textes.js";
 
 export async function afficherAccueil() {
   const liste = await chargerIndex();
@@ -23,8 +24,8 @@ export async function afficherAccueil() {
       return html`
           <li>
             <a class="ligne-lecon${terminee ? " ligne-lecon--terminee" : ""}" href="#/lecon/${lecon.numero}">
-              <span class="ligne-lecon__numero"><span class="visuellement-cache">Leçon </span>${deuxChiffres(lecon.numero)}</span>
-              <span class="ligne-lecon__titre">${echapper(lecon.titre)}${terminee ? html`<span class="ligne-lecon__etat">Terminée</span>` : ""}</span>
+              <span class="ligne-lecon__numero"><span class="visuellement-cache">${t("accueil.lecon")}</span>${deuxChiffres(lecon.numero)}</span>
+              <span class="ligne-lecon__titre">${echapper(lecon.titre)}${terminee ? html`<span class="ligne-lecon__etat">${t("accueil.terminee")}</span>` : ""}</span>
             </a>
           </li>
         `;
@@ -37,7 +38,7 @@ export async function afficherAccueil() {
     return;
   }
   if (arriveeParQrCode() && !dejaInstallee()) {
-    afficherDans(ecranInstallation(), "Installer");
+    afficherDans(ecranInstallation(), t("installation.titreOnglet"));
     montrerNavigation(null);
     return;
   }
@@ -49,7 +50,7 @@ export async function afficherAccueil() {
         ${inviteInstallation()}
         <ul class="liste-lignes">${lignes}</ul>
         <ul class="liste-lignes liste-lignes--a-part">
-          <li><a class="ligne-lecon ligne-lecon--fine" href="#/a-propos"><span class="ligne-lecon__titre">À propos du cours</span>${CHEVRON}</a></li>
+          <li><a class="ligne-lecon ligne-lecon--fine" href="#/a-propos"><span class="ligne-lecon__titre">${t("aPropos.titre")}</span>${CHEVRON}</a></li>
         </ul>
       `,
     ""

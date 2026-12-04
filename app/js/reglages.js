@@ -14,6 +14,7 @@ import { entrerFenetre, inscrireFenetre, sortirFenetre } from "./navigation/fene
 import { dejaInstallee } from "./outils/appareil.js";
 import { echapper, html } from "./outils/html.js";
 import { CROIX } from "./outils/icones.js";
+import { t } from "./outils/textes.js";
 
 const ECHELLES = { "-1": 0.9, 0: 1, 1: 1.15, 2: 1.3 };
 
@@ -61,78 +62,72 @@ function blocLu() {
   return candidats.find((bloc) => bloc.getBoundingClientRect().bottom > limite) || null;
 }
 
-const NOMS_TAILLES = { "-1": "Petit", 0: "Normal", 1: "Grand", 2: "Très grand" };
+const NOMS_TAILLES = { "-1": "petit", 0: "normal", 1: "grand", 2: "tresGrand" };
 
 const adresseDuCours = () => location.origin + location.pathname + "?installer";
 
 export function htmlReglages({ complet }) {
   return html`
-      ${complet ? html`<h2 class="titre-section">Affichage</h2>` : ""}
+      ${complet ? html`<h2 class="titre-section">${t("reglages.affichage")}</h2>` : ""}
       <div class="reglage">
-        <p class="reglage__libelle">Taille du texte</p>
+        <p class="reglage__libelle">${t("reglages.taille.titre")}</p>
         <div class="reglage__commandes">
-          <button type="button" class="bouton-taille" data-reglage="moins" aria-label="Réduire la taille du texte">A−</button>
+          <button type="button" class="bouton-taille" data-reglage="moins" aria-label="${t("reglages.taille.reduire")}">${t("reglages.taille.moins")}</button>
           <span class="reglage__valeur" data-reglage="taille" aria-live="polite"></span>
-          <button type="button" class="bouton-taille bouton-taille--plus" data-reglage="plus" aria-label="Agrandir la taille du texte">A+</button>
+          <button type="button" class="bouton-taille bouton-taille--plus" data-reglage="plus" aria-label="${t("reglages.taille.agrandir")}">${t("reglages.taille.plus")}</button>
         </div>
       </div>
       <div class="reglage">
-        <p class="reglage__libelle">Apparence</p>
-        <div class="groupe-boutons" role="group" aria-label="Apparence">
-          <button type="button" class="bouton-choix" data-apparence="systeme">Système</button>
-          <button type="button" class="bouton-choix" data-apparence="clair">Clair</button>
-          <button type="button" class="bouton-choix" data-apparence="sombre">Sombre</button>
+        <p class="reglage__libelle">${t("reglages.apparence.titre")}</p>
+        <div class="groupe-boutons" role="group" aria-label="${t("reglages.apparence.titre")}">
+          <button type="button" class="bouton-choix" data-apparence="systeme">${t("reglages.apparence.systeme")}</button>
+          <button type="button" class="bouton-choix" data-apparence="clair">${t("reglages.apparence.clair")}</button>
+          <button type="button" class="bouton-choix" data-apparence="sombre">${t("reglages.apparence.sombre")}</button>
         </div>
       </div>
       ${
         complet
-          ? html`<h2 class="titre-section">Partager le cours</h2>
+          ? html`<h2 class="titre-section">${t("partage.titre")}</h2>
               <div class="reglage partage">
-                <button type="button" class="partage__agrandir" data-reglage="agrandir-qr" aria-label="Agrandir le code QR">
-                  <img class="partage__qr" src="qr-cours-decouvertes.png" alt="Code QR du cours découvertes" width="120" height="120" />
-                  <span class="partage__indice" aria-hidden="true">Toucher pour agrandir</span>
+                <button type="button" class="partage__agrandir" data-reglage="agrandir-qr" aria-label="${t("partage.agrandir")}">
+                  <img class="partage__qr" src="qr-cours-decouvertes.png" alt="${t("partage.qr")}" width="120" height="120" />
+                  <span class="partage__indice" aria-hidden="true">${t("partage.indice")}</span>
                 </button>
                 <div class="partage__texte">
-                  <p class="reglage__note">À scanner avec l’appareil photo</p>
+                  <p class="reglage__note">${t("partage.scanner")}</p>
                   <button type="button" class="bouton-principal bouton-principal--secondaire" data-partage="${echapper(adresseDuCours())}">
-                    Partager le lien
+                    ${t("partage.bouton")}
                   </button>
                   <p class="partage__etat" aria-live="polite"></p>
                 </div>
               </div>
               <div data-reglage="installation" hidden>
-                <h2 class="titre-section">Installation</h2>
+                <h2 class="titre-section">${t("installation.titre")}</h2>
                 <div class="reglage">
                   <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="revoir">
-                    Installer l’application
+                    ${t("installation.bouton")}
                   </button>
                   <p class="reglage__note">
-                    Le cours reste sur votre appareil, fonctionne sans connexion, et vos réponses sont à
-                    l’abri du ménage que fait le navigateur.
+                    ${t("installation.pourquoi")}
                   </p>
                 </div>
               </div>
-              <h2 class="titre-section">Mes réponses et mes notes</h2>
+              <h2 class="titre-section">${t("donnees.titre")}</h2>
               <div class="reglage">
-                <p class="reglage__note">Elles restent sur cet appareil : ni l’église ni l’enseignant n’y ont accès.</p>
+                <p class="reglage__note">${t("donnees.confidentialite")}</p>
                 <div data-reglage="effacement"></div>
               </div>`
           : ""
       }`;
 }
 
-const BOUTON_EFFACER = boutonEnDeuxTemps("effacer", "Effacer toutes mes réponses");
+const boutonEffacer = () => boutonEnDeuxTemps("effacer", t("donnees.effacer.bouton"));
 
-const CONFIRMATION_EFFACER = questionEnDeuxTemps(
-  "effacer",
-  "Êtes-vous sûr ? Toutes vos réponses, vos notes, les versets cochés " +
-    "et les leçons terminées seront effacés de cet appareil. C’est définitif, et ils ne sont " +
-    "enregistrés nulle part ailleurs.",
-  "Oui, tout effacer"
-);
+const confirmationEffacer = () =>
+  questionEnDeuxTemps("effacer", t("donnees.effacer.question"), t("donnees.effacer.oui"));
 
 export function rafraichirReglages(racine) {
-  racine.querySelector('[data-reglage="taille"]').textContent = NOMS_TAILLES[etat.taillePolice] || "Normal";
+  racine.querySelector('[data-reglage="taille"]').textContent = t(`reglages.taille.${NOMS_TAILLES[etat.taillePolice] || "normal"}`);
   racine.querySelector('[data-reglage="moins"]').disabled = etat.taillePolice <= -1;
   racine.querySelector('[data-reglage="plus"]').disabled = etat.taillePolice >= 2;
   for (const bouton of racine.querySelectorAll("button[data-apparence]"))
@@ -140,7 +135,7 @@ export function rafraichirReglages(racine) {
   const installation = racine.querySelector('[data-reglage="installation"]');
   if (installation) installation.hidden = dejaInstallee();
   const effacement = racine.querySelector('[data-reglage="effacement"]');
-  if (effacement) effacement.innerHTML = BOUTON_EFFACER;
+  if (effacement) effacement.innerHTML = boutonEffacer();
 }
 
 export async function reglageTouche(racine, evenement) {
@@ -170,14 +165,14 @@ export async function reglageTouche(racine, evenement) {
   const effacer = evenement.target.closest('[data-effacer="demander"]');
   if (!effacer) return false;
   const zone = racine.querySelector('[data-reglage="effacement"]');
-  demanderConfirmation(CONFIRMATION_EFFACER, effacer).then((oui) => {
+  demanderConfirmation(confirmationEffacer(), effacer).then((oui) => {
     if (!oui) return;
 
     const conserves = { taillePolice: etat.taillePolice, apparence: etat.apparence };
     repartirDeZero(conserves);
 
     enregistrerEtat(true);
-    zone.innerHTML = '<p class="reglage__note" role="status" tabindex="-1">Vos réponses ont été effacées.</p>';
+    zone.innerHTML = `<p class="reglage__note" role="status" tabindex="-1">${t("donnees.effacer.fait")}</p>`;
     zone.firstChild.focus({ preventScroll: true });
   });
   return true;
@@ -192,8 +187,8 @@ function creerReglages() {
   reglages.innerHTML = `
     <div class="feuille__carte" role="dialog" aria-modal="true" aria-labelledby="reglages-titre">
       <div class="feuille__entete">
-        <p class="feuille__titre" id="reglages-titre">Affichage</p>
-        <button type="button" class="feuille__fermer" aria-label="Fermer">${CROIX}</button>
+        <p class="feuille__titre" id="reglages-titre">${t("reglages.affichage")}</p>
+        <button type="button" class="feuille__fermer" aria-label="${t("fenetre.fermer")}">${CROIX}</button>
       </div>
       <div class="feuille__corps feuille__corps--reglages">${htmlReglages({ complet: false })}</div>
     </div>`;

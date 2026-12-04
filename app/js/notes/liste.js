@@ -12,6 +12,7 @@ import { corrigerAdresse } from "../navigation/historique.js";
 import { afficherChemin } from "../navigation/routeur.js";
 import { deuxChiffres, echapper, html, typographie } from "../outils/html.js";
 import { CHEVRON } from "../outils/icones.js";
+import { enumerer, t } from "../outils/textes.js";
 import {
   comparerPlaces,
   estRetiree,
@@ -22,7 +23,7 @@ import {
 } from "./donnees.js";
 import { espacesSimples, peindreNotes } from "./passages.js";
 
-const nombreDeNotes = (n) => `${n} note${n > 1 ? "s" : ""}`;
+const nombreDeNotes = (n) => t("notes.nombre", { n });
 
 export async function afficherNotes(numero, type) {
   const liste = await chargerIndex();
@@ -43,7 +44,7 @@ export async function afficherNotes(numero, type) {
       const types = ETIQUETTES.filter((e) => siennes.some((x) => x.etiquette === e.cle));
       return html`<li>
           <a class="ligne-lecon ligne-lecon--detail" href="#/notes/${n}">
-            <span class="ligne-lecon__numero"><span class="visuellement-cache">Leçon </span>${deuxChiffres(n)}</span>
+            <span class="ligne-lecon__numero"><span class="visuellement-cache">${t("accueil.lecon")}</span>${deuxChiffres(n)}</span>
             <span class="ligne-lecon__titre">${echapper(l ? l.titre : "")}</span>
             ${CHEVRON}
             <span class="ligne-lecon__detail">
@@ -64,42 +65,42 @@ export async function afficherNotes(numero, type) {
         `<span class="pastille pastille--${e.cle}"></span>${e.nom}` +
         `${e.cle === "question" ? '<span class="notes-aide__repere notes-aide__repere--barre">2</span>' : ""}</span>`
     ).join("");
-    const question = "<em>« Que faut-il que je fasse pour être sauvé ? »</em>";
-    const debut = "Troublé, un geôlier au premier siècle a demandé un jour à deux responsables chrétiens : ";
+    const question = `<em>${t("notes.aide.exemple.question")}</em>`;
+    const debut = t("notes.aide.exemple.debut");
     return typographie(html`
-        <h2 class="titre-section notes-aide__titre">Prendre une note dans une leçon</h2>
+        <h2 class="titre-section notes-aide__titre">${t("notes.aide.titre")}</h2>
         <ol class="notes-aide__etapes">
-          <li>Appuyez longuement sur un mot, puis faites glisser les poignées bleues pour choisir un mot, plusieurs mots ou toute une phrase.</li>
-          <li>Touchez un type de note : ${ETIQUETTES.map((e) => e.nom).join(", ").replace(/, ([^,]*)$/, " ou $1")}.</li>
+          <li>${t("notes.aide.etape1")}</li>
+          <li>${t("notes.aide.etape2", { sortes: enumerer(ETIQUETTES.map((e) => e.nom), "disjunction") })}</li>
         </ol>
         <div class="notes-aide__dessin" aria-hidden="true">
-          <p class="notes-aide__phrase">${debut}<span class="notes-aide__choix"><span class="notes-aide__poignee notes-aide__poignee--debut"></span>${question}<span class="notes-aide__poignee notes-aide__poignee--fin"></span></span><span class="notes-aide__repere">1</span> (Actes 16.30) C’est en effet la question la plus importante qui soit.</p>
+          <p class="notes-aide__phrase">${debut}<span class="notes-aide__choix"><span class="notes-aide__poignee notes-aide__poignee--debut"></span>${question}<span class="notes-aide__poignee notes-aide__poignee--fin"></span></span><span class="notes-aide__repere">1</span> ${t("notes.aide.exemple.reference")} ${t("notes.aide.exemple.suite")}</p>
           <div class="barre-notes notes-aide__barre">${barre}</div>
         </div>
-        <p class="notes-aide__suite">Le passage se colore et la note se range ici, par leçon. Pour écrire, touchez le passage coloré.</p>
+        <p class="notes-aide__suite">${t("notes.aide.suite")}</p>
         <div class="notes-aide__dessin" aria-hidden="true">
-          <p class="notes-aide__etiquette">Dans la leçon</p>
-          <p class="notes-aide__phrase">${debut}<mark class="note-passage note--question">${question}</mark> (Actes 16.30)</p>
-          <p class="notes-aide__etiquette">Dans Notes</p>
+          <p class="notes-aide__etiquette">${t("notes.aide.dansLaLecon")}</p>
+          <p class="notes-aide__phrase">${debut}<mark class="note-passage note--question">${question}</mark> ${t("notes.aide.exemple.reference")}</p>
+          <p class="notes-aide__etiquette">${t("notes.aide.dansNotes")}</p>
           <div class="ligne-lecon ligne-lecon--detail">
             <span class="ligne-lecon__numero">01</span>
-            <span class="ligne-lecon__titre">Le plan du salut</span>
+            <span class="ligne-lecon__titre">${echapper((liste.lecons.find((l) => l.numero === 1) || {}).titre || "")}</span>
             ${CHEVRON}
-            <span class="ligne-lecon__detail">1 note<span class="notes-points"><span class="pastille pastille--question"></span></span></span>
+            <span class="ligne-lecon__detail">${nombreDeNotes(1)}<span class="notes-points"><span class="pastille pastille--question"></span></span></span>
           </div>
         </div>`);
   };
   const corps = notes.length
     ? html`<ul class="liste-lignes">${lignes}</ul>`
     : retirees.length
-      ? html`<p class="notes-vide">Aucune note pour l’instant.</p>`
+      ? html`<p class="notes-vide">${t("notes.aucune")}</p>`
       : aideNotes();
 
   const corbeille = retirees.length
     ? html`<ul class="liste-lignes liste-lignes--a-part">
           <li>
             <a class="ligne-lecon ligne-lecon--detail ligne-lecon--fine" href="#/notes/supprimees">
-              <span class="ligne-lecon__titre">Récemment supprimées</span>
+              <span class="ligne-lecon__titre">${t("notes.supprimees.titre")}</span>
               ${CHEVRON}
               <span class="ligne-lecon__detail">${nombreDeNotes(retirees.length)}</span>
             </a>
@@ -108,24 +109,22 @@ export async function afficherNotes(numero, type) {
     : "";
   afficherDans(
     html`
-        <h1 class="titre-page">Notes</h1>
+        <h1 class="titre-page">${t("notes.titre")}</h1>
         ${stockageIndisponible ? avertissementStockage() : ""}
         ${corps}
         ${corbeille}
       `,
-    "Notes"
+    t("notes.titre")
   );
 }
 
-const BOUTON_VIDER = boutonEnDeuxTemps("vider", "Tout supprimer");
+const boutonVider = () => boutonEnDeuxTemps("vider", t("notes.vider.bouton"));
 
 const confirmationVider = (nombre) =>
   questionEnDeuxTemps(
     "vider",
-    nombre === 1
-      ? "Supprimer définitivement cette note\u00a0? Elle ne pourra plus être récupérée."
-      : `Supprimer définitivement ces ${nombre} notes\u00a0? Elles ne pourront plus être récupérées.`,
-    "Oui, supprimer"
+    nombre === 1 ? t("notes.vider.questionUne") : t("notes.vider.question", { n: nombre }),
+    t("notes.vider.oui")
   );
 
 function viderCorbeille() {
@@ -134,10 +133,10 @@ function viderCorbeille() {
   for (const n of retirees) delete etat.notes[n.id];
   if (!enregistrerEtat()) {
     for (const [id, note] of gardees) etat.notes[id] = note;
-    annoncer("Attention : cet appareil refuse d’enregistrer. Les notes restent ici.");
+    annoncer(t("notes.vider.refus"));
     return;
   }
-  annoncer(retirees.length === 1 ? "Note supprimée." : "Notes supprimées.");
+  annoncer(retirees.length === 1 ? t("notes.vider.faitUne") : t("notes.vider.fait"));
   rafraichirNotes();
 }
 
@@ -152,14 +151,13 @@ export async function afficherSupprimees() {
       return html`<li class="ligne-supprimee">
           <span class="ligne-note__texte">
             <span class="ligne-supprimee__origine"
-              ><span class="pastille pastille--${etiquette.cle}" aria-hidden="true"></span>Leçon ${Number(note.lecon)} ·
-              ${etiquette.nom}</span
+              ><span class="pastille pastille--${etiquette.cle}" aria-hidden="true"></span>${t("notes.origine", { numero: Number(note.lecon), sorte: etiquette.nom })}</span
             >
-            <span class="ligne-note__passage">«\u00a0${passage}\u00a0»</span>
+            <span class="ligne-note__passage">${t("notes.citation", { passage })}</span>
             ${ecrit ? html`<span class="ligne-note__ecrit">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
           </span>
           <button type="button" class="bouton-recuperer" data-recuperer-note="${note.id}">
-            Récupérer<span class="visuellement-cache"> la note «\u00a0${passage}\u00a0»</span>
+            ${t("notes.recuperer")}<span class="visuellement-cache">${t("notes.laNote", { passage })}</span>
           </button>
         </li>`;
     })
@@ -167,10 +165,10 @@ export async function afficherSupprimees() {
   afficherDans(
 
     html`
-        <h1 class="titre-sous-page">Récemment supprimées</h1>
-        ${lignes ? html`<ul class="liste-notes">${lignes}</ul><div class="corbeille-vider" data-corbeille>${BOUTON_VIDER}</div>` : html`<p class="notes-vide">Plus aucune note ici.</p>`}
+        <h1 class="titre-sous-page">${t("notes.supprimees.titre")}</h1>
+        ${lignes ? html`<ul class="liste-notes">${lignes}</ul><div class="corbeille-vider" data-corbeille>${boutonVider()}</div>` : html`<p class="notes-vide">${t("notes.plusAucune")}</p>`}
       `,
-    "Récemment supprimées"
+    t("notes.supprimees.titre")
   );
   zoneNavigation.innerHTML = retourNotes("/notes");
 }
@@ -194,9 +192,9 @@ function afficherDossiersDeLecon(lecon, notes) {
   afficherDans(
     html`
         <h1 class="titre-sous-page">${echapper(lecon.titre)}</h1>
-        ${dossiers ? html`<ul class="liste-lignes">${dossiers}</ul>` : html`<p class="notes-vide">Plus aucune note dans cette leçon.</p>`}
+        ${dossiers ? html`<ul class="liste-lignes">${dossiers}</ul>` : html`<p class="notes-vide">${t("notes.plusAucuneLecon")}</p>`}
       `,
-    `Notes, leçon ${lecon.numero}`
+    t("notes.titreOngletLecon", { numero: lecon.numero })
   );
   zoneNavigation.innerHTML = retourNotes("/notes");
 }
@@ -212,13 +210,13 @@ function afficherDossier(lecon, etiquette, notes) {
       return html`<li class="ligne-note-cadre">
           <a class="ligne-note" href="#/lecon/${lecon.numero}/lecture" data-ouvrir-note="${note.id}" aria-haspopup="dialog">
             <span class="ligne-note__texte">
-              <span class="ligne-note__passage">«\u00a0${passage}\u00a0»</span>
+              <span class="ligne-note__passage">${t("notes.citation", { passage })}</span>
               ${ecrit ? html`<span class="ligne-note__ecrit">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
             </span>
             ${CHEVRON}
           </a>
           <button type="button" class="ligne-note__retirer" data-retirer-note="${note.id}" tabindex="-1" aria-hidden="true">
-            <span class="ligne-note__retirer-mot">Retirer<span class="visuellement-cache"> la note «\u00a0${passage}\u00a0»</span></span>
+            <span class="ligne-note__retirer-mot">${t("notes.retirer")}<span class="visuellement-cache">${t("notes.laNote", { passage })}</span></span>
           </button>
         </li>`;
     })
@@ -227,9 +225,9 @@ function afficherDossier(lecon, etiquette, notes) {
   afficherDans(
     html`
         <h1 class="titre-sous-page">${etiquette.nom}</h1>
-        ${lignes ? html`<ul class="liste-notes">${lignes}</ul>` : html`<p class="notes-vide">Plus aucune note ici.</p>`}
+        ${lignes ? html`<ul class="liste-notes">${lignes}</ul>` : html`<p class="notes-vide">${t("notes.plusAucune")}</p>`}
       `,
-    `${etiquette.nom}, leçon ${lecon.numero}`
+    t("notes.titreOngletDossier", { sorte: etiquette.nom, numero: lecon.numero })
   );
   zoneNavigation.innerHTML = retourNotes(`/notes/${lecon.numero}`);
   boutonModifier.hidden = !lignes;
@@ -272,7 +270,7 @@ export function installerListe() {
     const id = bouton.dataset.recupererNote;
     const note = etat.notes[id];
     if (!note || !note.texte || !estRetiree(note)) {
-      annoncer("Cette note n’existe plus.");
+      annoncer(t("notes.nExistePlus"));
       rafraichirNotes();
       return;
     }
@@ -281,14 +279,14 @@ export function installerListe() {
       (n) => n.lecon === Number(note.lecon) && n.bloc === note.bloc && n.debut < note.fin && n.fin > note.debut
     );
     if (occupe) {
-      annoncer("Ce passage porte déjà une autre note : retirez-la d’abord.");
+      annoncer(t("notes.dejaUneNote"));
       return;
     }
     const date = note.retiree;
     delete note.retiree;
     if (!enregistrerEtat()) {
       note.retiree = date;
-      annoncer("Attention : cet appareil refuse d’enregistrer. La note reste ici.");
+      annoncer(t("notes.recupererRefus"));
       return;
     }
 
@@ -296,8 +294,8 @@ export function installerListe() {
     if (!apres || !apres.texte) {
       delete etat.notes[id];
       enregistrerEtat();
-      annoncer("Cette note n’existe plus.");
-    } else annoncer("Note récupérée.");
+      annoncer(t("notes.nExistePlus"));
+    } else annoncer(t("notes.recuperee"));
     rafraichirNotes();
   });
 }
@@ -308,7 +306,7 @@ const nomEcranNotes = (cle) => {
   if (etiquette) return etiquette.nom;
   const lecon = numero && index && index.lecons.find((l) => l.numero === Number(numero));
   if (lecon) return echapper(lecon.titre);
-  return numero ? `Leçon ${numero}` : "Notes";
+  return numero ? t("notes.lecon", { numero }) : t("notes.titre");
 };
 
 export const retourNotes = (cle) => lienRetour(cle, nomEcranNotes(cle), { retour: true });

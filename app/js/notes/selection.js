@@ -3,6 +3,7 @@ import { annonceGardee, annoncer, cacherAnnonce } from "../interface/annonce.js"
 import { brancherAutourDesFeuilles, dureeFermetureFeuille } from "../interface/feuilles.js";
 import { avantChaqueEcran } from "../navigation/routeur.js";
 import { auDoigt } from "../outils/appareil.js";
+import { t } from "../outils/textes.js";
 import { etiquetteDe, ETIQUETTES } from "./donnees.js";
 import { fenetreNote, ouvrirNote } from "./fenetre.js";
 import {
@@ -54,7 +55,7 @@ function creerBarreNotes() {
   barreNotes = document.createElement("div");
   barreNotes.className = "barre-notes";
   barreNotes.setAttribute("role", "toolbar");
-  barreNotes.setAttribute("aria-label", "Noter ce passage");
+  barreNotes.setAttribute("aria-label", t("notes.selection.nom"));
   barreNotes.hidden = true;
   barreNotes.innerHTML = ETIQUETTES.map(
     (e) =>
@@ -148,7 +149,7 @@ function noter(cle) {
   cacherBarreNotes();
   peindreNotes();
   const etiquette = etiquetteDe(cle);
-  const REFUS = "Attention : cet appareil refuse d’enregistrer. Cette note sera perdue.";
+  const REFUS = t("notes.selection.refus");
   if (etiquette.ecrire) {
     ouvrirNote(id, { ecrire: true });
 
@@ -156,7 +157,7 @@ function noter(cle) {
     return;
   }
   if (!ok) annoncer(REFUS);
-  else annoncer(`Noté : ${etiquette.nom}`, { libelle: "Annuler", faire: () => retirerNote(id) });
+  else annoncer(t("notes.selection.note", { sorte: etiquette.nom }), { libelle: t("confirmation.annuler"), faire: () => retirerNote(id) });
 
   if (auClavier) rendreFocusAuPassage(id);
 }

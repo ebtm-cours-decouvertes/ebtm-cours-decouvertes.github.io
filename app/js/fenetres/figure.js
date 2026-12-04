@@ -2,6 +2,7 @@ import { cacherFeuille, montrerFeuille, neutraliserArrierePlan } from "../interf
 import { principal } from "../interface/page.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "../navigation/fenetres.js";
 import { CROIX } from "../outils/icones.js";
+import { t } from "../outils/textes.js";
 
 export let loupe = null;
 
@@ -11,9 +12,9 @@ function creerLoupe() {
   loupe.hidden = true;
   loupe.setAttribute("role", "dialog");
   loupe.setAttribute("aria-modal", "true");
-  loupe.setAttribute("aria-label", "Image agrandie");
+  loupe.setAttribute("aria-label", t("loupe.nom"));
   loupe.innerHTML =
-    '<button type="button" class="loupe__fermer" aria-label="Fermer l’image agrandie">' + CROIX + '</button><img alt="" />';
+    `<button type="button" class="loupe__fermer" aria-label="${t("loupe.fermer")}">` + CROIX + '</button><img alt="" />';
   document.body.appendChild(loupe);
 }
 

@@ -1,8 +1,9 @@
 import { chargerJson } from "../donnees/contenu.js";
 import { enrichir } from "../interface/liens.js";
-import { RETOUR, zoneNavigation } from "../interface/page.js";
+import { retourLecons, zoneNavigation } from "../interface/page.js";
 import { afficherDans } from "../navigation/ecran.js";
 import { echapper, html } from "../outils/html.js";
+import { t } from "../outils/textes.js";
 import { rendreBloc } from "./lecon.js";
 
 export async function afficherAPropos() {
@@ -12,29 +13,25 @@ export async function afficherAPropos() {
     .join("");
   afficherDans(
     html`
-        <h1 class="page-titre">À propos du cours</h1>
+        <h1 class="page-titre">${t("aPropos.titre")}</h1>
         <div class="a-propos">
           ${paragraphes}
           <p class="texte-doux">${echapper(apropos.edition)}</p>
         </div>
-        <h2>Vos données</h2>
+        <h2>${t("aPropos.donnees.titre")}</h2>
         <p>
-          Vos réponses, vos notes, les versets cochés et les leçons terminées restent sur cet appareil.
-          Ni l’église ni l’enseignant n’y ont accès. Si vous effacez les données de
-          votre navigateur ou changez de téléphone, ils seront perdus.
+          ${t("aPropos.donnees.ou")}
         </p>
         <p>
-          Installer le cours sur votre écran d’accueil les met à l’abri : sans installation, le
-          navigateur peut faire le ménage de lui-même au bout de quelques jours sans visite.
+          ${t("aPropos.donnees.installer")}
         </p>
         <p class="pied">
-          Version ${echapper(apropos.versionApplication)}<br />
+          ${t("aPropos.version", { version: echapper(apropos.versionApplication) })}<br />
           ${echapper(apropos.droits)}
         </p>
-      `,
-    "À propos"
+      `,    t("aPropos.titreOnglet")
   );
 
-  zoneNavigation.innerHTML = RETOUR;
+  zoneNavigation.innerHTML = retourLecons();
 }
 

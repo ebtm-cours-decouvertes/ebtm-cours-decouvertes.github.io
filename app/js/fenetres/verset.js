@@ -5,6 +5,7 @@ import { principal } from "../interface/page.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "../navigation/fenetres.js";
 import { echapper, html } from "../outils/html.js";
 import { CROIX } from "../outils/icones.js";
+import { t } from "../outils/textes.js";
 
 export let feuille = null;
 
@@ -15,7 +16,7 @@ function creerFeuilleVerset() {
   feuille.innerHTML =
     '<div class="feuille__carte" role="dialog" aria-modal="true" aria-labelledby="feuille-titre">' +
     '<div class="feuille__entete"><p class="feuille__titre" id="feuille-titre"></p>' +
-    '<button type="button" class="feuille__fermer" aria-label="Fermer">' + CROIX + '</button></div>' +
+    `<button type="button" class="feuille__fermer" aria-label="${t("fenetre.fermer")}">` + CROIX + '</button></div>' +
     '<div class="feuille__corps"></div>' +
     '<p class="feuille__source"></p></div>';
   document.body.appendChild(feuille);
@@ -41,7 +42,7 @@ function ouvrirVerset(reference, { depuis = null, aussitot = false, parHistoriqu
             }${echapper(p.t)}</p>`
         )
         .join("")
-    : html`<p class="texte-doux">Le texte de ce passage n’est pas disponible dans l’application.</p>`;
+    : html`<p class="texte-doux">${t("verset.indisponible")}</p>`;
   feuille.querySelector(".feuille__source").textContent =
     (versets && versets.traduction) || (versetsDocuments && versetsDocuments.traduction) || "";
   if (!parHistorique) entrerFenetre({ type: "verset", ref: reference });

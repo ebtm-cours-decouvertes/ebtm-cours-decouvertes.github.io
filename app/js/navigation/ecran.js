@@ -7,6 +7,7 @@ import {
   zoneOnglets,
 } from "../interface/page.js";
 import { echapper, html } from "../outils/html.js";
+import { t } from "../outils/textes.js";
 import { montrerNavigation } from "./barre-du-bas.js";
 import { ecranCourant, estListe } from "./historique.js";
 
@@ -79,7 +80,7 @@ export function afficherDans(contenuHtml, titreDocument, { garderOnglets = false
   if (garde && garde.html === contenuHtml) principal.replaceChildren(garde.noeuds);
   else principal.innerHTML = contenuHtml;
   ecranAffiche = { cle, html: contenuHtml };
-  document.title = titreDocument ? `${titreDocument} — Cours découvertes` : "Cours découvertes";
+  document.title = titreDocument ? t("application.titreOnglet", { titre: titreDocument }) : t("application.nom");
   if (!retourVersListe) window.scrollTo(0, 0);
   const titre = principal.querySelector("h1");
   if (titre) titre.setAttribute("tabindex", "-1");
@@ -92,19 +93,19 @@ export function afficherErreur(message) {
   afficherDans(
     html`
         <div class="message message--erreur" role="alert">
-          <strong>Un problème est survenu.</strong><br />
+          <strong>${t("erreur.titre")}</strong><br />
           ${echapper(message)}<br />
-          La première ouverture demande une connexion internet ; ensuite l’application fonctionne hors ligne.
+          ${t("erreur.connexion")}
         </div>
       `,
-    "Erreur"
+    t("erreur.titreOnglet")
   );
 }
 
 export function avertissementStockage() {
   return html`<div class="message message--erreur" role="alert">
-      L’enregistrement sur cet appareil est bloqué (navigation privée ou stockage plein).
-      Vos réponses ne seront pas conservées après fermeture.
+      ${t("stockage.bloque")}
+      ${t("stockage.perte")}
     </div>`;
 }
 

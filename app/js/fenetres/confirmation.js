@@ -1,5 +1,6 @@
 import { cacherFeuille, montrerFeuille, neutraliserArrierePlan } from "../interface/feuilles.js";
 import { aLaFermetureDesFenetres, entrerFenetre, sortirFenetre } from "../navigation/fenetres.js";
+import { t } from "../outils/textes.js";
 
 export const boutonEnDeuxTemps = (nom, libelle) =>
   `<button type="button" class="bouton-principal bouton-danger" data-${nom}="demander">${libelle}</button>`;
@@ -28,7 +29,7 @@ export function demanderConfirmation({ nom, question, oui }, bouton) {
   const dessous = document.querySelector(".feuille.feuille--ouverte:not(.feuille--confirmation)");
   fenetreConfirmation.querySelector(".reglage__avertissement").textContent = question;
   fenetreConfirmation.querySelector(".reglage__confirmation").innerHTML =
-    `<button type="button" class="bouton-principal bouton-principal--secondaire" data-${nom}="annuler">Annuler</button>` +
+    `<button type="button" class="bouton-principal bouton-principal--secondaire" data-${nom}="annuler">${t("confirmation.annuler")}</button>` +
     `<button type="button" class="bouton-principal bouton-danger" data-${nom}="confirmer">${oui}</button>`;
   return new Promise((suite) => {
     confirmationEnCours = { suite, bouton, dessous, parHistorique: !dessous };

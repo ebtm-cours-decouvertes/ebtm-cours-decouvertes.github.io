@@ -4,6 +4,7 @@ import { eteindreAppui } from "../interface/appui.js";
 import { principal } from "../interface/page.js";
 import { aChaqueAffichage, oublierEcranAffiche } from "../navigation/ecran.js";
 import { moinsDeMouvement } from "../outils/appareil.js";
+import { t } from "../outils/textes.js";
 import { boutonModifier, enModification, rafraichirNotes } from "./liste.js";
 
 const LARGEUR_RETIRER = 88;
@@ -56,7 +57,7 @@ function ouvrirLigne(cadre) {
 
 function basculerModification(oui) {
   boutonModifier.setAttribute("aria-pressed", String(oui));
-  boutonModifier.textContent = oui ? "OK" : "Modifier";
+  boutonModifier.textContent = oui ? t("notes.fenetre.ok") : t("notes.modifier");
   fermerLigne();
   const liste = principal.querySelector(".liste-notes");
   if (!liste) return;
@@ -106,13 +107,13 @@ export function mettreDeCote(id) {
   if (!avant) return;
   etat.notes[id] = { ...avant, retiree: Date.now() };
   if (!enregistrerEtat()) {
-    annoncer("Attention : cet appareil refuse d’enregistrer. La note reviendra.");
+    annoncer(t("notes.retraitRefus"));
     return;
   }
   retraitsEnAttente.push({ id, note: avant });
   const nombre = retraitsEnAttente.length;
-  annoncer(nombre > 1 ? `${nombre} notes retirées.` : "Note retirée.", {
-    libelle: "Annuler",
+  annoncer(nombre === 1 ? t("notes.retireeUne") : t("notes.retirees", { n: nombre }), {
+    libelle: t("confirmation.annuler"),
     fin: oublierRetraits,
     garder: true,
     faire: async () => {
@@ -160,7 +161,7 @@ export function installerRetrait() {
     ligneOuverte = null;
     boutonModifier.hidden = true;
     boutonModifier.setAttribute("aria-pressed", "false");
-    boutonModifier.textContent = "Modifier";
+    boutonModifier.textContent = t("notes.modifier");
   });
 
   boutonModifier.addEventListener("click", () => basculerModification(!enModification()));

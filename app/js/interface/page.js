@@ -1,4 +1,5 @@
 import { icone, TRACES } from "../outils/icones.js";
+import { langueCourante, t } from "../outils/textes.js";
 
 export const principal = document.getElementById("principal");
 
@@ -18,11 +19,11 @@ export const ICONES_ONGLETS = { "/": "livre", "/notes": "crayon", "/eglise": "pe
 
 export const lienRetour = (cle, nom, { retour = false } = {}) =>
   `<a class="bouton-retour" href="#${cle}" ${retour ? "data-retour" : ""}>${icone(TRACES.chevronGauche, 20, 2)}<span
-      class="visuellement-cache">Retour à </span><span class="bouton-retour__nom">${nom}</span></a>`;
+      class="visuellement-cache">${t("retour.vers")}</span><span class="bouton-retour__nom">${nom}</span></a>`;
 
-export const RETOUR = lienRetour("/", "Leçons");
+export const retourLecons = () => lienRetour("/", t("retour.lecons"));
 
-export const RETOUR_EGLISE = lienRetour("/eglise", "L’église");
+export const retourEglise = () => lienRetour("/eglise", t("retour.eglise"));
 
 export let hauteurBarre = 0;
 
@@ -31,7 +32,16 @@ export function ajusterHauteurBarre() {
   document.body.style.paddingTop = `${hauteurBarre}px`;
 }
 
+function traduirePage() {
+  document.documentElement.lang = langueCourante();
+  for (const element of document.querySelectorAll("[data-texte]")) element.textContent = t(element.dataset.texte);
+  for (const element of document.querySelectorAll("[data-texte-aria-label]")) {
+    element.setAttribute("aria-label", t(element.dataset.texteAriaLabel));
+  }
+}
+
 export function installerPage() {
+  traduirePage();
 
   document.querySelector(".saut").addEventListener("click", (evenement) => {
     evenement.preventDefault();

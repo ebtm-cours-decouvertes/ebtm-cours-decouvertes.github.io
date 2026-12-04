@@ -553,6 +553,7 @@ for (const [script, attendu] of [
   ["verifier-contrastes.mjs", /Tous les contrastes atteignent le seuil/],
   ["verifier-contenu.mjs", /^OK/m],
   ["verifier-modules.mjs", /^Modules : OK/m],
+  ["verifier-textes.mjs", /^Textes de l'interface : OK/m],
   ["verifier-versets.mjs", /^OK/m],
   ["comparer-documents-au-pdf.mjs", /^OK/m],
 ])

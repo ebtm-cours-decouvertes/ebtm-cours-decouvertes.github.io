@@ -3,6 +3,7 @@ import { afficherChemin } from "./navigation/routeur.js";
 import { auDoigt, dejaInstallee, surIPhone, versionSafari } from "./outils/appareil.js";
 import { echapper, html } from "./outils/html.js";
 import { MENU_IOS, PARTAGE_IOS } from "./outils/icones.js";
+import { t } from "./outils/textes.js";
 
 const CLE_INVITE = "cours-decouvertes-invite-installation";
 
@@ -10,17 +11,19 @@ let installationDifferee = null;
 
 function etapesIPhone(classe) {
   const version = versionSafari();
-  const partager = `<span class="invite__icone">${PARTAGE_IOS}<span class="visuellement-cache">Partager</span></span>`;
+  const partager = `<span class="invite__icone">${PARTAGE_IOS}<span class="visuellement-cache">${t("installation.iphone.partager")}</span></span>`;
   const premiere = version >= 27
-    ? html`Touchez <span class="invite__icone">${MENU_IOS}<span class="visuellement-cache">le bouton de menu</span></span> dans la barre d’adresse, puis « Partager ».`
-    : html`Touchez ${partager} en bas de l’écran. Si vous ne la voyez pas, touchez <strong>•••</strong> puis « Partager ».`;
+    ? t("installation.iphone.etape1", {
+        menu: html`<span class="invite__icone">${MENU_IOS}<span class="visuellement-cache">${t("installation.iphone.boutonMenu")}</span></span>`,
+      })
+    : t("installation.iphone.etape1Ancien", { partager, points: "<strong>•••</strong>" });
   const deuxieme = version >= 26
-    ? html`Touchez « En voir plus », puis « Sur l’écran d’accueil ».`
-    : html`Faites défiler, puis touchez « Sur l’écran d’accueil ».`;
+    ? t("installation.iphone.etape2")
+    : t("installation.iphone.etape2Ancien");
   return html`<ol class="${classe}">
             <li>${premiere}</li>
             <li>${deuxieme}</li>
-            <li>Touchez « Ajouter ».</li>
+            <li>${t("installation.iphone.etape3")}</li>
           </ol>`;
 }
 
@@ -68,16 +71,15 @@ export function ecranOrdinateur() {
   const adresse = location.origin + location.pathname;
   return html`
       <section class="orientation">
-        <h1 class="page-titre">Cours découvertes</h1>
+        <h1 class="page-titre">${t("application.nom")}</h1>
         <p class="orientation__texte">
-          Ce cours s’utilise sur téléphone ou sur tablette. Scannez ce code avec l’appareil
-          photo de l’un ou de l’autre.
+          ${t("ordinateur.texte")}
         </p>
-        <img class="orientation__qr" src="qr-cours-decouvertes.png" alt="Code à scanner menant à ${echapper(adresse)}" width="320" height="320" />
+        <img class="orientation__qr" src="qr-cours-decouvertes.png" alt="${t("ordinateur.qr", { adresse: echapper(adresse) })}" width="320" height="320" />
         <p class="orientation__adresse">${echapper(adresse)}</p>
         <button type="button" class="bouton-principal bouton-principal--secondaire" data-ordinateur="continuer">
-          Continuer sur cet écran
-        </button>
+          ${t("ordinateur.continuer")}
+</button>
       </section>
     `;
 }
@@ -90,7 +92,7 @@ export function teteAccueil() {
   return html`<div class="accueil-tete">
           <span class="accueil-tete__filigrane" aria-hidden="true"
             style="-webkit-mask-image: url('icones/logo-ebtm-silhouette.png'); mask-image: url('icones/logo-ebtm-silhouette.png')"></span>
-          <h1 class="titre-accueil"><span class="titre-accueil__contour">Cours</span> <span class="titre-accueil__plein">Découvertes</span></h1>
+          <h1 class="titre-accueil"><span class="titre-accueil__contour">${t("accueil.titreContour")}</span> <span class="titre-accueil__plein">${t("accueil.titrePlein")}</span></h1>
         </div>`;
 }
 
@@ -101,30 +103,28 @@ export function ecranInstallation() {
       <section class="installation">
         ${teteAccueil()}
         <p class="installation__texte" role="status">
-          L’application est installée. Elle se trouve sur l’écran d’accueil de votre téléphone,
-          sous le nom « Cours déc. ».
+          ${t("installation.faite", { nom: t("application.nomCourt") })}
         </p>
         <figure class="installation__icone">
-          <img src="icones/icone-maskable-512.png" alt="Icône de l’application : une croix blanche sur un rond violet et rose" width="64" height="64" />
-          <figcaption>Cours déc.</figcaption>
+          <img src="icones/icone-maskable-512.png" alt="${t("installation.icone")}" width="64" height="64" />
+          <figcaption>${t("application.nomCourt")}</figcaption>
         </figure>
       </section>
     `;
   }
   const etapes = installationDifferee
-    ? html`<button type="button" class="bouton-principal" data-invite="installer">Installer</button>`
+    ? html`<button type="button" class="bouton-principal" data-invite="installer">${t("installation.installer")}</button>`
     : surIPhone()
       ? etapesIPhone("etapes-pastilles")
       : html`<ol class="etapes-pastilles">
-            <li>Ouvrez le menu de votre navigateur.</li>
-            <li>Touchez « Installer » ou « Ajouter à l’écran d’accueil ».</li>
+            <li>${t("installation.autres.etape1")}</li>
+            <li>${t("installation.autres.etape2")}</li>
           </ol>`;
   return html`
       <section class="installation">
         ${teteAccueil()}
         <p class="installation__texte">
-          Installez l’application sur votre téléphone : vous l’aurez toujours sur vous, même sans
-          connexion, et vos réponses y seront conservées.
+          ${t("installation.texte")}
         </p>
         ${etapes}
       </section>
@@ -136,40 +136,37 @@ export function inviteInstallation() {
 
   if (installationDifferee) {
     return html`<section class="invite" id="invite-installation">
-        <p class="invite__titre">Installer le cours sur votre téléphone</p>
+        <p class="invite__titre">${t("invite.titre")}</p>
         <p class="invite__texte">
-          Vous le retrouverez avec vos autres applications, il fonctionnera sans connexion, et vos
-          réponses seront conservées.
+          ${t("invite.texte")}
         </p>
-        <button type="button" class="bouton-principal" data-invite="installer">Installer</button>
-        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">Plus tard</button>
+        <button type="button" class="bouton-principal" data-invite="installer">${t("installation.installer")}</button>
+        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">${t("invite.plusTard")}</button>
       </section>`;
   }
 
   if (surIPhone()) {
     return html`<section class="invite" id="invite-installation">
-        <p class="invite__titre">Installer le cours sur votre iPhone</p>
+        <p class="invite__titre">${t("invite.titreIPhone")}</p>
         <p class="invite__texte">
-          Vous le retrouverez avec vos autres applications, il fonctionnera sans connexion, et vos
-          réponses seront conservées.
+          ${t("invite.texte")}
         </p>
         ${etapesIPhone("invite__etapes")}
-        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">Plus tard</button>
+        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">${t("invite.plusTard")}</button>
       </section>`;
   }
 
   if (!apiInstallationAttendue && auDoigt.matches) {
     return html`<section class="invite" id="invite-installation">
-        <p class="invite__titre">Installer le cours sur votre téléphone</p>
+        <p class="invite__titre">${t("invite.titre")}</p>
         <p class="invite__texte">
-          Vous le retrouverez avec vos autres applications, il fonctionnera sans connexion, et vos
-          réponses seront conservées.
+          ${t("invite.texte")}
         </p>
         <ol class="invite__etapes">
-          <li>Ouvrez le menu de votre navigateur.</li>
-          <li>Touchez « Installer » ou « Ajouter à l’écran d’accueil ».</li>
+          <li>${t("installation.autres.etape1")}</li>
+          <li>${t("installation.autres.etape2")}</li>
         </ol>
-        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">Plus tard</button>
+        <button type="button" class="bouton-principal bouton-principal--secondaire" data-invite="plus-tard">${t("invite.plusTard")}</button>
       </section>`;
   }
 

@@ -1,4 +1,5 @@
 import { echapper } from "../outils/html.js";
+import { definirTextes, t } from "../outils/textes.js";
 
 export let index = null;
 
@@ -6,8 +7,12 @@ const leconsChargees = new Map();
 
 export async function chargerJson(chemin) {
   const reponseHttp = await fetch(chemin);
-  if (!reponseHttp.ok) throw new Error(`Chargement impossible : ${chemin} (${reponseHttp.status})`);
+  if (!reponseHttp.ok) throw new Error(t("erreur.chargement", { chemin, statut: reponseHttp.status }));
   return reponseHttp.json();
+}
+
+export async function chargerTextes(langue = "fr") {
+  definirTextes(langue, await chargerJson("contenu/interface.json"));
 }
 
 export async function chargerIndex() {
@@ -44,7 +49,7 @@ export async function chargerLecon(numero) {
   if (leconsChargees.has(numero)) return leconsChargees.get(numero);
   const liste = await chargerIndex();
   const entree = liste.lecons.find((l) => l.numero === numero);
-  if (!entree) throw new Error(`La leçon ${numero} n’existe pas.`);
+  if (!entree) throw new Error(t("contenu.leconAbsente", { numero }));
   const lecon = await chargerJson(`contenu/lecons/${entree.fichier}`);
   leconsChargees.set(numero, lecon);
   return lecon;
@@ -56,7 +61,7 @@ export async function chargerDocument(slug) {
   if (documentsCharges.has(slug)) return documentsCharges.get(slug);
   const liste = await chargerIndex();
   const entree = (liste.documents || []).find((d) => d.slug === slug);
-  if (!entree) throw new Error("Ce document n’existe pas.");
+  if (!entree) throw new Error(t("contenu.documentAbsent"));
   const texte = await chargerJson(`contenu/documents/${entree.fichier}`);
   documentsCharges.set(slug, texte);
   return texte;

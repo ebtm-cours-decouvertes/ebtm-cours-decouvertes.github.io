@@ -6,12 +6,11 @@ import {
 } from "../donnees/contenu.js";
 import { reprendreLecture } from "../interface/lecture.js";
 import { enrichir } from "../interface/liens.js";
-import { boutonAffichage, RETOUR_EGLISE, zoneNavigation } from "../interface/page.js";
+import { boutonAffichage, retourEglise, zoneNavigation } from "../interface/page.js";
 import { afficherDans } from "../navigation/ecran.js";
 import { echapper, html } from "../outils/html.js";
 import { CHEVRON, icone, TRACES } from "../outils/icones.js";
-
-const TITRE_DOCUMENTS = "La foi et les pratiques";
+import { t } from "../outils/textes.js";
 
 export async function afficherEglise() {
   const liste = await chargerIndex();
@@ -39,7 +38,7 @@ export async function afficherEglise() {
       return html`<li>
           <a class="ligne-lecon ligne-lecon--icone ligne-lecon--detail" href="${echapper(l.adresse)}" target="_blank" rel="noopener">
             ${icone(l.icone === "plan" ? TRACES.plan : TRACES.externe, 20, 1.6)}
-            <span class="ligne-lecon__titre">${echapper(l.titre)}<span class="visuellement-cache"> (s’ouvre dans le navigateur)</span></span>
+            <span class="ligne-lecon__titre">${echapper(l.titre)}<span class="visuellement-cache">${t("lienExterne")}</span></span>
             ${l.detail ? html`<span class="ligne-lecon__detail">${echapper(l.detail)}</span>` : ""}
           </a>
         </li>`;
@@ -57,13 +56,13 @@ export async function afficherEglise() {
           <ul class="liste-lignes">${b.lignes.map(ligneInfo).join("")}</ul>`
     )
     .join("");
+
   afficherDans(
     html`
-        <h1 class="titre-page">L’église</h1>
-        ${documents ? html`<h2 class="titre-section">${TITRE_DOCUMENTS}</h2><ul class="liste-lignes">${documents}</ul>` : ""}
+        <h1 class="titre-page">${t("eglise.titre")}</h1>
+        ${documents ? html`<h2 class="titre-section">${t("eglise.documents")}</h2><ul class="liste-lignes">${documents}</ul>` : ""}
         ${blocs}
-      `,
-    "L’église"
+      `,    t("eglise.titre")
   );
 }
 
@@ -83,7 +82,7 @@ function enrichirDocument(texte, reperes) {
     sortie +=
       simple(avant) +
       `<span class="ref-groupe">${echapper(ouvrante)}<button type="button" class="ref" data-ref="${echapper(cle)}" ` +
-      `aria-label="Lire le passage ${echapper(cle)}">${echapper(texte.slice(debut, fin))}</button>${echapper(fermante)}</span>`;
+      `aria-label="${t("references.lire", { ref: echapper(cle) })}">${echapper(texte.slice(debut, fin))}</button>${echapper(fermante)}</span>`;
     curseur = fin + fermante.length;
   }
   return sortie + simple(texte.slice(curseur));
@@ -126,7 +125,7 @@ export async function afficherDocument(slug) {
     texte.titre
   );
 
-  zoneNavigation.innerHTML = RETOUR_EGLISE;
+  zoneNavigation.innerHTML = retourEglise();
   boutonAffichage.hidden = false;
   reprendreLecture(`document/${slug}`);
 }

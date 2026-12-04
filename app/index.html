@@ -22,16 +22,16 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <a class="saut" href="#principal">Aller au contenu</a>
+    <a class="saut" href="#principal" data-texte="page.saut">Aller au contenu</a>
     <div class="barre" id="barre">
       <header class="entete">
         <div class="entete__contenu">
           <div id="zone-navigation"></div>
           <p class="marque__titre" id="titre-barre"></p>
 
-          <button class="bouton-barre bouton-barre--texte" id="modifier-notes" type="button" aria-pressed="false" hidden>Modifier</button>
+          <button class="bouton-barre bouton-barre--texte" id="modifier-notes" type="button" aria-pressed="false" data-texte="notes.modifier" hidden>Modifier</button>
 
-          <button class="bouton-barre" id="ouvrir-reglages" type="button" aria-label="Affichage : taille du texte et apparence" hidden>Aa</button>
+          <button class="bouton-barre" id="ouvrir-reglages" type="button" aria-label="Affichage : taille du texte et apparence" data-texte-aria-label="page.affichage" hidden>Aa</button>
         </div>
       </header>
       <div id="zone-onglets"></div>
@@ -41,12 +41,12 @@
       <p class="texte-doux" style="text-align: center; padding: 3rem 0">Chargement…</p>
     </main>
 
-    <nav class="navigation" id="navigation" aria-label="Navigation principale" hidden>
+    <nav class="navigation" id="navigation" aria-label="Navigation principale" data-texte-aria-label="page.navigation" hidden>
       <span class="navigation__bulle" aria-hidden="true"></span>
-      <a class="navigation__onglet" href="#/" data-onglet="/">Cours</a>
-      <a class="navigation__onglet" href="#/notes" data-onglet="/notes">Notes</a>
-      <a class="navigation__onglet" href="#/eglise" data-onglet="/eglise">L’église</a>
-      <a class="navigation__onglet" href="#/plus" data-onglet="/plus">Plus</a>
+      <a class="navigation__onglet" href="#/" data-onglet="/" data-texte="page.onglets.cours">Cours</a>
+      <a class="navigation__onglet" href="#/notes" data-onglet="/notes" data-texte="page.onglets.notes">Notes</a>
+      <a class="navigation__onglet" href="#/eglise" data-onglet="/eglise" data-texte="page.onglets.eglise">L’église</a>
+      <a class="navigation__onglet" href="#/plus" data-onglet="/plus" data-texte="page.onglets.plus">Plus</a>
     </nav>
 
     <noscript>
@@ -90,6 +90,7 @@
     <link rel="modulepreload" href="js/outils/appareil.js" />
     <link rel="modulepreload" href="js/outils/html.js" />
     <link rel="modulepreload" href="js/outils/icones.js" />
+    <link rel="modulepreload" href="js/outils/textes.js" />
     <link rel="modulepreload" href="js/reglages.js" />
     <script type="module" src="js/main.js"></script>
   </body>

@@ -1,5 +1,6 @@
 import { annoncer } from "../interface/annonce.js";
 import { hauteurBarre, principal } from "../interface/page.js";
+import { t } from "../outils/textes.js";
 import { etiquetteDe, notesValides } from "./donnees.js";
 
 export const espacesSimples = (texte) => texte.replace(/\s+/g, " ").trim();
@@ -84,7 +85,7 @@ function envelopper(bloc, debut, fin, note) {
   if (marques.length) {
     const nom = document.createElement("span");
     nom.className = "visuellement-cache hors-texte";
-    nom.textContent = `Note « ${etiquetteDe(note.etiquette).nom} » : `;
+    nom.textContent = t("notes.passage", { sorte: etiquetteDe(note.etiquette).nom });
     marques[0].prepend(nom);
 
     marques[0].tabIndex = 0;
@@ -149,7 +150,7 @@ export function rendreFocusAuPassage(id) {
 export function montrerNoteDansLecon(id) {
   const marques = principal.querySelectorAll(`mark.note-passage[data-note="${id}"]`);
   if (!marques.length) {
-    annoncer("Ce passage n’a pas été retrouvé dans la leçon.");
+    annoncer(t("notes.passageIntrouvable"));
     return;
   }
   const y = marques[0].getBoundingClientRect().top + window.scrollY - hauteurBarre - window.innerHeight * 0.2;

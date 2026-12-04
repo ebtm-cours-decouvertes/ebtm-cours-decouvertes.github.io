@@ -1,3 +1,5 @@
+import { langueCourante } from "./textes.js";
+
 export function echapper(texte) {
   return String(texte)
     .replace(/&/g, "&amp;")
@@ -7,6 +9,7 @@ export function echapper(texte) {
 }
 
 export function typographie(html) {
+  if (langueCourante() !== "fr") return html;
   return horsBalises(html, (texte) => texte.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0"));
 }
 

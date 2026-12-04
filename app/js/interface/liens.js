@@ -1,5 +1,6 @@
 import { motifReferences } from "../donnees/contenu.js";
 import { echapper, horsBalises, typographie } from "../outils/html.js";
+import { t } from "../outils/textes.js";
 
 export function enrichir(texte, { references = true } = {}) {
   const base = typographie(
@@ -31,7 +32,7 @@ function lierReferences(html) {
       avecPonctuation,
       (tout, ouvrante, ref, ponctuation) =>
         `<span class="ref-groupe">${ouvrante}<button type="button" class="ref" data-ref="${ref}" ` +
-        `aria-label="Lire le passage ${ref}">${ref}</button>${ponctuation}</span>`
+        `aria-label="${t("references.lire", { ref })}">${ref}</button>${ponctuation}</span>`
     )
   );
 }

@@ -1,13 +1,25 @@
 import { index } from "../donnees/contenu.js";
 import { enregistrerEtat, etat } from "../donnees/enregistrement.js";
+import { t } from "../outils/textes.js";
+
+const sorte = (cle, ecrire) => ({
+  cle,
+  ecrire,
+  get nom() {
+    return t(`notes.sortes.${cle}.nom`);
+  },
+  get invite() {
+    return t(`notes.sortes.${cle}.invite`);
+  },
+});
 
 export const ETIQUETTES = [
-  { cle: "comprends", nom: "Pas compris", ecrire: false, invite: "Ce que je n’ai pas compris…" },
-  { cle: "question", nom: "Ma question", ecrire: true, invite: "Ce que je veux demander…" },
-  { cle: "vivre", nom: "À vivre", ecrire: true, invite: "Ce que je veux changer…" },
-  { cle: "prier", nom: "Pour prier", ecrire: true, invite: "Ma prière…" },
-  { cle: "encourage", nom: "Ça m’encourage", ecrire: false, invite: "Pourquoi ce passage m’encourage…" },
-  { cle: "retenir", nom: "À retenir", ecrire: false, invite: "Pourquoi je veux le retenir…" },
+  sorte("comprends", false),
+  sorte("question", true),
+  sorte("vivre", true),
+  sorte("prier", true),
+  sorte("encourage", false),
+  sorte("retenir", false),
 ];
 
 export const etiquetteDe = (cle) => ETIQUETTES.find((e) => e.cle === cle) || ETIQUETTES[1];

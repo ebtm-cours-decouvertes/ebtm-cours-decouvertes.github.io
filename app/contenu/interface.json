@@ -1,0 +1,299 @@
+{
+  "application": {
+    "nom": "Cours découvertes",
+    "titreOnglet": "{titre} — Cours découvertes",
+    "nomCourt": "Cours déc."
+  },
+  "erreur": {
+    "titre": "Un problème est survenu.",
+    "connexion": "La première ouverture demande une connexion internet ; ensuite l’application fonctionne hors ligne.",
+    "titreOnglet": "Erreur",
+    "chargement": "Chargement impossible : {chemin} ({statut})"
+  },
+  "stockage": {
+    "bloque": "L’enregistrement sur cet appareil est bloqué (navigation privée ou stockage plein).",
+    "perte": "Vos réponses ne seront pas conservées après fermeture."
+  },
+  "retour": {
+    "vers": "Retour à ",
+    "lecons": "Leçons",
+    "eglise": "L’église"
+  },
+  "references": {
+    "lire": "Lire le passage {ref}"
+  },
+  "confirmation": {
+    "annuler": "Annuler"
+  },
+  "loupe": {
+    "nom": "Image agrandie",
+    "fermer": "Fermer l’image agrandie"
+  },
+  "fenetre": {
+    "fermer": "Fermer"
+  },
+  "verset": {
+    "indisponible": "Le texte de ce passage n’est pas disponible dans l’application."
+  },
+  "contenu": {
+    "leconAbsente": "La leçon {numero} n’existe pas.",
+    "documentAbsent": "Ce document n’existe pas."
+  },
+  "notes": {
+    "sortes": {
+      "comprends": {
+        "nom": "Pas compris",
+        "invite": "Ce que je n’ai pas compris…"
+      },
+      "question": {
+        "nom": "Ma question",
+        "invite": "Ce que je veux demander…"
+      },
+      "vivre": {
+        "nom": "À vivre",
+        "invite": "Ce que je veux changer…"
+      },
+      "prier": {
+        "nom": "Pour prier",
+        "invite": "Ma prière…"
+      },
+      "encourage": {
+        "nom": "Ça m’encourage",
+        "invite": "Pourquoi ce passage m’encourage…"
+      },
+      "retenir": {
+        "nom": "À retenir",
+        "invite": "Pourquoi je veux le retenir…"
+      }
+    },
+    "aide": {
+      "exemple": {
+        "question": "« Que faut-il que je fasse pour être sauvé ? »",
+        "debut": "Troublé, un geôlier au premier siècle a demandé un jour à deux responsables chrétiens : ",
+        "reference": "(Actes 16.30)",
+        "suite": "C’est en effet la question la plus importante qui soit."
+      },
+      "titre": "Prendre une note dans une leçon",
+      "etape1": "Appuyez longuement sur un mot, puis faites glisser les poignées bleues pour choisir un mot, plusieurs mots ou toute une phrase.",
+      "etape2": "Touchez un type de note : {sortes}.",
+      "suite": "Le passage se colore et la note se range ici, par leçon. Pour écrire, touchez le passage coloré.",
+      "dansLaLecon": "Dans la leçon",
+      "dansNotes": "Dans Notes"
+    },
+    "aucune": "Aucune note pour l’instant.",
+    "supprimees": {
+      "titre": "Récemment supprimées"
+    },
+    "titre": "Notes",
+    "nombre": {
+      "one": "{n} note",
+      "other": "{n} notes"
+    },
+    "vider": {
+      "bouton": "Tout supprimer",
+      "oui": "Oui, supprimer",
+      "refus": "Attention : cet appareil refuse d’enregistrer. Les notes restent ici.",
+      "question": {
+        "one": "Supprimer définitivement ces {n} notes ? Elles ne pourront plus être récupérées.",
+        "other": "Supprimer définitivement ces {n} notes ? Elles ne pourront plus être récupérées."
+      },
+      "fait": "Notes supprimées.",
+      "questionUne": "Supprimer définitivement cette note ? Elle ne pourra plus être récupérée.",
+      "faitUne": "Note supprimée."
+    },
+    "origine": "Leçon {numero} · {sorte}",
+    "recuperer": "Récupérer",
+    "plusAucune": "Plus aucune note ici.",
+    "citation": "« {passage} »",
+    "laNote": " la note « {passage} »",
+    "plusAucuneLecon": "Plus aucune note dans cette leçon.",
+    "titreOngletLecon": "Notes, leçon {numero}",
+    "retirer": "Retirer",
+    "titreOngletDossier": "{sorte}, leçon {numero}",
+    "lecon": "Leçon {numero}",
+    "nExistePlus": "Cette note n’existe plus.",
+    "dejaUneNote": "Ce passage porte déjà une autre note : retirez-la d’abord.",
+    "recupererRefus": "Attention : cet appareil refuse d’enregistrer. La note reste ici.",
+    "recuperee": "Note récupérée.",
+    "fenetre": {
+      "ok": "OK",
+      "voir": "Voir dans la leçon",
+      "ecrit": "Ce que j’écris",
+      "type": "Type de note",
+      "retirer": {
+        "bouton": "Retirer cette note",
+        "question": "Retirer cette note ? Le passage ne sera plus coloré.",
+        "oui": "Oui, retirer"
+      },
+      "refus": "Attention : cet appareil refuse d’enregistrer. Votre note sera perdue."
+    },
+    "selection": {
+      "nom": "Noter ce passage",
+      "refus": "Attention : cet appareil refuse d’enregistrer. Cette note sera perdue.",
+      "note": "Noté : {sorte}"
+    },
+    "modifier": "Modifier",
+    "retraitRefus": "Attention : cet appareil refuse d’enregistrer. La note reviendra.",
+    "passage": "Note « {sorte} » : ",
+    "passageIntrouvable": "Ce passage n’a pas été retrouvé dans la leçon.",
+    "retirees": {
+      "one": "{n} notes retirées.",
+      "other": "{n} notes retirées."
+    },
+    "retireeUne": "Note retirée."
+  },
+  "reglages": {
+    "affichage": "Affichage",
+    "taille": {
+      "titre": "Taille du texte",
+      "reduire": "Réduire la taille du texte",
+      "moins": "A−",
+      "agrandir": "Agrandir la taille du texte",
+      "plus": "A+",
+      "petit": "Petit",
+      "normal": "Normal",
+      "grand": "Grand",
+      "tresGrand": "Très grand"
+    },
+    "apparence": {
+      "titre": "Apparence",
+      "systeme": "Système",
+      "clair": "Clair",
+      "sombre": "Sombre"
+    }
+  },
+  "partage": {
+    "titre": "Partager le cours",
+    "agrandir": "Agrandir le code QR",
+    "qr": "Code QR du cours découvertes",
+    "indice": "Toucher pour agrandir",
+    "scanner": "À scanner avec l’appareil photo",
+    "bouton": "Partager le lien",
+    "copier": "Copier le lien",
+    "copie": "Lien copié.",
+    "copieImpossible": "Copie impossible. L’adresse : {lien}"
+  },
+  "installation": {
+    "titre": "Installation",
+    "bouton": "Installer l’application",
+    "pourquoi": "Le cours reste sur votre appareil, fonctionne sans connexion, et vos réponses sont à l’abri du ménage que fait le navigateur.",
+    "titreOnglet": "Installer",
+    "iphone": {
+      "partager": "Partager",
+      "boutonMenu": "le bouton de menu",
+      "etape1": "Touchez {menu} dans la barre d’adresse, puis « Partager ».",
+      "etape1Ancien": "Touchez {partager} en bas de l’écran. Si vous ne la voyez pas, touchez {points} puis « Partager ».",
+      "etape2": "Touchez « En voir plus », puis « Sur l’écran d’accueil ».",
+      "etape2Ancien": "Faites défiler, puis touchez « Sur l’écran d’accueil ».",
+      "etape3": "Touchez « Ajouter »."
+    },
+    "faite": "L’application est installée. Elle se trouve sur l’écran d’accueil de votre téléphone, sous le nom « {nom} ».",
+    "icone": "Icône de l’application : une croix blanche sur un rond violet et rose",
+    "texte": "Installez l’application sur votre téléphone : vous l’aurez toujours sur vous, même sans connexion, et vos réponses y seront conservées.",
+    "installer": "Installer",
+    "autres": {
+      "etape1": "Ouvrez le menu de votre navigateur.",
+      "etape2": "Touchez « Installer » ou « Ajouter à l’écran d’accueil »."
+    }
+  },
+  "donnees": {
+    "titre": "Mes réponses et mes notes",
+    "confidentialite": "Elles restent sur cet appareil : ni l’église ni l’enseignant n’y ont accès.",
+    "effacer": {
+      "bouton": "Effacer toutes mes réponses",
+      "oui": "Oui, tout effacer",
+      "fait": "Vos réponses ont été effacées.",
+      "question": "Êtes-vous sûr ? Toutes vos réponses, vos notes, les versets cochés et les leçons terminées seront effacés de cet appareil. C’est définitif, et ils ne sont enregistrés nulle part ailleurs."
+    }
+  },
+  "plus": {
+    "titre": "Plus"
+  },
+  "aPropos": {
+    "titre": "À propos du cours",
+    "donnees": {
+      "titre": "Vos données",
+      "ou": "Vos réponses, vos notes, les versets cochés et les leçons terminées restent sur cet appareil. Ni l’église ni l’enseignant n’y ont accès. Si vous effacez les données de votre navigateur ou changez de téléphone, ils seront perdus.",
+      "installer": "Installer le cours sur votre écran d’accueil les met à l’abri : sans installation, le navigateur peut faire le ménage de lui-même au bout de quelques jours sans visite."
+    },
+    "version": "Version {version}",
+    "titreOnglet": "À propos"
+  },
+  "eglise": {
+    "documents": "La foi et les pratiques",
+    "titre": "L’église"
+  },
+  "lienExterne": " (s’ouvre dans le navigateur)",
+  "accueil": {
+    "lecon": "Leçon ",
+    "terminee": "Terminée",
+    "titreContour": "Cours",
+    "titrePlein": "Découvertes"
+  },
+  "lecon": {
+    "onglets": {
+      "lecture": "Lecture",
+      "versets": "Versets",
+      "questions": "Questions",
+      "nom": "Parties de la leçon",
+      "aApprendre": {
+        "one": "{n} à apprendre",
+        "other": "{n} à apprendre"
+      }
+    },
+    "titreCache": "Leçon {numero} · ",
+    "pages": "Pages {pages} du livret",
+    "titreOngletLecon": "Leçon {numero} · {titre} — {onglet}",
+    "titreOnglet": "Leçon {numero} · {titre}",
+    "entrainer": "S’entraîner aux versets",
+    "agrandirImage": "Agrandir l’image",
+    "fin": {
+      "terminee": "Leçon terminée.",
+      "toutes": "Toutes les leçons",
+      "nonTerminee": "Marquer comme non terminée",
+      "marquer": "Marquer la leçon comme terminée",
+      "invite": "Quand vous avez lu la leçon, marquez-la comme terminée.",
+      "inviteAvecQuestions": "Quand vous avez lu la leçon et répondu aux questions, marquez-la comme terminée."
+    },
+    "versetsAApprendre": "Versets à apprendre par cœur :"
+  },
+  "versets": {
+    "sourceSegond": "Texte : Bible Louis Segond 1910",
+    "modes": {
+      "nom": "Mode d’affichage du verset",
+      "complet": "Texte complet",
+      "lettres": "Premières lettres",
+      "cache": "Caché"
+    },
+    "masque": "Verset masqué."
+  },
+  "questions": {
+    "numero": "Question {numero}",
+    "reciter": "Je sais les réciter par cœur",
+    "invite": "Votre réponse…",
+    "surCetAppareil": "Vos réponses restent sur cet appareil.",
+    "refus": "Attention : cet appareil refuse d’enregistrer. Votre réponse sera perdue."
+  },
+  "ordinateur": {
+    "texte": "Ce cours s’utilise sur téléphone ou sur tablette. Scannez ce code avec l’appareil photo de l’un ou de l’autre.",
+    "qr": "Code à scanner menant à {adresse}",
+    "continuer": "Continuer sur cet écran"
+  },
+  "invite": {
+    "titreIPhone": "Installer le cours sur votre iPhone",
+    "titre": "Installer le cours sur votre téléphone",
+    "texte": "Vous le retrouverez avec vos autres applications, il fonctionnera sans connexion, et vos réponses seront conservées.",
+    "plusTard": "Plus tard"
+  },
+  "page": {
+    "saut": "Aller au contenu",
+    "affichage": "Affichage : taille du texte et apparence",
+    "navigation": "Navigation principale",
+    "onglets": {
+      "cours": "Cours",
+      "notes": "Notes",
+      "eglise": "L’église",
+      "plus": "Plus"
+    }
+  }
+}

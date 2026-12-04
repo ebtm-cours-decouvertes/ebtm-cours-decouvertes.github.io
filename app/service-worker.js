@@ -1,4 +1,4 @@
-const VERSION = "2026-12-04-3";
+const VERSION = "2026-12-04-4";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -41,6 +41,7 @@ const FICHIERS = [
   "./js/outils/appareil.js",
   "./js/outils/html.js",
   "./js/outils/icones.js",
+  "./js/outils/textes.js",
   "./js/reglages.js",
   "./polices/inter-tight.woff2",
   "./polices/bricolage-grotesque.woff2",
@@ -53,6 +54,7 @@ const FICHIERS = [
   "./icones/logo-ebtm-silhouette.png",
   "./qr-cours-decouvertes.png",
   "./contenu/index.json",
+  "./contenu/interface.json",
   "./contenu/a-propos.json",
   "./contenu/eglise.json",
   "./contenu/versets.json",

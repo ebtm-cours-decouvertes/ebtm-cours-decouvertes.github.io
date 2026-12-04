@@ -23,6 +23,7 @@ import { glisserPourFermer } from "../interface/glisser.js";
 import { figerPage, libererPage } from "../interface/lecture.js";
 import { principal } from "../interface/page.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "../navigation/fenetres.js";
+import { t } from "../outils/textes.js";
 import { estRetiree, etiquetteDe, ETIQUETTES } from "./donnees.js";
 import { rafraichirNotes } from "./liste.js";
 import { espacesSimples, peindreNotes, rendreFocusAuPassage } from "./passages.js";
@@ -42,16 +43,16 @@ function creerFenetreNote() {
     <div class="feuille__carte" role="dialog" aria-modal="true" aria-labelledby="note-titre">
       <div class="feuille__entete">
         <p class="feuille__titre" id="note-titre"></p>
-        <button type="button" class="feuille__fermer feuille__ok">OK</button>
+        <button type="button" class="feuille__fermer feuille__ok">${t("notes.fenetre.ok")}</button>
       </div>
       <div class="feuille__corps feuille__corps--note">
         <p class="note-fenetre__lecon"></p>
         <blockquote class="note-fenetre__passage"></blockquote>
-        <a class="note-fenetre__voir" href="#/" data-aller-note="" hidden>Voir dans la leçon</a>
-        <label class="visuellement-cache" for="note-ecrit">Ce que j’écris</label>
+        <a class="note-fenetre__voir" href="#/" data-aller-note="" hidden>${t("notes.fenetre.voir")}</a>
+        <label class="visuellement-cache" for="note-ecrit">${t("notes.fenetre.ecrit")}</label>
         <textarea id="note-ecrit" class="note-fenetre__ecrit" rows="3" autocomplete="off" autocapitalize="sentences"></textarea>
         <p class="question__etat note-fenetre__etat" aria-live="polite"></p>
-        <p class="visuellement-cache" id="note-choix-titre">Type de note</p>
+        <p class="visuellement-cache" id="note-choix-titre">${t("notes.fenetre.type")}</p>
         <div class="note-fenetre__choix" role="group" aria-labelledby="note-choix-titre">
           ${ETIQUETTES.map(
             (e) =>
@@ -67,9 +68,10 @@ function creerFenetreNote() {
   zoneRetrait = fenetreNote.querySelector(".note-fenetre__retrait");
 }
 
-const BOUTON_RETRAIT = boutonEnDeuxTemps("retirer", "Retirer cette note");
+const boutonRetrait = () => boutonEnDeuxTemps("retirer", t("notes.fenetre.retirer.bouton"));
 
-const CONFIRMATION_RETRAIT = questionEnDeuxTemps("retirer", "Retirer cette note ? Le passage ne sera plus coloré.", "Oui, retirer");
+const confirmationRetrait = () =>
+  questionEnDeuxTemps("retirer", t("notes.fenetre.retirer.question"), t("notes.fenetre.retirer.oui"));
 
 function calerSurZoneVisible() {
   if (!zoneVisible) return;
@@ -121,12 +123,12 @@ export function ouvrirNote(id, { ecrire = false, depuisListe = false, aussitot =
   voir.dataset.allerNote = id;
   const lecon = index && index.lecons.find((l) => l.numero === Number(note.lecon));
   fenetreNote.querySelector(".note-fenetre__lecon").textContent = lecon
-    ? `Leçon ${lecon.numero} · ${lecon.titre}`
-    : `Leçon ${note.lecon}`;
+    ? t("lecon.titreOnglet", { numero: lecon.numero, titre: lecon.titre })
+    : t("notes.lecon", { numero: note.lecon });
   fenetreNote.querySelector(".note-fenetre__passage").textContent = espacesSimples(note.texte);
   zoneEcrit.value = note.ecrit || "";
   fenetreNote.querySelector(".note-fenetre__etat").textContent = "";
-  zoneRetrait.innerHTML = BOUTON_RETRAIT;
+  zoneRetrait.innerHTML = boutonRetrait();
   habillerFenetreNote(note);
 
   if (!parHistorique) entrerFenetre({ type: "note", id, depuisListe });
@@ -188,7 +190,7 @@ function enregistrerEcrit() {
   const ok = enregistrerEtat();
   fenetreNote.querySelector(".note-fenetre__etat").textContent = ok
     ? ""
-    : "Attention : cet appareil refuse d’enregistrer. Votre note sera perdue.";
+    : t("notes.fenetre.refus");
 }
 
 export function installerFenetreNote() {
@@ -236,7 +238,7 @@ export function installerFenetreNote() {
     }
     const retrait = evenement.target.closest('[data-retirer="demander"]');
     if (!retrait) return;
-    demanderConfirmation(CONFIRMATION_RETRAIT, retrait).then((oui) => {
+    demanderConfirmation(confirmationRetrait(), retrait).then((oui) => {
       if (!oui || !feuilleOuverte(fenetreNote)) return;
       const id = noteOuverte;
       enregistrerReponseEnAttente();

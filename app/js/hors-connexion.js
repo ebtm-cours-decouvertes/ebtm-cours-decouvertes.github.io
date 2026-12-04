@@ -27,10 +27,12 @@ export function installerHorsConnexion() {
       }
     }, 1000);
   } else if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
+
+    const enregistrer = () =>
       navigator.serviceWorker.register("./service-worker.js").catch((erreur) => {
         console.warn("Mode hors connexion indisponible :", erreur);
       });
-    });
+    if (document.readyState === "complete") enregistrer();
+    else window.addEventListener("load", enregistrer);
   }
 }
