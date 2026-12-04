@@ -159,15 +159,15 @@ const PAIRES = [
   ["pastille « À retenir » sur passage", "point-retenir", "note-retenir", 3],
   // Le petit message du bas : couleurs du texte et du fond inversées.
   ["message du bas", "fond", "encre", 4.5],
-  // Design « Épure » (26 novembre 2026) : bouton principal, filet épais, leçon en cours,
+  // Design « Épure » (26 novembre 2026) : bouton principal, filet épais,
   // réponse relue, barre de navigation du bas.
   ["texte du bouton principal", "sur-bouton", "bouton", 4.5],
   ["filet épais sur la page", "filet-fort", "fond", 3],
-  ["magenta « En cours » sur teinte", "magenta", "teinte", 4.5],
-  // Leçon en cours et invitation à installer : fond gris léger (26 novembre 2026).
+  ["magenta sur teinte", "magenta", "teinte", 4.5],
+  // Invitation à installer : fond gris léger (26 novembre 2026).
   ["texte sur gris léger", "encre", "gris-leger", 4.5],
-  ["numéro violet sur gris léger", "violet", "gris-leger", 4.5],
-  ["magenta « En cours » sur gris léger", "magenta", "gris-leger", 4.5],
+  ["violet sur gris léger", "violet", "gris-leger", 4.5],
+  ["magenta sur gris léger", "magenta", "gris-leger", 4.5],
   ["texte adouci sur gris léger", "texte-doux", "gris-leger", 4.5],
   ["texte adouci sur teinte", "texte-doux", "teinte", 4.5],
   ["onglet inactif de la barre du bas", "nav-texte", "fond", 4.5],

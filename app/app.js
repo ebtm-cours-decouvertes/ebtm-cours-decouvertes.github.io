@@ -122,12 +122,6 @@
     return n;
   }
 
-  function statutLecon(lecon) {
-    if (etat.terminees[lecon.numero]) return "terminee";
-    if (nbReponses(lecon) > 0) return "en-cours";
-    return "a-commencer";
-  }
-
   let index = null;
   const leconsChargees = new Map();
 
@@ -1297,19 +1291,12 @@
 
     const lignes = liste.lecons
       .map((lecon) => {
-        const statut = statutLecon(lecon);
-        const etat =
-          statut === "terminee"
-            ? html`<span class="ligne-lecon__etat">Terminée</span>`
-            : statut === "en-cours"
-              ? html`<span class="ligne-lecon__etat ligne-lecon__etat--en-cours"><span class="point" aria-hidden="true"></span>En cours</span>`
-              : "";
+        const terminee = Boolean(etat.terminees[lecon.numero]);
         return html`
           <li>
-            <a class="ligne-lecon ligne-lecon--${statut}" href="#/lecon/${lecon.numero}">
+            <a class="ligne-lecon${terminee ? " ligne-lecon--terminee" : ""}" href="#/lecon/${lecon.numero}">
               <span class="ligne-lecon__numero"><span class="visuellement-cache">Leçon </span>${deuxChiffres(lecon.numero)}</span>
-              <span class="ligne-lecon__titre">${echapper(lecon.titre)}</span>
-              ${etat}
+              <span class="ligne-lecon__titre">${echapper(lecon.titre)}${terminee ? html`<span class="ligne-lecon__etat">Terminée</span>` : ""}</span>
             </a>
           </li>
         `;

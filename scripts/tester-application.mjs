@@ -1087,7 +1087,6 @@ test("3 · Réponses et réglages", "une réponse saisie est gardée (pause, cha
   await page.evaluate(() => (location.hash = "/"));
   await repos(page);
   t.verifier(((await etatEnregistre(page)).reponses[1] || {})[3] === "Écrit juste avant de partir", "une réponse tapée juste avant de changer d'écran est perdue");
-  t.verifier((await page.locator('a.ligne-lecon[href="#/lecon/1"] .ligne-lecon__etat--en-cours').count()) === 1, "l'accueil ne montre pas la leçon 1 « En cours »");
 
   // Tapée puis page rechargée aussitôt.
   await aller(page, "/lecon/1/questions");
