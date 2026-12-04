@@ -1,0 +1,205 @@
+{
+  "numero": 7,
+  "slug": "la-priere",
+  "titre": "Das Gebet",
+  "pages": "27-30",
+  "introduction": [
+    "Wenn man vom Gebet reden hört, kommen einem unweigerlich bestimmte, sehr verbreitete (und wenig anziehende) Klischees in den Sinn. Man stellt sich einen asketischen Ordensmann vor, der in einer dunklen Ecke eines Raumes kniet oder durch die langen Gänge eines Klosters geht, ein Buch in der Hand oder einen Rosenkranz hinter dem Rücken, und der eifrig vorgefertigte Gebete liest oder wiederholt, oft zu festgelegten Stunden des Tages.",
+    "Ganz allgemein wird man feststellen, dass es das Gebet in der einen oder anderen Form in jeder Religion gibt. Selbst unsere säkulare Gesellschaft, die sich Gottes entledigt hat, konnte nicht anders, als die so entstandene Leere durch Praktiken zu füllen, die das Gebet nachahmen, wie Meditation, Yoga und Entspannungsübungen, ganz zu schweigen vom Okkultismus und von der Anrufung der Toten und der Geister.",
+    {
+      "type": "encadre",
+      "titre": "Was ist Gebet?",
+      "texte": "Das Gebet ist ein Darbringen unserer Wünsche vor Gott, im Namen Christi, im Blick auf Dinge, die seinem Willen gefallen, begleitet vom Bekenntnis unserer Sünden und vom Ausdruck lebhafter Dankbarkeit für all seine Wohltaten.\nAus einem Kinderkatechismus (1647)"
+    },
+    "Diese Vorstellung vom Gebet ist weit davon entfernt, die biblische Sicht wiederzugeben. Das Gebet ist vor allem der Ausdruck unseres Glaubens an Gott und unserer Abhängigkeit von ihm als dem einzigen Retter; es ist der Ausdruck einer Liebesbeziehung zwischen dem himmlischen Vater und seinem Kind. In dieser Lektion betrachten wir die christliche Praxis des Gebets, indem wir zuerst sehen, was es nicht ist, und dann, was es ist."
+  ],
+  "sections": [
+    {
+      "titre": "Was das Gebet nicht ist",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Ein Mittel, um Punkte zu sammeln"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In den meisten Religionen ist das Gebet ein verdienstvolles Werk. Bewusst oder unbewusst beten die Menschen, um bei Gott „Punkte“ zu sammeln und um bei ihm und bei den anderen gut angesehen zu sein. Bei dieser Vorstellung vom Gebet liegt der Schwerpunkt auf der Zahl der im Gebet verbrachten Stunden, der Länge der Gebete, dem Einhalten fester Zeiten, dem Wiederholen von Formeln usw. Jesus hat diese Art, das Gebet zu praktizieren, jedoch kritisiert und gezeigt, dass sie zu Heuchelei, Oberflächlichkeit und Selbstgerechtigkeit führt: *„Wenn ihr betet, seid nicht wie die Heuchler, die gern in den Synagogen und an den Straßenecken stehen und beten, um von den Menschen gesehen zu werden“* (Matthäus 6,5)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Ein Mittel, um Gott zu informieren"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Andere betrachten das Gebet als eine Informationssitzung, um Gott über die Angelegenheiten und Bedürfnisse des Lebens auf dem Laufenden zu halten. Aber in Matthäus 6,8 sagt Jesus uns: *„Seid ihnen nicht gleich; denn euer Vater weiß, was ihr braucht, bevor ihr ihn bittet.“* Gott ist nicht an den Inhalt unserer Gebete gebunden. Zum Glück hängen seine Versorgung und seine Erhörung nicht von einer vollkommenen Formulierung ab. Es kommt sogar vor, dass *„wir nicht wissen, was wir in unseren Gebeten bitten sollen“* (Römer 8,26); in diesem Fall können wir uns Gott anvertrauen, der es besser weiß als wir und der versprochen hat, für all unsere Bedürfnisse zu sorgen. Er tut gern *„unendlich mehr als alles, was wir erbitten oder erdenken“* (Epheser 3,20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Natürlich wäre das andere Extrem zu sagen: „Warum beten, wenn Gott es schon weiß?“ Wenn Gott nicht informiert werden muss, sind wir es, die mit ihm reden müssen. Zu unserem Besten lädt Gott uns zum Gebet ein: *„Sorgt euch um nichts; sondern bringt in allem eure Anliegen durch Gebet und Flehen mit Danksagung vor Gott. Und der Friede Gottes, der allen Verstand übersteigt, wird eure Herzen und eure Gedanken in Jesus Christus bewahren.“* (Philipper 4,6-7). Dieser Vers sagt, dass das Gebet das Gegenmittel gegen die Sorge ist und es ermöglicht, sie durch einen übernatürlichen Frieden zu ersetzen."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Ein Automat"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Das Gebet ist auch kein „Segensautomat“. Viele greifen zum Gebet, nur um eine passende Regelung für eine Lage zu erreichen. Jakobus deckt die Neigung des menschlichen Herzens auf: *„Ihr bittet und empfangt nicht, weil ihr übel bittet, um eure Leidenschaften zu befriedigen“* (Jakobus 4,3). In diesem Fall ist Gott nur als Pannenhelfer von Interesse, wie der Geist aus der Lampe. Doch wenn Sie so beten, laufen Sie Gefahr, in Götzendienst zu verfallen, indem Sie die Gaben Gottes Gott selbst vorziehen. Diese Art zu beten kann auch zur Enttäuschung führen, wenn Gott die Lage nicht so regelt wie gewünscht. (Kann es sein, dass er Besseres für uns bereithält?)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Damit wir nicht in diese falsche Vorstellung vom Gebet verfallen, hat Jesus uns mehrere Grundsätze gegeben, um zu wissen, worum wir bitten sollen:"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Bitten Sie in seinem Namen (Johannes 14,13-14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Unsere Gebete werden Gott „im Namen Jesu“ vorgebracht. Im Namen Christi zu beten ist keine Zauberformel wie *„Sesam, öffne dich!“*, sondern eine Art, daran zu erinnern, dass wir durch Jesus Christus zu Gott kommen (durch seine Verdienste, durch seinen Sieg). Wir wollen um Dinge bitten, um die Jesus selbst bitten könnte, um Dinge, die ihn verherrlichen."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Bitten Sie nach seinem Willen (1. Johannes 5,14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Was unsere Gebete Gott wohlgefällig macht, ist, wenn wir um Dinge bitten, die seinem Willen und seinen Verheißungen entsprechen. Wo finden wir den Willen Gottes? In seinem Wort! *„Wenn ihr in mir bleibt und meine Worte in euch bleiben, so bittet, was ihr wollt, und es wird euch gewährt werden“* (Johannes 15,7). Wenn wir die Gebete der Bibel studieren (zum Beispiel die des Apostels Paulus oder die Psalmen), können wir dieselben Prioritäten übernehmen und unsere Bitten an denen ausrichten, die von Gott eingegeben sind."
+        }
+      ]
+    },
+    {
+      "titre": "Das Gebet in der Bibel",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Eines Tages baten die Jünger Jesus: *„Herr, lehre uns beten.“* Das ist auch unser Wunsch. Dafür finden wir in der Bibel Lehren über das Gebet sowie Beispiele von Gebeten."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Wofür beten? Ein Mustergebet"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Jesus hat uns ein Mustergebet gegeben, das gewöhnlich „Vaterunser“ genannt wird. Dieses Gebet sollte kein mechanisches, rituelles Gebet werden, sondern uns die Dinge zeigen, für die wir beten sollen."
+        },
+        {
+          "type": "verset",
+          "texte": "So sollt ihr beten: Unser Vater, der du bist im Himmel! Dein Name werde geheiligt; dein Reich komme; dein Wille geschehe auf der Erde wie im Himmel. Gib uns heute unser tägliches Brot; vergib uns unsere Verfehlungen, wie auch wir denen vergeben, die sich an uns verfehlt haben; führe uns nicht in Versuchung, sondern erlöse uns von dem Bösen. Denn dir gehört in alle Ewigkeit das Reich und die Kraft und die Herrlichkeit. Amen!",
+          "reference": "Matthäus 6,9-13"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Unser Vater, der du bist im Himmel*: Wenn wir verstanden haben, dass Gott unser Vater ist, eröffnet das dem Gebet eine neue Dimension. Das Gebet ist kein mystischer, geheimnisvoller oder verdienstvoller Ritus, sondern im Wesentlichen ein Gespräch zwischen einem Kind und einem Vater, der es liebt."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Dein Name werde geheiligt ...*: Diese ersten Sätze zeigen die Prioritäten, die wir übernehmen sollen: die Ehre Gottes, seine Herrschaft in unserem Leben und seinen Willen."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Gib uns heute unser tägliches Brot*: Gott lädt uns ein, unsere Bedürfnisse vorzubringen, auch für materielle, einfache Dinge."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Vergib uns unsere Verfehlungen*: Das erinnert uns daran, dass wir ständig Vergebung brauchen. Den anderen vergeben zu müssen, zwingt uns, das Evangelium auf unser Herz anzuwenden – wenn es mir schwerfällt, den anderen zu vergeben, kann es sein, dass ich nicht wirklich verstanden habe, was Christus am Kreuz für mich getan hat?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Führe uns nicht in Versuchung ...*: Der Christ betet, dass Gott ihn vor der Sünde und den Versuchungen bewahrt. Das erinnert uns an unsere Schwachheit und an die Wirklichkeit des „Bösen“ und des geistlichen Kampfes (vgl. Epheser 6,11-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Dir gehört in alle Ewigkeit das Reich und die Kraft und die Herrlichkeit*: Das Gebet sucht immer, Gott zu verherrlichen und auf ihn zu hoffen. Unsere Bitten sind nicht vergeblich, denn er ist allmächtig und wird einen Weg finden, sich zu verherrlichen, wie auch immer die Lage ist."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Wie beten?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In der Regel legt die Bibel beim Beten viel mehr Gewicht auf den Inhalt als auf die Form. Auch wenn wir in der Bibel Menschen finden, die knien oder die Hände zum Himmel erheben, ist es vor allem die Haltung des Herzens, auf die Gott sieht."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Das persönliche Gebet**: *„Wenn du betest, geh in deine Kammer, schließ deine Tür und bete zu deinem Vater, der im Verborgenen ist.“* (Matthäus 6,6). Unser Gebetsleben wird reicher sein, wenn wir uns die Möglichkeit verschaffen, eine ruhige, regelmäßige Gebetszeit ohne Ablenkung zu haben."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Eines Tages nahm sich der Barbier Martin Luthers die Freiheit, ihm folgende Frage zu stellen: „Doktor Luther, wie beten Sie?“ Martin Luther antwortete ihm mit einem Brief, der 1535 unter dem Titel *Eine einfältige Weise zu beten, für einen guten Freund* veröffentlicht wurde und zu einem klassischen Text über das Gebet geworden ist. Nach Martin Luther besteht das Geheimnis des Gebets darin, unser Lesen und Nachsinnen über das Wort in Gebet zu verwandeln. Gestützt auf die 10 Gebote oder das Vaterunser empfiehlt er seinem Barbier seine persönliche Art, ein freies Gebet zu formulieren: Ich sinne über einen Vers nach, dann mache ich daraus einen Anlass zum Lob, dann einen Anlass zum Bekenntnis, dann einen Anlass zur Bitte. (Probieren Sie seine Methode mit den folgenden Sätzen aus: „Unser Vater, der du bist im Himmel“ oder „Du sollst kein falsches Zeugnis reden gegen deinen Nächsten.“)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Das Gebet in der Versammlung**: Das Gebet im „Verborgenen“ ist nicht die einzige Art zu beten. Das Neue Testament zeigt uns auch Christen, die sich zum Gebet versammeln. Das Gebetsleben einer Gemeinde zu beobachten, ist ein guter Weg, um die geistliche Temperatur einer Gemeinde zu messen. Wenn wir uns zum Gebet versammeln, dann nicht, um die anderen zu beeindrucken, sondern um uns gegenseitig zu ermutigen und zu erbauen."
+        },
+        {
+          "type": "encadre",
+          "texte": "Amen: ein universales Wort (gleich in allen Sprachen), das „so sei es, möge es sich erfüllen“ bedeutet."
+        }
+      ]
+    },
+    {
+      "titre": "Die Gebete Jesu",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "In den Evangelien finden wir Jesus selbst, den Sohn Gottes, oft im Gebet. Besonders im Garten Gethsemane wusste er „zu wachen und zu beten“, um der Prüfung standzuhalten, während die anderen Jünger schliefen. Statt nur seine Bequemlichkeit zu suchen, betete er so: *„Vater, dir ist alles möglich, nimm diesen Kelch von mir! Doch nicht, was ich will, sondern was du willst“* (Markus 14,36)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aber Jesus gibt uns mehr als ein vollkommenes Vorbild; er gibt uns die Errettung. Im Hebräerbrief wird er mit dem Hohenpriester verglichen, der für die Errettung seines Volkes betet: *„Er hat in den Tagen seines Fleisches mit lautem Schreien und mit Tränen Gebete und Flehen dargebracht ..., und er ist erhört worden wegen seiner Frömmigkeit“* (Hebräer 5,7), und jetzt, da er auferstanden ist, *„kann er die vollkommen retten, die sich durch ihn Gott nahen, da er immer lebt, um für sie einzutreten“* (Hebräer 7,25). Letztlich rettet uns nicht die Qualität unserer Gebete und Werke, sondern seine Gebete und Werke, die immer vollkommen und immer wirksam sind."
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [
+    {
+      "reference": "Philipper 4,6",
+      "texte": "Sorgt euch um nichts; sondern bringt in allem eure Anliegen durch Gebet und Flehen mit Danksagung vor Gott.",
+      "source": "livret"
+    },
+    {
+      "reference": "Johannes 15,7",
+      "texte": "Wenn ihr in mir bleibt und meine Worte in euch bleiben, so bittet, was ihr wollt, und es wird euch gewährt werden.",
+      "source": "livret"
+    }
+  ],
+  "questions": [
+    {
+      "numero": 1,
+      "texte": "Sagen Sie die Verse auswendig auf: Philipper 4,6 & Johannes 15,7",
+      "recitation": true
+    },
+    {
+      "numero": 2,
+      "texte": "Wozu dient das Gebet in den meisten Religionen?"
+    },
+    {
+      "numero": 3,
+      "texte": "Was ist nach Philipper 4,6-7 das Gegenmittel gegen die Sorge?"
+    },
+    {
+      "numero": 4,
+      "texte": "Zu welchem Zweck beten nach Jakobus viele Menschen?"
+    },
+    {
+      "numero": 5,
+      "texte": "Welche Prioritäten sollen wir bei unseren Gebetsanliegen haben?"
+    },
+    {
+      "numero": 6,
+      "texte": "Wenn wir, wie es scheint, keine Antwort auf unsere Gebete bekommen, was bedeutet das?"
+    },
+    {
+      "numero": 7,
+      "texte": "Wenn das Gebet sich hauptsächlich an Gott richtet, welchen Wert hat es, mit anderen gemeinsam in der Versammlung zu beten?"
+    },
+    {
+      "numero": 8,
+      "texte": "Welchen Wert hat es, Gebet und Wort Gottes miteinander zu verbinden?"
+    },
+    {
+      "numero": 9,
+      "texte": "Im Alten Testament brachte der Hohepriester Opfer und Gebete für das Volk dar, um für es einzutreten. Erklären Sie, wie Jesus diese Rolle für uns bei Gott vollkommen erfüllt."
+    }
+  ]
+}

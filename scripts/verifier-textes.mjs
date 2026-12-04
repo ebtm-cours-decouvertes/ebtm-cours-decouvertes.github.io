@@ -52,6 +52,18 @@ function fichiersDeTextes(dossierApp) {
   return langues;
 }
 
+// Un texte resté identique au français est presque toujours un oubli de traduction (relevé le
+// 4 décembre 2026 : quatre textes allemands recopiés du français). Ne passent que :
+// - les textes communs à toutes les langues (le nom de l'application, A− et A+) ;
+// - ceux qu'une langue écrit réellement comme le français, vérifiés un à un et listés ici.
+const COMMUNS = new Set(["application.nom", "application.titreOnglet", "application.nomCourt", "accueil.titreContour", "accueil.titrePlein", "reglages.taille.moins", "reglages.taille.plus"]);
+const IDENTIQUES_ADMIS = {
+  en: ["notes.titre", "notes.nombre", "notes.fenetre.ok", "reglages.taille.normal", "installation.titre", "aPropos.version", "lecon.onglets.questions", "questions.numero", "page.onglets.notes"],
+  es: ["notes.fenetre.ok", "reglages.taille.normal"],
+  pt: ["notes.fenetre.ok", "reglages.taille.normal"],
+  de: ["notes.fenetre.ok", "reglages.taille.normal", "installation.titre", "aPropos.version"],
+};
+
 export function controler(dossierApp) {
   const erreurs = [];
   const fichiers = fichiersDeTextes(dossierApp);
@@ -87,11 +99,17 @@ export function controler(dossierApp) {
     if (!fixes.has(nom) && ![...prefixes].some((p) => nom.startsWith(p))) erreurs.push(`fr : le texte « ${nom} » n'est utilisé nulle part`);
   }
 
-  // Chaque langue : forme des textes, pluriels, et mêmes textes que le français.
+  // Chaque langue : forme des textes, pluriels, et mêmes textes que le français. Les pluriels
+  // suivent la variante déclarée dans langues.json (« etiquette » : pt-PT), comme l'application.
+  const etiquettes = {};
+  try {
+    for (const l of JSON.parse(fs.readFileSync(path.join(dossierApp, "contenu", "langues.json"), "utf8"))) if (l && l.etiquette) etiquettes[l.code] = l.etiquette;
+  } catch {}
   for (const [langue, liste] of Object.entries(textes)) {
+    const etiquette = etiquettes[langue] || langue;
     let categories;
     try {
-      categories = new Intl.PluralRules(langue).resolvedOptions().pluralCategories;
+      categories = new Intl.PluralRules(etiquette).resolvedOptions().pluralCategories;
     } catch {
       erreurs.push(`${langue} : langue inconnue de Intl.PluralRules`);
       continue;
@@ -110,7 +128,7 @@ export function controler(dossierApp) {
         // Les formes que prennent réellement les nombres de l'application (0 à 1 000), plus
         // « other » ; une forme inconnue de la langue est une faute. (Le français a aussi
         // « many », réservé aux millions : inutile ici.)
-        const regles = new Intl.PluralRules(langue);
+        const regles = new Intl.PluralRules(etiquette);
         const utiles = new Set(["other"]);
         for (let n = 0; n <= 1000; n++) utiles.add(regles.select(n));
         const presentes = Object.keys(valeur);
@@ -129,6 +147,9 @@ export function controler(dossierApp) {
         const a = marques(typeof fr[nom] === "string" ? fr[nom] : fr[nom].other);
         const b = marques(typeof liste[nom] === "string" ? liste[nom] : (liste[nom] || {}).other);
         if (a !== b) erreurs.push(`${langue} : « ${nom} » n'a pas les mêmes {marques} que le français (${a} / ${b})`);
+        const admis = COMMUNS.has(nom) || (IDENTIQUES_ADMIS[langue] || []).includes(nom);
+        if (!admis && JSON.stringify(fr[nom]) === JSON.stringify(liste[nom]))
+          erreurs.push(`${langue} : « ${nom} » est resté en français (${JSON.stringify(fr[nom])}) ; s'il s'écrit vraiment ainsi dans la langue, l'ajouter à IDENTIQUES_ADMIS`);
       }
     }
     for (const nom of Object.keys(liste)) if (!(nom in fr)) erreurs.push(`${langue} : le texte « ${nom} » n'existe pas en français`);
@@ -168,6 +189,7 @@ function temoins() {
     ["témoin : caractère interdit repéré", (f) => avec(f, "contenu/fr/interface.json", { ...FR, a: { titre: "<b>Titre</b>" } }), (e) => e.some((x) => x.includes("caractère interdit"))],
     ["témoin : forme de pluriel manquante repérée (ukrainien sans « few »)", (f) => avec(f, "contenu/uk/interface.json", { ...JSON.parse(JSON.stringify(saine()["contenu/uk/interface.json"])), n: { one: "{n} нотатка", many: "{n} нотаток", other: "{n} нотатки" } }), (e) => e.some((x) => x.startsWith("uk :") && x.includes("n'a pas la forme few"))],
     ["témoin : texte manquant dans une langue repéré", (f) => avec(f, "contenu/uk/interface.json", { n: saine()["contenu/uk/interface.json"].n, sortes: { x: "Х" } }), (e) => e.some((x) => x.includes("uk : le texte « a.titre » manque"))],
+    ["témoin : texte resté en français repéré", (f) => avec(f, "contenu/uk/interface.json", { ...saine()["contenu/uk/interface.json"], a: { titre: "Titre" } }), (e) => e.some((x) => x.includes("uk : « a.titre » est resté en français"))],
     ["témoin : {marque} perdue en traduction repérée", (f) => avec(f, "contenu/uk/interface.json", { ...saine()["contenu/uk/interface.json"], a: { titre: "Назва {x}" } }), (e) => e.some((x) => x.includes("mêmes {marques} que le français"))],
   ];
   let echecs = 0;

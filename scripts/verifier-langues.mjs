@@ -75,6 +75,15 @@ export function controler(dossierApp) {
     if (!l || !/^[a-z]{2}$/.test(l.code || "") || typeof l.nom !== "string" || !l.nom.trim())
       erreurs.push(`contenu/langues.json : entrée mal formée ${JSON.stringify(l)} (code sur deux lettres et nom attendus)`);
   }
+  // « etiquette » (facultative) : la variante de la langue, en étiquette BCP 47 qui commence par
+  // son code (« pt-PT ») ; elle règle pluriels, énumérations et attribut lang de la page.
+  for (const l of langues.filter((x) => x && x.etiquette !== undefined)) {
+    let valide = false;
+    try {
+      valide = typeof l.etiquette === "string" && Intl.getCanonicalLocales(l.etiquette)[0] === l.etiquette && l.etiquette.startsWith(`${l.code}-`);
+    } catch {}
+    if (!valide) erreurs.push(`${l.code} : étiquette « ${l.etiquette} » invalide (attendu : ${l.code}-XX, forme BCP 47)`);
+  }
   const taille = (f) => {
     const b = fs.readFileSync(f);
     return b.toString("ascii", 12, 16) === "IHDR" ? `${b.readUInt32BE(16)}×${b.readUInt32BE(20)}` : "inconnue";
@@ -178,6 +187,7 @@ function temoins() {
     ["témoin : figure traduite déclarée mais absente repérée", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", figures: ["a.png"] }] }), (e) => e.some((x) => x.includes("figure déclarée mais absente"))],
     ["témoin : figure traduite d'une autre taille repérée", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", figures: ["a.png"] }], "contenu/figures/a.png": png(600, 400), "contenu/en/figures/a.png": png(601, 400) }), (e) => e.some((x) => x.includes("de taille 601×400"))],
     ["témoin : versets déclarés sans fichiers repérés", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français", versets: true }, { code: "en", nom: "English", versets: true }] }), (e) => e.some((x) => x.startsWith("en : « versets » déclarés"))],
+    ["témoin : étiquette de langue invalide repérée", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", etiquette: "pt_PT" }] }), (e) => e.some((x) => x.includes("étiquette « pt_PT » invalide"))],
     ["témoin : dossier de langue non listé repéré", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }] }), (e) => e.some((x) => x.includes("en : dossier contenu/en/ absent de langues.json"))],
   ];
   let echecs = 0;

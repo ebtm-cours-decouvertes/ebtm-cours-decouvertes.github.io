@@ -11,6 +11,7 @@ import { cacherFeuille, montrerFeuille, neutraliserArrierePlan } from "./interfa
 import { glisserPourFermer } from "./interface/glisser.js";
 import { blocsDuPanneau, noterPositionSansDefilement } from "./interface/lecture.js";
 import { ajusterHauteurBarre, hauteurBarre, principal } from "./interface/page.js";
+import { ajusterLibellesOnglets } from "./navigation/barre-du-bas.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "./navigation/fenetres.js";
 import { dejaInstallee } from "./outils/appareil.js";
 import { echapper, html } from "./outils/html.js";
@@ -21,6 +22,7 @@ const ECHELLES = { "-1": 0.9, 0: 1, 1: 1.15, 2: 1.3 };
 
 function appliquerTaillePolice() {
   document.documentElement.style.setProperty("--echelle", ECHELLES[etat.taillePolice] || 1);
+  ajusterLibellesOnglets();
 }
 
 const SOMBRE_SYSTEME = window.matchMedia("(prefers-color-scheme: dark)");

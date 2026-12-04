@@ -1,0 +1,148 @@
+{
+  "numero": 3,
+  "slug": "reglement-interieur",
+  "titre": "Regulamento interno",
+  "pages": "21-25",
+  "sections": [
+    {
+      "titre": "INTRODUÇÃO",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja local foi suscitada por Deus para lhe prestar a adoração que lhe é supremamente devida, para lhe servir de testemunho no meio dos homens e para velar pelo aperfeiçoamento dos seus membros, e ajudar nele, do qual dependem a qualidade da sua adoração e a do seu testemunho."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja reconhece como única cabeça Jesus Cristo, o seu Senhor, e tem como única base e norma de doutrina e de vida: a Bíblia, Palavra de Deus. Dito isto, a sua fé e as suas práticas articulam-se e exprimem-se na sua Confissão de Fé, nos Princípios Eclesiásticos da sua união de igrejas (a AEEBLF), no Compromisso Moral dos Membros, neste Regulamento Interno, bem como em diversos suportes-chave. Os casos de conduta cujos princípios de decisão não figurem nestes documentos serão examinados no seio do Conselho."
+        }
+      ]
+    },
+    {
+      "titre": "I. OS MEMBROS",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "As condições para se tornar membro"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Satisfazer as condições definidas nos Estatutos, a saber, reconhecer Jesus Cristo como Senhor e Salvador e assumir o compromisso de conformar a sua vida à vontade de Deus, dando sinais desse compromisso na sua vida, e ter sido batizado(a) por imersão numa idade que permita compreender o significado deste ato.",
+            "Ler e aceitar a confissão de fé, o regulamento interno e o compromisso do membro da EBTM",
+            "Seguir um percurso de integração",
+            "Manifestar um envolvimento real na vida da igreja (tipicamente uma célula).",
+            "Formular o pedido junto de um membro do conselho, que verifica se as condições estão preenchidas. Se o candidato vier de outra igreja, poderá apresentar um certificado de batismo e uma carta de recomendação da sua igreja de origem.",
+            "Ser apresentado e submetido a uma votação de aprovação numa Assembleia Geral."
+          ]
+        },
+        {
+          "type": "sous-titre",
+          "texte": "A perda da qualidade de membro"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A qualidade de membro ativo pode perder-se por demissão voluntária, por morte, ou por mudança de residência para um lugar distante. Pode também perder-se por não participação ou por um desinteresse manifesto pela vida da Igreja durante mais de 6 meses, ou por decisão disciplinar do Conselho por falta grave."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nos casos de não participação provisória ou de decisão disciplinar do conselho, a condição de membro poderá ser restabelecida por decisão do conselho."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "A colocação sob disciplina"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja pode ser levada, por certas más condutas persistentes, a colocar um crente sob disciplina segundo o procedimento bíblico (Mt 18:15-17; 1Co 6:11-13; Hb 12:15-16). A sanção pode ser uma advertência, o afastamento da participação na Ceia, a cessação de uma atividade particular exercida na Igreja, a perda da qualidade de membro votante. O conselho comunica ao sancionado em que consiste a sua colocação sob disciplina e, em certos casos, informa disso a assembleia. O sancionado é, no entanto, convidado a frequentar regularmente a Igreja durante o seu tempo de disciplina. Decorrido o tempo de disciplina, o conselho reintegra o disciplinado após exame do seu comportamento. A persistência naquilo que levou à colocação sob disciplina pode levar à exclusão."
+        }
+      ]
+    },
+    {
+      "titre": "OS RESPONSÁVEIS",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Os diáconos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "O diaconado é descrito em 1 Timóteo 3:8-13 e Atos 6:1-7. A Igreja escolherá pessoas maiores de idade (homem ou mulher) que manifestem estas qualidades bíblicas, bem como uma disposição e dons particulares de serviço. O conselho define o número de diáconos e de diaconisas desejados. Os candidatos ao diaconado seguem um percurso de formação, são propostos pelo conselho e confirmados pela assembleia por maioria de dois terços. O mandato do diaconado é fixado em três anos, renovável. Um diácono que deixe de cumprir as prescrições de 1 Timóteo 3 perderá a sua qualidade de diácono."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Os anciãos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Segundo passagens bíblicas (1 Timóteo 3:1-7, Tito 1:5-9, Atos 14:23), a igreja dotar-se-á de anciãos para assegurar a sua direção. Os anciãos, provenientes da igreja local, são propostos pelo Conselho segundo os critérios bíblicos, seguem um percurso de formação e são confirmados pela assembleia por maioria de três quartos, por voto secreto, depois de um ano probatório. O mandato de um ancião é fixado em cinco anos, renovável."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Os pastores"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vindo muitas vezes de fora da igreja, mas não necessariamente, ele deve estar de acordo com a confissão de fé da igreja, os estatutos da associação e o regulamento interno. Deve poder testemunhar de um chamado divino para este ministério e manifestar os respetivos dons. O seu chamado deve ter sido reconhecido por um colégio de anciãos e de pastores (cf. 1Tm 4/14). Deve satisfazer as mesmas qualidades morais que os anciãos (cf. 1Tm 3/1-7). Será proposto para as funções pastorais na igreja pelo conselho e confirmado por votação da Assembleia (por voto secreto, por maioria de dois terços), depois de um período probatório definido pelo conselho e pelo pastor candidato. Ocupado inteiramente nesta obra, deveria receber uma remuneração equivalente a um salário médio na região e na igreja. O salário é proposto pelo conselho e votado em Assembleia Geral (cf. 1Co 9/13-14). O ministério do pastor no seio da igreja deverá ser confirmado por votação da assembleia após um mandato de 5 anos."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "O Conselho"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "O Conselho é composto pelo(s) pastor(es) e pelos anciãos. O Conselho ocupa-se da direção da igreja e vela pelo seu estado espiritual. Pode associar a si os diáconos ou qualquer outra pessoa, segundo a sua competência, para ajudar na organização e nas decisões da igreja. Para encorajar a renovação e preservar a continuidade da obra, a idade limite para participar no conselho é de 70 anos."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Os estagiários"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja pode ter no seu seio, para ajudar na obra do ministério, missionários em aprendizagem da língua, ou ainda estudantes ou diplomados de um Instituto Bíblico em estágio prático. Para ser estagiária, a pessoa deve preencher todas as qualificações de um membro e de um responsável espiritual na Igreja. Em seguida, com o conselho, deve ser estabelecido um contrato claro, que precise a sua atividade e o seu ministério na Igreja, a duração do estágio, bem como qualquer eventual remuneração. Como estagiário, pode ser levado a participar em atividades pastorais, reuniões do conselho e tempos de formação. O conselho da Igreja terá o direito de pôr fim a um estágio que se revele insatisfatório ou que traga perturbação à Igreja."
+        }
+      ]
+    },
+    {
+      "titre": "AS ORDENANÇAS",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "O Batismo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Em conformidade com o ensino da Palavra de Deus, confirmado pela prática das Igrejas apostólicas, o batismo é a imersão do crente que confessa, neste ato simbólico, a sua morte e a sua ressurreição espirituais com Cristo e o seu compromisso de o seguir. Para ser batizado, é necessário fazer o pedido, seguir os cursos de formação, encontrar-se com o Conselho, que examina a candidatura, e testemunhar publicamente da sua fé. Se o candidato for menor, o Conselho assegurar-se-á da autorização dos pais."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "A Santa Ceia (ou a refeição do Senhor)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Sendo a Ceia a comemoração e a proclamação da morte do Senhor até que ele volte, só aqueles que creem de coração no Senhor Jesus Cristo, que o confessaram pelo seu batismo por imersão e que vivem em ordem com o Senhor são convidados a participar nela. A Santa Ceia é presidida por um pastor ou por um ancião, ajudado de preferência pelos diáconos. O ancião explicará o sentido dos símbolos e precisará as condições de participação."
+        }
+      ]
+    },
+    {
+      "titre": "O CASAMENTO",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Para celebrar um casamento no seu seio e nas suas instalações, devem ser respeitados os princípios seguintes; serão verificados pelo conselho em todo o pedido de utilização das instalações da EBTM para celebrar um casamento."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Estabelecido por Deus desde a criação, o casamento une necessariamente um homem e uma mulher, e isto de maneira profunda, definitiva e extraordinária (Gn 2:24). Embora exista para a felicidade do ser humano, para o bem da sociedade, para a procriação e para a educação dos filhos (Gn 1:28, Gn 2:18, Ef 6:1-4), cremos que o casamento existe acima de tudo para ilustrar e refletir a união definitiva e gloriosa de Cristo e da sua Igreja (Ef 5:32, Ap 19:7). Uma vez que o casamento reflete algo tão nobre e tão precioso, a igreja tem o dever de preservar e honrar esta instituição, respeitando e lembrando as normas divinas estabelecidas, não só para o seu bem e o bem dos seus membros, mas para a preservação do Evangelho e para a glória de Deus neste mundo."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Em França, o ato legal realiza-se na câmara municipal e pode ser seguido de uma eventual cerimónia religiosa. Ao aceitar que uma tal cerimónia se faça nas suas instalações, a EBTM reconhece um desejo e um propósito do casal de viver segundo os princípios bíblicos do casamento. Seria contraditório para um casal e para a EBTM pedir a bênção divina sobre uma união que manifestamente não está na vontade de Deus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Os casais que se casam na igreja terão seguido os cursos sobre o casamento. A data da celebração do casamento deve ser comunicada ao conselho e conhecida pelo menos 2 meses antes do casamento. Os organizadores velarão para que não haja excessos nem práticas que prejudiquem o testemunho evangélico da igreja."
+        }
+      ]
+    }
+  ]
+}

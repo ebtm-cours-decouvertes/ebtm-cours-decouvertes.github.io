@@ -1,0 +1,208 @@
+{
+  "numero": 2,
+  "slug": "statuts-de-l-association",
+  "titre": "Estatutos de la asociación",
+  "pages": "17-20",
+  "sections": [
+    {
+      "titre": "Artículo 1: Fundación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Esta asociación de culto se funda conforme a las disposiciones de la ley del 1 de julio de 1901 y de la del 9 de diciembre de 1905. Adopta como denominación: «EGLISE BAPTISTE TOULOUSE METROPOLE»."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 2: Objeto",
+      "blocs": [
+        {
+          "type": "liste",
+          "elements": [
+            "El ejercicio y la celebración del culto protestante evangélico bautista en todas sus formas",
+            "La adquisición, el alquiler y el mantenimiento de los locales y edificios necesarios para el culto",
+            "Atender, total o parcialmente, a los gastos y necesidades de este culto",
+            "La remuneración y la formación de los pastores ministros del culto y de toda persona que ocupe una función en el ejercicio y la dirección del culto",
+            "La cooperación religiosa internacional, intercultual e interdenominacional para la práctica del culto protestante, evangélico, bautista."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 3: Domicilio social",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Su domicilio está en Toulouse, 195, avenue des Etats-Unis - 31200 Toulouse. Este domicilio podrá trasladarse a otro lugar por decisión de la Asamblea General."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 4: Circunscripción geográfica de la asociación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La circunscripción de la asociación comprende Francia y se extiende al mundo entero."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 5: Limitaciones de actuación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Queda prohibido a la asociación todo fin, acción o discusión política."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 6: Condiciones para ser miembro",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Para ser miembro de la asociación, hay que solicitarlo a uno de los miembros del Consejo de la Iglesia y someterse a las condiciones siguientes:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. haber tenido una experiencia real de la salvación en Jesucristo, seguida del bautismo por inmersión, según las Escrituras."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. cumplir las condiciones religiosas definidas en la Confesión de Fe y en el Reglamento Interno de la iglesia, las cuales serán verificadas por el pastor o los pastores, asistidos por el Consejo."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Comprometerse a sostener la asociación con una ofrenda regular y libremente consentida. Sin ser impuesto, se aconsejará el diezmo."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4. La admisión, una vez decidida por el pastor o los pastores y el Consejo de la iglesia, se someterá después a la ratificación de la iglesia en la siguiente Asamblea General, a condición de que haya transcurrido un plazo mínimo de tres meses desde el día en que el candidato presentó la solicitud de admisión. Muy excepcionalmente, este plazo de tres meses podrá reducirse."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 7: Admisión como elector",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Todo miembro de la asociación, admitido conforme al artículo 6, es elector de pleno derecho, siempre que haya alcanzado la mayoría de edad de 18 años."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 8: Retiro y baja de la condición de miembro",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Todo miembro de la asociación puede retirarse de ella en cualquier momento, mediante escrito dirigido al pastor principal, quien informa de ello al Consejo y después a la iglesia. Las personas que ya no cumplan las condiciones del artículo 6, apartado 2, podrán ser excluidas por decisión del pastor o de los pastores, seguidos del Consejo, que informarán de ello a la iglesia en la siguiente Asamblea General."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 9: Responsables dentro de la Asociación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La asociación está administrada por un Consejo compuesto por el pastor o los pastores, siendo el primero de ellos también el Presidente de la asociación, y por los ancianos. El pastor, Presidente de la asociación, y el Consejo eligen de entre el conjunto de los miembros de la asociación una Junta Directiva compuesta por un Vicepresidente, un Secretario, un Tesorero y un Tesorero Adjunto. Esta Junta Directiva se presenta en Asamblea General y es ratificada miembro por miembro mediante voto secreto y por mayoría de dos tercios. Los mandatos de los miembros de la Junta Directiva tienen una duración de 3 años y son renovables."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 10: Mandato de los diáconos",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Los diáconos son elegidos, por votación secreta, por mayoría de dos tercios de los miembros presentes o representados por poder, en la Asamblea General, siempre que cumplan las condiciones definidas en el Reglamento Interno."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "El Consejo puede convocar una Asamblea General Extraordinaria para votar sobre la eventual baja de un diácono. La mayoría simple de los miembros presentes o representados está entonces habilitada para validar esta acción. Esta Asamblea será convocada al menos 15 días antes de la fecha de la votación."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 11: Mandato de pastor y de anciano",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cada pastor o anciano es presentado a su debido tiempo a la iglesia por el Consejo, y elegido por la Asamblea General de la iglesia, por votación secreta y por mayoría de tres cuartos de los miembros presentes o representados. Esta Asamblea General será convocada al menos 15 días antes de la elección."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "El Consejo puede convocar una Asamblea General Extraordinaria para votar sobre la eventual dimisión de un pastor o de un anciano, o su baja por falta grave. La mayoría simple de los miembros presentes o representados está entonces habilitada para validar esta acción. Esta Asamblea será convocada al menos 15 días antes de la fecha de la votación."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 12: Funciones de los miembros del Consejo",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "El Consejo se ocupa de todas las cuestiones de orden espiritual y de la disciplina dentro de la asociación. Tiene el deber de velar por que la asociación no se desvíe de su objeto. El Consejo tiene las facultades que le confiere la asociación para gestionar sus intereses y representarla ante terceros o ante los tribunales. Formula y cierra las cuentas anuales, hace el inventario de los bienes de la asociación, delibera y resuelve, en Asamblea General, sobre las propuestas que han de hacerse, establece el orden del día y convoca dichas Asambleas, tanto Ordinaria como Extraordinaria. Elabora el presupuesto de la asociación y presenta a la aprobación de la Asamblea General Ordinaria las cuentas del ejercicio cerrado. El ejercicio económico comienza el uno de enero y se cierra el treinta y uno de diciembre de cada año."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 13: Convocatoria del Consejo",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "El Consejo se reúne por convocatoria del pastor principal o a petición de la mitad de los miembros del consejo. En caso de incapacidad del pastor, el consejo podrá reunirse por convocatoria de uno de sus miembros. Las decisiones del Consejo se toman por mayoría simple de los miembros presentes; el voto del Presidente es decisivo en caso de empate."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 14: Facultades del Presidente o de uno de sus representantes",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "El Presidente o, en caso de impedimento, el Vicepresidente o cualquier otro miembro delegado a tal efecto por la asociación, puede representar en juicio a la asociación y firmar válidamente todo acto, en documento privado y público, en nombre de la asociación, en las condiciones prescritas en el reglamento interno. Está encargado de cumplir toda formalidad administrativa dictada por las leyes y reglamentos vigentes. Además, la asociación puede, por mandato especial y para uno o varios asuntos determinados, delegar sus facultades en un tercero, como mejor le parezca, el cual rendirá cuentas al consejo."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 15: Responsabilidad penal",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Solo el patrimonio de la asociación responde de los compromisos contraídos. Ningún miembro del Consejo o de la asociación puede ser considerado penalmente responsable a título personal."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 16: Asambleas Generales",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "16a La asociación se reúne una vez al año en forma de Asamblea General Ordinaria, a fin de rendir cuentas de su gestión, tanto financiera como espiritual"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "16b La asociación se reúne en Asamblea General Extraordinaria todas las veces que el Consejo lo desee, con miras a modificar la Junta Directiva o los estatutos, o a cualquier otra decisión importante. Las convocatorias se enviarán al menos 15 días antes de la fecha fijada."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 17: Modificación de los estatutos",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Los presentes estatutos solo podrán modificarse en una Asamblea General Extraordinaria, y ello por mayoría de dos tercios de los miembros presentes o representados."
+        }
+      ]
+    },
+    {
+      "titre": "Artículo 18: Disolución de la Asociación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "En caso de disolución voluntaria de la asociación, acordada por al menos dos tercios de los miembros presentes en la Asamblea General Extraordinaria, la asamblea general nombra uno o varios liquidadores en beneficio de una o varias asociaciones que tengan el mismo objeto."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Hecho en Toulouse, el 28 de agosto de 2022*"
+        }
+      ]
+    }
+  ]
+}

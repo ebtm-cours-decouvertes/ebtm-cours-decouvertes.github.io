@@ -1,15 +1,21 @@
 let langue = "fr";
+let etiquette = "fr";
 let textes = {};
 let pluriels = new Intl.PluralRules("fr");
 
-export function definirTextes(code, donnees) {
+export function definirTextes(code, donnees, variante = code) {
   langue = code;
+  etiquette = variante;
   textes = donnees || {};
-  pluriels = new Intl.PluralRules(code);
+  pluriels = new Intl.PluralRules(variante);
 }
 
 export function langueCourante() {
   return langue;
+}
+
+export function etiquetteCourante() {
+  return etiquette;
 }
 
 export function t(nom, valeurs = {}) {
@@ -23,5 +29,5 @@ export function t(nom, valeurs = {}) {
 }
 
 export function enumerer(elements, type = "conjunction") {
-  return new Intl.ListFormat(langue, { type }).format(elements);
+  return new Intl.ListFormat(etiquette, { type }).format(elements);
 }

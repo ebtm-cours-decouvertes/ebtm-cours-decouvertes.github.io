@@ -51,6 +51,21 @@ for (const [nom, schema] of Object.entries(SCHEMAS)) {
       s.style.cssText = `position:absolute;left:${t.x}px;top:${t.y}px;transform:translate(-50%,-50%) rotate(${t.angle || 0}deg);white-space:pre;text-align:center;
         font:${t.graisse || 400} ${t.taille}px/${t.interligne || 1.2} ${t.police};color:${t.couleur || "#333"};letter-spacing:${t.espacement || 0}`;
       c.append(s);
+      // « largeurMax » : un texte traduit plus long que la place disponible est réduit jusqu'à tenir.
+      if (t.largeurMax) {
+        let taille = t.taille;
+        while (s.offsetWidth > t.largeurMax && taille > 8) s.style.fontSize = `${(taille -= 0.5)}px`;
+      }
+      // « surFond » : un mot posé sur un trait (« ou » entre deux traits) reçoit un fond de la
+      // couleur de l'image, à la largeur du mot traduit : le trait s'interrompt autour de lui,
+      // quelle que soit sa longueur.
+      if (t.surFond) {
+        const marge = 8;
+        const [x, y, w, h] = [t.x - s.offsetWidth / 2 - marge, t.y - s.offsetHeight / 2, s.offsetWidth + 2 * marge, s.offsetHeight];
+        const d = document.createElement("div");
+        d.style.cssText = `position:absolute;left:${x}px;top:${y}px;width:${w}px;height:${h}px;background:${fond([x, y, w, h])}`;
+        s.before(d);
+      }
     }
   }, schema);
   await p.waitForTimeout(300);

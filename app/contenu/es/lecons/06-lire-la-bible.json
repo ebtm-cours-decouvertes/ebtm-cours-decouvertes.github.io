@@ -1,0 +1,182 @@
+{
+  "numero": 6,
+  "slug": "lire-la-bible",
+  "titre": "Leer la Biblia",
+  "pages": "23-26",
+  "introduction": [
+    "«Toda la suma de nuestra sabiduría se sitúa en dos partes: el conocimiento de Dios y el conocimiento de nosotros mismos». Así comienza Juan Calvino su obra magistral, la *Institución de la religión cristiana*. Pero entonces, ¿de dónde viene este conocimiento de Dios y de nosotros mismos? ¿De mi intelecto y de mi razonamiento? ¿De mi cultura? ¿De los medios de comunicación? ¿De mis padres? ¿De internet? Todas estas fuentes de información pueden orientarnos en la vida, pero en realidad ninguna de ellas es infalible.",
+    "En lugar de tener que entregarse a especulaciones, el cristiano tiene el gran privilegio de saber que Dios se ha revelado al hombre. Podemos conocer a Dios y encontrarnos personalmente con él cuando lo encontramos en su Palabra, la Biblia. Así, para tener comunión con Dios, basada en un conocimiento correcto de su persona y de nosotros mismos, queremos dar una gran prioridad a la lectura y la meditación de la Biblia. Esta lección nos ayudará a establecer y desarrollar esta importante disciplina de la vida cristiana."
+  ],
+  "sections": [
+    {
+      "titre": "¿Qué es la Biblia?",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La palabra Biblia viene del griego «biblia», un término en plural que significa «los libros»: es toda una biblioteca compuesta de 66 libros. Aunque fue escrita por cerca de 40 escritores a lo largo de muchos siglos, su autor es Dios mismo. La influencia y la inspiración de Dios fueron tales que los escritores transmitieron el pensamiento y las palabras tal como Dios los quiso. *«Toda la Escritura es inspirada por Dios, y útil para enseñar, para convencer, para corregir, para instruir en la justicia.»* (2 Timoteo 3:16)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Orientarse en la Biblia"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para orientarse mejor en la Biblia, conviene saber que está dividida en 2 grandes partes, el Antiguo y el Nuevo Testamento. El Antiguo Testamento narra esencialmente la historia del pueblo judío antes de la venida de Jesucristo. El Nuevo Testamento narra la venida de Jesucristo y, a continuación, el crecimiento de la Iglesia. Más tarde, en las primeras ediciones impresas y encuadernadas de la Biblia, el texto se dividió en capítulos y versículos para facilitar su lectura y su estudio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "También puede ayudar saber que, en nuestras ediciones, el orden de los libros de la Biblia no siempre sigue un orden cronológico. En algunos lugares están más bien agrupados por tema/género (historia, profecía, poesía, etc.). Sin embargo, a diferencia de los demás «libros sagrados», que tratan principalmente de consejos religiosos (dichos, sentencias, instrucciones...), la Biblia trata principalmente de la historia, es decir, de hechos históricos, narrados por testigos oculares, que tienen implicaciones para nosotros hoy."
+        },
+        {
+          "type": "figure",
+          "fichier": "origine-autres-religions.png",
+          "texte": "Dibujo titulado «Cómo comenzaron las otras religiones», en cuatro viñetas. Una persona acostada tiene un sueño privado acerca de Dios; o bien tiene un encuentro privado con un ser angelical; o bien tiene una idea personal acerca de Dios. Luego, en la última viñeta, esa persona cuenta a los demás lo que supuestamente vio: se ven pequeños grupos de personas separados, algunos de los cuales se hacen preguntas.",
+          "largeur": 780,
+          "hauteur": 690
+        },
+        {
+          "type": "figure",
+          "fichier": "origine-christianisme.png",
+          "texte": "Dibujo titulado «Cómo comenzó el cristianismo», en cuatro viñetas. Después de un ministerio público, Cristo es crucificado públicamente ante una multitud en una colina; resucita públicamente de una tumba pública, con la piedra corrida a un lado; se muestra públicamente a la gente, ante una gran multitud. Luego, en la última viñeta, idéntica a la del dibujo anterior, la gente cuenta a todo el mundo lo que vio.",
+          "largeur": 820,
+          "hauteur": 700
+        }
+      ]
+    },
+    {
+      "titre": "¿Por qué leer la Biblia por uno mismo?",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "1) Porque la Biblia es Dios que nos habla hoy"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En el pasado, Dios pudo revelarse a los hombres de diversas maneras, pero hoy nos habla por su Palabra, la Biblia. Aunque fue escrita hace ya siglos, la Biblia sigue siendo actual. Es lo que afirma el apóstol Pedro al decir que la Palabra de Dios es «viva y permanente» y que «permanece para siempre». O también, la epístola a los Hebreos puede citar un salmo de David escrito siglos antes señalando que por medio de él Dios habla **hoy** a su pueblo (Hebreos 3 & 4). Leer la Biblia es oír a Dios hablarnos hoy. Y puesto que el Nuevo Testamento narra la obra completa y acabada de Cristo, no esperamos nuevas revelaciones. La Biblia es plenamente suficiente. Por ella tenemos todo lo necesario para orientarnos en la vida (2 Pedro 1:3)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "2) Porque la Biblia es clara"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Durante mucho tiempo se quiso hacer creer que la Biblia era un libro complicado, reservado a los «expertos» del clero. Nada más lejos de la verdad: la Biblia fue escrita con claridad, dirigida a todo hombre, y tiene a la vez una sencillez y una profundidad inagotables. Los libros de la Biblia pueden leerse de manera normal, como cualquier otra obra literaria."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "3) Porque la Biblia es nuestra autoridad suprema"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Los protestantes de antaño defendieron el principio de «sola scriptura» (del latín, que significa «por la Escritura sola»). Este principio sigue siendo indispensable para nuestra vida. Los medios de comunicación, los políticos, los «expertos» y las religiones emiten toda clase de ideas según el espíritu de la época, pero solo la Biblia nos revela todo el pensamiento de Dios (1 Co 2:16). Es ella la que da el punto de vista divino. Es ella la que define el bien y el mal. Es ella la que nos permite tener una visión del mundo y de todas las cosas según Dios. Hay que ser como los de Berea en Hechos 17:11: *«examinaban cada día las Escrituras, para ver si lo que se les decía era exacto.»*"
+        },
+        {
+          "type": "encadre",
+          "titre": "Las 5 solas de la Reforma",
+          "texte": "1. Sola Scriptura\n2. Sola fides\n3. Sola gratia\n4. Solus Christus\n5. Soli Deo gloria"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "4) Porque la Biblia nos hace crecer y nos fortalece"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En Mateo 4 tenemos el relato de un enfrentamiento épico entre Jesucristo y Satanás, que intentaba tentar a Jesús y hacer fracasar su misión. Pero Jesús venció cada tentación citando la Palabra de Dios: *«Escrito está..., no solo de pan vivirá el hombre, sino de toda palabra que sale de la boca de Dios»*. Nadie pensaría vivir una semana, ni siquiera un día, sin comer físicamente. El alimento es necesario para el cuerpo: sin él, el cuerpo se debilita y acabará enfermando. Esta verdad es igual de real en nuestra vida espiritual. El apóstol Pedro nos dice: *«Deseen, como niños recién nacidos, la leche espiritual y pura de la palabra, para que por ella crezcan para salvación, si es que han gustado que el Señor es bueno.»* (1 Pedro 2:2-3). El recién nacido nos da un ejemplo perfecto de nuestro estado: es débil, dependiente y no sabe hacer gran cosa; en cambio, hay una cosa que hace muy bien: mamar la leche materna, y así es como crece. ¡Además, le gusta hacerlo porque es buena! El verdadero cristiano le toma gusto a la Palabra de Dios y puede decir con el profeta Jeremías (15:16): *Recogí tus palabras y las devoré; ¡tus palabras fueron el gozo y la alegría de mi corazón!*"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "5) Porque la Biblia te habla de Jesús"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "«Para algunos, la Biblia es un libro de reglas que te explican lo que debes hacer o no hacer. Es verdad que la Biblia contiene algunas reglas. Están ahí para mostrarnos cómo vivir lo mejor posible. Pero la Biblia no habla solo de ti y de lo que deberías hacer. Habla ante todo de Dios y de lo que él ha hecho."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Otras personas piensan que la Biblia es un libro de héroes que deberías tomar como ejemplo. Por supuesto, hay héroes en la Biblia, pero (y pronto te darás cuenta) la mayoría de los personajes de la Biblia no son héroes en absoluto. Cometen errores graves (a veces a propósito). Tienen miedo y huyen. A veces son incluso francamente malvados."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "No, la Biblia no es solo un libro de reglas o de héroes. La Biblia es ante todo una historia. Es la historia de un héroe venido de un país lejano en busca de su tesoro perdido. Es la historia de amor de un príncipe valiente que abandona su palacio, su trono, todo, para socorrer a la que ama.»¹"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La experiencia de todo verdadero cristiano es la de los discípulos en el camino de Emaús, después de que Jesús les diera un «estudio bíblico»: *«Y se dijeron el uno al otro: ¿No ardía nuestro corazón dentro de nosotros mientras nos hablaba en el camino y nos explicaba las Escrituras?»* (Lucas 24:32). Lo verdaderamente apasionante para el cristiano es comprender la Palabra de Dios viendo que todo habla de Jesucristo."
+        },
+        {
+          "type": "note",
+          "texte": "¹ Esta parte está tomada de una Biblia infantil cuyo título, en la edición francesa, es *la Bible te raconte Jésus* (Editions Clé)."
+        }
+      ]
+    },
+    {
+      "titre": "Consejos prácticos",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ahora solo queda... ¡leer! He aquí algunas prácticas que cristianos de todas las épocas han encontrado útiles para obtener el máximo de riquezas de la Biblia:"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "1. Conviértalo en un hábito diario.",
+            "2. Lea metódicamente, libro por libro (sacará mucho más provecho que si lee versículos aislados aquí y allá, esporádicamente). Puede ser útil seguir un plan de lectura que le haga leer, por ejemplo, toda la Biblia en un año.",
+            "3. Medite. En lugar de leer maquinalmente, se trata de rumiar las verdades y de repasarlas en nuestro corazón, pidiendo a Dios que nos ayude a comprender su sentido. Varias preguntas pueden ayudar: ¿Qué habrían entendido los primeros lectores? ¿Qué me enseña esto sobre Dios? ¿Sobre el hombre? ¿Sobre la naturaleza de la fe? ¿Cómo me ayuda esto a amar más a Jesús? ¿Qué debería cambiar en mi vida? ¿Cómo convertir lo que he leído en motivo de oración por mí, por mi familia, por mi entorno?"
+          ]
+        },
+        {
+          "type": "encadre",
+          "titre": "Tropiezo con tal o cual pasaje de la Biblia. ¿Qué hacer?",
+          "texte": "Si encuentra un pasaje que le parece duro o anticuado, o con el que no está de acuerdo, recuerde que en toda verdadera relación personal su interlocutor debe poder contradecirle. Si elimina de la Biblia todo lo que ofende su sensibilidad y se opone a su voluntad, tendrá esencialmente un dios a su imagen, un producto de su imaginación. Aceptar que Dios pueda cuestionarnos por medio de su Palabra es lo que hace posible una relación personal íntima."
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [
+    {
+      "reference": "2 Timoteo 3:16",
+      "texte": "Toda la Escritura es inspirada por Dios, y útil para enseñar, para convencer, para corregir, para instruir en la justicia.",
+      "source": "livret"
+    },
+    {
+      "reference": "1 Pedro 2:2",
+      "texte": "Deseen, como niños recién nacidos, la leche espiritual y pura de la palabra, para que por ella crezcan para salvación.",
+      "source": "livret"
+    }
+  ],
+  "questions": [
+    {
+      "numero": 1,
+      "texte": "Recite los versículos: 1 Pedro 2:2 & 2 Timoteo 3:16",
+      "recitation": true
+    },
+    {
+      "numero": 2,
+      "texte": "¿Cómo se ha revelado Dios al hombre? ¿Cómo nos habla Dios hoy?"
+    },
+    {
+      "numero": 3,
+      "texte": "¿Cuáles son las diferencias entre la Biblia y otros libros sagrados?"
+    },
+    {
+      "numero": 4,
+      "texte": "Haga una comparación entre el recién nacido amamantado por su madre y el cristiano."
+    },
+    {
+      "numero": 5,
+      "texte": "¿Por qué es la Biblia nuestra autoridad suprema en la vida?"
+    },
+    {
+      "numero": 6,
+      "texte": "¿De qué (o de quién) habla principalmente la Biblia?"
+    },
+    {
+      "numero": 7,
+      "texte": "En su opinión, ¿por qué sigue siendo hoy la Biblia el libro que bate todos los récords (el más leído, el más impreso, el más distribuido...)?"
+    },
+    {
+      "numero": 8,
+      "texte": "¿Logra usted dedicar tiempo con regularidad, a solas, a leer y a orar a Dios?"
+    }
+  ]
+}

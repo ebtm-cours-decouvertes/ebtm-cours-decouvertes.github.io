@@ -1,0 +1,80 @@
+{
+  "numero": 4,
+  "slug": "principes-ecclesiastiques",
+  "titre": "Principios eclesiásticos",
+  "soustitre": "de nuestra unión de iglesias, la Association Baptiste",
+  "pages": "26-28",
+  "sections": [
+    {
+      "titre": "1. La Iglesia local",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Iglesia local es una asamblea de personas que han reconocido en Jesucristo a su Salvador y su Señor, y que han manifestado, por su bautismo, su compromiso de servirle en la comunión de sus hermanos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cada Iglesia local debe, en la medida de los medios que le ha confiado su Señor, y en las circunstancias que son las suyas, contribuir a la edificación del Cuerpo de Cristo, ayudando a los cristianos a progresar en la fe y en la santificación. Por su vida y la de sus miembros, da testimonio de la gracia de Dios, cuya gloria celebra con su culto. Anuncia el Evangelio y cultiva una visión misionera. Atenta a las necesidades del mundo que la rodea, se esfuerza por responder a ellas con sabiduría, con un espíritu de compasión y de generosidad."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Iglesia local no tiene más que un solo Señor, Jesucristo. Autónoma y responsable de sí misma ante Dios, es independiente en materia religiosa de toda otra autoridad. Sin embargo, no puede vivir en el aislamiento y debe, en la medida de lo posible, buscar y mantener relaciones fraternales con otras Iglesias que comparten la misma fe. Para las Iglesias que son miembros de ella, la Association évangélique d’Églises baptistes de langue française es el lugar privilegiado donde pueden vivir una interdependencia y una solidaridad respetuosas de su personalidad."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que las Iglesias deben estar separadas del Estado. Los cristianos se someten a las autoridades civiles, salvo si sucediera que estas quisieran obligarlos a actuar contra su conciencia; interceden por ellas en interés de la paz, de la justicia y de la libertad."
+        }
+      ]
+    },
+    {
+      "titre": "2. Ministerios",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que cada cristiano está llamado a poner al servicio de los demás los dones que ha recibido de Dios."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Según el Nuevo Testamento, la dirección de la Iglesia se confía a líderes que pueden ser designados de diferentes maneras: ancianos, pastores, guías… Velan juntos por la calidad de la enseñanza y de la vida espiritual de la Iglesia local. Sin dominar nunca sobre sus hermanos, se esfuerzan por ser ejemplos de vida cristiana, recordando que tendrán que rendir cuentas a Dios de su servicio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Iglesia local tiene otros responsables para cumplir sus diversas misiones. Le corresponde discernir a las personas mejor cualificadas, por sus competencias y su carácter cristiano, para llevar a cabo estas tareas. Sea cual sea su función, aquellos o aquellas que están encargados de ella la asumen bajo el control de la Iglesia, con un espíritu de desinterés, de humildad, de sabiduría y de amor."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Es privilegio y deber de los miembros de la Iglesia sostener a quienes la sirven, secundarlos en su tarea y tenerles amor y respeto, a causa de la obra que realizan."
+        }
+      ]
+    },
+    {
+      "titre": "3. Funcionamiento",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Iglesia local es soberana en todos los ámbitos que conciernen a su vida espiritual. Esta soberanía se expresa en las asambleas de miembros debidamente constituidas. En ellas, la Iglesia se esfuerza por discernir, a la luz de las Escrituras y en la sumisión a su Señor Jesucristo, cómo realizar la vocación que Dios le dirige. Cada uno de sus miembros se pone, según sus medios, al servicio de esta vocación."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La admisión de los nuevos miembros, pronunciada por la Iglesia local, crea entre todos ellos una unión que implica derechos y deberes, comunes o recíprocos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el respeto de los derechos de la conciencia individual es enseñado por la Biblia. Ninguna convicción religiosa puede, pues, ser fruto de una coacción. Por eso nadie puede unirse a una Iglesia local si no es por su propia voluntad y con pleno conocimiento de causa. Del mismo modo, cada uno sigue siendo libre de retirarse de ella, si así lo decide."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Uno de los deberes de la Iglesia es llevar a cada uno de sus miembros hacia la madurez espiritual mediante la enseñanza de la Palabra de Dios y la exhortación fraternal. Pero pueden darse en su seno actitudes u opiniones que contradigan el Evangelio de manera grave y evidente. La Iglesia local puede entonces verse en la obligación de excluir, tras haberlos advertido solemnemente, a aquellos de sus miembros cuya profesión de fe es desmentida por su conducta, o que se desinteresan manifiestamente de su vida, y que rechazan las exhortaciones que se les dirigen. Sin embargo, deben seguir gozando de la benevolencia y la solicitud de quienes han tenido el dolor de separarse de ellos. Pueden, a petición propia, ser readmitidos en la Iglesia, si se constata que han cambiado."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conscientes de las exigencias de la vocación que se nos dirige, y de la grandeza de la esperanza que va unida a ella, nos confiamos «a aquel que puede, por el poder que actúa en nosotros, hacer infinitamente más allá de todo lo que pedimos o pensamos,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "a él sea la gloria en la Iglesia y en Jesucristo». (Efesios 3:20,21)"
+        }
+      ]
+    }
+  ]
+}

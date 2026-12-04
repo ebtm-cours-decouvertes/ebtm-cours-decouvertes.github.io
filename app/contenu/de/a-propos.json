@@ -1,0 +1,34 @@
+{
+  "eglise": "Église Baptiste Toulouse Métropole",
+  "edition": "Toulouse — Vierte Auflage, überarbeitet 2025",
+  "droits": "© 2026 Église Baptiste Toulouse Métropole. Alle Rechte vorbehalten.",
+  "versionApplication": "2.0",
+  "paragraphes": [
+    "Die Entdeckungskurse sind ein Werkzeug, das in unserer Gemeinde im Lauf der Jahre entstanden ist. Jeder Pastor der EBTM hat daran gearbeitet, mit dem Anliegen, den neuen Christen die Lehre des Wortes Gottes weiterzugeben, gemäß dem Befehl unseres Herrn in Matthäus 28,19-20: *„Geht hin, macht alle Nationen zu Jüngern, tauft sie auf den Namen des Vaters, des Sohnes und des Heiligen Geistes, und lehrt sie, alles zu halten, was ich euch geboten habe. Und siehe, ich bin bei euch alle Tage bis zum Ende der Welt.“*",
+    "In den letzten Jahren wurden diese Lektionen noch verbessert, und wir sehen die Wirkung dieser Lehre im Leben der Menschen, die sie durchlaufen, sowie in unserer ganzen Gemeinschaft. Wir haben es uns zur Gewohnheit gemacht, mehrere Durchgänge im Jahr mit kleinen Gruppen und manchmal mit Einzelnen durchzuführen.",
+    {
+      "type": "verset",
+      "texte": "Geht hin, macht alle Nationen zu **Jüngern**, tauft sie auf den Namen des Vaters, des Sohnes und des Heiligen Geistes, und lehrt sie, alles zu halten, was ich euch geboten habe.",
+      "reference": "Jesus"
+    },
+    "Ein Kurs pro Woche scheint uns ein guter Rhythmus zu sein. Die Lektionen werden in folgender Reihenfolge behandelt:",
+    {
+      "type": "liste",
+      "elements": [
+        "1. Der Heilsplan",
+        "2. Dem Meister folgen",
+        "3. Ein verwandeltes Leben",
+        "4. Die Taufe",
+        "5. Die Prüfungen",
+        "6. Die Bibel lesen",
+        "7. Das Gebet",
+        "8. Das christliche Zeugnis",
+        "9. Sich einer Gemeinde anschließen",
+        "10. Die EBTM und ich"
+      ]
+    },
+    "Manchmal wird ein letztes Treffen veranstaltet, bei dem jeder sein Bekehrungszeugnis erzählt; das wird zu einem kostbaren und nützlichen Moment, um den Glauben zu festigen und Gott die Ehre zu geben!",
+    "Jeder Kurs enthält eine Reihe von Fragen, die die Teilnehmer zu Hause beantworten sollen. Die folgende Lektion beginnt mit einer Besprechung der Fragen, die es uns ermöglicht, das Verständnis einzuschätzen und bei Bedarf noch einmal zu erklären. In jeder Lektion sind zwei Verse auswendig zu lernen, was für manche eine echte Herausforderung ist. Jedes Treffen beginnt mit Gebet und endet mit dem Gebet jedes Einzelnen. Sehr oft ist das für die jungen Christen die Gelegenheit, zum ersten Mal öffentlich zu beten.",
+    "Häufig durchlaufen auch Menschen, die im Glauben schon gefestigt sind, diese Lektionen, um selbst fähig zu werden, sie anderen zu vermitteln."
+  ]
+}

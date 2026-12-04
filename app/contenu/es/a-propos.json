@@ -1,0 +1,34 @@
+{
+  "eglise": "Église Baptiste Toulouse Métropole",
+  "edition": "Toulouse — Cuarta edición, revisada en 2025",
+  "droits": "© 2026 Église Baptiste Toulouse Métropole. Todos los derechos reservados.",
+  "versionApplication": "2.0",
+  "paragraphes": [
+    "Los cursos de descubrimiento son una herramienta puesta en marcha en nuestra iglesia a lo largo de los años. Cada pastor de la EBTM ha trabajado en ellos, deseoso de transmitir la enseñanza de la Palabra de Dios a los nuevos cristianos según la orden dada por nuestro Señor en Mateo 28:19-20: *«Vayan, hagan discípulos de todas las naciones, bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo, y enséñenles a guardar todo lo que les he mandado. Y he aquí, yo estoy con ustedes todos los días, hasta el fin del mundo.»*",
+    "En los últimos años, estos estudios se han mejorado aún más, y vemos el impacto de esta enseñanza en las vidas de las personas que los siguen, así como en el conjunto de nuestra comunidad. Hemos adoptado la costumbre de hacer varias sesiones al año con grupos pequeños y, a veces, de manera individual.",
+    {
+      "type": "verset",
+      "texte": "Vayan, hagan **discípulos** de todas las naciones, bautizándolos en el nombre del Padre, del Hijo y del Espíritu Santo, y enséñenles a guardar todo lo que les he mandado.",
+      "reference": "Jesús"
+    },
+    "Un curso por semana nos parece un buen ritmo. Los estudios se presentan en el orden siguiente:",
+    {
+      "type": "liste",
+      "elements": [
+        "1. El plan de salvación",
+        "2. Seguir al Maestro",
+        "3. Una vida transformada",
+        "4. El bautismo",
+        "5. Las pruebas",
+        "6. Leer la Biblia",
+        "7. La oración",
+        "8. El testimonio cristiano",
+        "9. Unirse a una iglesia",
+        "10. La EBTM y yo"
+      ]
+    },
+    "A veces se organiza un último encuentro durante el cual cada uno da su testimonio de conversión; ¡se convierte en un momento precioso y útil para fortalecer la fe y para dar gloria a Dios!",
+    "Cada curso contiene una serie de preguntas que los participantes deben responder en casa. La lección siguiente comienza con una corrección de las preguntas que nos permite evaluar la comprensión y, si es necesario, volver a explicar. En cada lección hay dos versículos para aprender de memoria, lo que representa un verdadero desafío para algunos. Cada encuentro comienza con la oración y termina con la oración de cada uno. Muy a menudo es la ocasión para que los cristianos jóvenes oren por primera vez en público.",
+    "Es frecuente que personas ya firmes en la fe sigan estos estudios con el fin de ser ellas mismas capaces de enseñarlos a otros."
+  ]
+}

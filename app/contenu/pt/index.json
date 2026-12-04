@@ -1,0 +1,97 @@
+{
+  "lecons": [
+    {
+      "numero": 1,
+      "titre": "O plano da salvação",
+      "fichier": "01-plan-du-salut.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 2,
+      "titre": "Seguir o Mestre",
+      "fichier": "02-suivre-le-maitre.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 3,
+      "titre": "Uma vida transformada",
+      "fichier": "03-une-vie-transformee.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 4,
+      "titre": "O batismo",
+      "fichier": "04-le-bapteme.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 5,
+      "titre": "E as provações?",
+      "fichier": "05-et-les-epreuves.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 6,
+      "titre": "Ler a Bíblia",
+      "fichier": "06-lire-la-bible.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 7,
+      "titre": "A oração",
+      "fichier": "07-la-priere.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 8,
+      "titre": "O testemunho cristão",
+      "fichier": "08-le-temoignage-chretien.json",
+      "nbQuestions": 7
+    },
+    {
+      "numero": 9,
+      "titre": "Juntar-se a uma igreja",
+      "fichier": "09-se-joindre-a-une-eglise.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 10,
+      "titre": "A EBTM e eu",
+      "fichier": "10-l-ebtm-et-moi.json",
+      "nbQuestions": 0
+    }
+  ],
+  "figures": [
+    "logo-association-baptiste.png",
+    "logo-ebtm.png",
+    "origine-autres-religions.png",
+    "origine-christianisme.png",
+    "trinite.png"
+  ],
+  "documents": [
+    {
+      "numero": 1,
+      "slug": "confession-de-foi",
+      "titre": "Confissão de fé",
+      "fichier": "01-confession-de-foi.json"
+    },
+    {
+      "numero": 2,
+      "slug": "statuts-de-l-association",
+      "titre": "Estatutos da associação",
+      "fichier": "02-statuts-de-l-association.json"
+    },
+    {
+      "numero": 3,
+      "slug": "reglement-interieur",
+      "titre": "Regulamento interno",
+      "fichier": "03-reglement-interieur.json"
+    },
+    {
+      "numero": 4,
+      "slug": "principes-ecclesiastiques",
+      "titre": "Princípios eclesiásticos",
+      "fichier": "04-principes-ecclesiastiques.json"
+    }
+  ]
+}

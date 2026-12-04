@@ -1,0 +1,133 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "El domingo",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10:00",
+          "texte": "Café de bienvenida."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30",
+          "texte": "Culto con cantos, lecturas y predicación, de aproximadamente 1 h 30 min."
+        },
+        {
+          "type": "texte",
+          "debut": "Niños",
+          "texte": "Guardería para los de 0 a 3 años; los de 4 a 11 años se unen a Envol durante la predicación."
+        },
+        {
+          "type": "texte",
+          "debut": "Traducciones",
+          "texte": "Inglés, árabe, persa, portugués y lengua de señas francesa (LSF). Biblias en préstamo en el lugar."
+        }
+      ]
+    },
+    {
+      "titre": "Venir a la iglesia",
+      "lignes": [
+        {
+          "type": "lien",
+          "icone": "plan",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "En el callejón sin salida; estacionamiento en el callejón o en la vía de servicio",
+          "adresse": "https://maps.apple.com/?q=195%20avenue%20des%20%C3%89tats-Unis%2C%20Toulouse"
+        },
+        {
+          "type": "texte",
+          "debut": "Metro",
+          "texte": "Servicio de transporte desde La Vache el domingo, de 9:50 a 10:10, y después del culto."
+        },
+        {
+          "type": "texte",
+          "debut": "Autobús",
+          "texte": "Línea 29, parada Dulong."
+        }
+      ]
+    },
+    {
+      "titre": "Integrarse",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Grupos en casas",
+          "detail": "Cada semana, en los barrios del área metropolitana",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "Formaciones",
+          "detail": "Itinerarios para crecer en la fe",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "Equipos de servicio",
+          "detail": "Acogida, transporte, infancia, obras…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "Grupos de interés",
+          "detail": "Deporte, senderismo, música, juegos…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "Juventud",
+          "detail": "SMS (alumnos de secundaria), G2J, Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "Escuchar las predicaciones",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Predicaciones recientes",
+          "detail": "En el sitio web de la iglesia",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "Canal de YouTube",
+          "detail": "Cultos en vivo y en video",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "Pódcast",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "Contactar con un pastor",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "Pastor",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "Pastor",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "Sigamos en contacto",
+          "detail": "Cita, motivo de oración, grupo en casa",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}

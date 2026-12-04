@@ -1,0 +1,205 @@
+{
+  "numero": 7,
+  "slug": "la-priere",
+  "titre": "A oração",
+  "pages": "27-30",
+  "introduction": [
+    "Quando se ouve falar de oração, não se consegue deixar de pensar em certos clichés muito comuns (e muito pouco atraentes). Imagina-se um religioso asceta, ajoelhado num canto escuro de uma sala ou a percorrer os longos corredores de um mosteiro, com um livro na mão ou um terço atrás das costas, a ler ou a repetir assiduamente orações já feitas, muitas vezes programadas para horas precisas do dia.",
+    "De um modo geral, notaremos que a oração existe, de uma forma ou de outra, em todas as religiões. Mesmo a nossa sociedade secular, que se livrou de Deus, não conseguiu deixar de preencher o vazio assim deixado com práticas que imitam a oração, como: a meditação, o ioga e o relaxamento, para não falar do ocultismo e da invocação dos mortos e dos espíritos.",
+    {
+      "type": "encadre",
+      "titre": "O que é a oração?",
+      "texte": "A oração é uma apresentação dos nossos desejos a Deus, em nome de Cristo, em vista de coisas agradáveis à sua vontade, acompanhada da confissão dos nossos pecados e da expressão de uma viva gratidão por todas as suas graças.\nDe um catecismo para crianças (1647)"
+    },
+    "Esta conceção da oração está bem longe de representar o ponto de vista bíblico. A oração é, antes de mais, a expressão da nossa fé em Deus e da nossa dependência dele como único salvador; é a expressão de uma relação de amor entre o Pai celestial e o seu filho. Nesta lição, olhamos para a prática cristã da oração, vendo primeiro o que ela não é e, em seguida, o que ela é."
+  ],
+  "sections": [
+    {
+      "titre": "O que a oração não é",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Uma maneira de ganhar pontos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Na maior parte das religiões, a oração é uma obra meritória. De maneira consciente ou inconsciente, as pessoas oram para acumular «pontos» junto de Deus e para serem bem vistas por ele e pelos outros. Nesta conceção da oração, a ênfase é posta na quantidade de horas passadas em oração, no comprimento das orações, no respeito das horas regulares, na repetição das fórmulas, etc. Contudo, Jesus criticou esta maneira de praticar a oração, mostrando que ela conduz à hipocrisia, à superficialidade e à justiça própria: *«Quando orardes, não sejais como os hipócritas, que gostam de orar de pé nas sinagogas e nas esquinas das ruas, para serem vistos pelos homens»* (Mateus 6:5)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Uma maneira de informar Deus"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Outros consideram que a oração é uma sessão de informação para pôr Deus a par dos assuntos e das necessidades da vida. Mas, em Mateus 6:8, Jesus diz-nos: *«Não vos assemelheis a eles; porque o vosso Pai sabe do que precisais, antes de lho pedirdes.»* Deus não está preso ao conteúdo das nossas orações. Felizmente, a sua provisão e a sua resposta não dependem de uma formulação perfeita. Por vezes até, *«não sabemos o que convém pedir nas nossas orações»* (Romanos 8:26); nesse caso, podemos confiar-nos a Deus, que sabe melhor do que nós e que prometeu suprir todas as nossas necessidades. Ele gosta de fazer *«infinitamente mais do que tudo o que pedimos ou pensamos»* (Efésios 3:20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Claro que o outro extremo seria dizer: «Porquê orar, se Deus já sabe?». Se Deus não precisa de ser informado, somos nós que precisamos de lhe falar. É para o nosso bem que Deus nos convida a orar: *«Não vos inquieteis com nada; mas, em tudo, fazei conhecer as vossas necessidades a Deus por meio de orações e súplicas, com ações de graças. E a paz de Deus, que excede todo o entendimento, guardará os vossos corações e os vossos pensamentos em Jesus Cristo.»* (Filipenses 4:6-7). Este versículo diz que a oração é o antídoto contra a inquietação, permitindo substituí-la por uma paz sobrenatural."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Uma caixa automática"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A oração também não é uma «caixa automática de bênçãos». Muitos recorrem à oração simplesmente para obter uma solução conveniente para uma situação. Tiago desvenda a tendência do coração humano: *«Pedis e não recebeis, porque pedis mal, com o fim de satisfazer as vossas paixões»* (Tiago 4:3). Neste caso, Deus só tem interesse como reparador de avarias, como o génio da lâmpada. Mas, orando desta maneira, corre o risco de cair na idolatria, preferindo os dons de Deus ao próprio Deus. Esta oração pode conduzir também à desilusão, se Deus não resolver a situação como se desejava. (Será que ele tem algo melhor reservado para nós?)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para evitar cair nesta conceção errada da oração, Jesus deu-nos vários princípios para sabermos o que convém pedir:"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Peça em seu nome (João 14:13-14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "As nossas orações são apresentadas a Deus «em nome de Jesus». Orar em nome de Cristo não é uma fórmula mágica como *«Abre-te, Sésamo!»*, mas uma maneira de lembrar que vimos a Deus por meio de Jesus Cristo (pelos seus méritos, pela sua vitória). Queremos pedir coisas que o próprio Jesus poderia pedir, coisas que o vão glorificar."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Peça segundo a sua vontade (1 João 5:14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "O que torna as nossas orações agradáveis a Deus é quando pedimos coisas de acordo com a sua vontade e as suas promessas. Onde encontramos a vontade de Deus? Na sua Palavra! *«Se permanecerdes em mim, e as minhas palavras permanecerem em vós, pedi o que quiserdes, e ser-vos-á concedido»* (João 15:7). Estudando as orações da Bíblia (as do apóstolo Paulo, por exemplo, ou os Salmos), podemos adotar as mesmas prioridades e alinhar os nossos pedidos com os que são inspirados por Deus."
+        }
+      ]
+    },
+    {
+      "titre": "A oração na Bíblia",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Um dia, os discípulos pediram a Jesus: *«Senhor, ensina-nos a orar.»* É também esse o nosso desejo. Para isso, encontramos na Bíblia ensinamentos acerca da oração, bem como exemplos de orações."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Por que motivos orar? Uma oração modelo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Jesus deu-nos um modelo de oração, a que se costuma chamar o «Pai-Nosso». Esta oração não se destinava a tornar-se uma oração ritual maquinal, mas a mostrar-nos as coisas pelas quais devemos orar."
+        },
+        {
+          "type": "verset",
+          "texte": "Eis como deveis orar: Pai nosso, que estás nos céus! Santificado seja o teu nome; venha o teu reino; seja feita a tua vontade, assim na terra como no céu. Dá-nos hoje o nosso pão de cada dia; perdoa-nos as nossas ofensas, assim como nós também perdoamos aos que nos ofenderam; não nos induzas em tentação, mas livra-nos do maligno. Porque a ti pertencem, por todos os séculos, o reino, o poder e a glória. Ámen!",
+          "reference": "Mateus 6:9-13"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Pai nosso, que estás nos céus*: Quando compreendemos que Deus é nosso Pai, isso abre uma nova dimensão à oração. A oração não é um rito místico, misterioso ou meritório, mas essencialmente uma conversa entre um filho e um pai que o ama."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Santificado seja o teu nome...*: Estas primeiras frases mostram as prioridades que devemos adotar: a glória de Deus, o seu reino nas nossas vidas e a sua vontade."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Dá-nos hoje o nosso pão de cada dia*: Deus convida-nos a dar a conhecer as nossas necessidades, incluindo coisas materiais, simples."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Perdoa-nos as nossas ofensas*: Isto lembra-nos a nossa necessidade constante de perdão. Ter de perdoar aos outros obriga-nos a aplicar o Evangelho ao nosso coração-- se tenho dificuldade em perdoar aos outros, será que não compreendi realmente o que Cristo fez por mim na cruz?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Não nos induzas em tentação...*: O cristão ora para que Deus o preserve do pecado e das tentações. Isto lembra-nos a nossa fraqueza e a realidade do «maligno» e do combate espiritual (cf. Efésios 6:11-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*A ti pertencem, por todos os séculos, o reino, o poder e a glória*: a oração procura sempre glorificar a Deus e esperar na sua pessoa. Os nossos pedidos não são em vão, uma vez que ele é todo-poderoso e encontrará uma maneira de se glorificar, seja qual for a situação."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Como orar?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Regra geral, a Bíblia dá muito mais importância ao fundo do que à forma no que diz respeito à maneira de orar. Se encontramos na Bíblia pessoas ajoelhadas, ou com as mãos levantadas para o céu, é sobretudo a atitude do coração que Deus olha."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**A oração individual**: *«Quando orares, entra no teu quarto, fecha a tua porta e ora a teu Pai, que está ali, em secreto.»* (Mateus 6:6). A nossa vida de oração será mais rica se nos dermos os meios para ter um momento de oração tranquilo, regular, sem distrações."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Um dia, o barbeiro de Martinho Lutero tomou a liberdade de lhe fazer a seguinte pergunta: «Doutor Lutero, como é que ora?» Martinho Lutero respondeu-lhe com uma carta que foi publicada em 1535 com o título: *A um bom amigo, uma maneira simples de orar*, e que se tornou um texto clássico sobre a oração. Segundo Martinho Lutero, o segredo da oração é conseguir transformar em oração a nossa leitura e a nossa meditação da Palavra. Apoiando-se nos 10 mandamentos ou no «Pai-Nosso», aconselha ao seu barbeiro a sua maneira pessoal de formular uma oração livre: medito num versículo, depois faço dele um motivo de louvor, depois um motivo de confissão, depois um motivo de pedido. (Experimente o seu método com as frases seguintes: «Pai nosso, que estás nos céus» ou «Não dirás falso testemunho contra o teu próximo.»)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**A oração em assembleia**: A oração no «lugar secreto» não é a única maneira de orar. O Novo Testamento mostra-nos também cristãos reunidos para orar. Observar a vida de oração de uma igreja é uma boa maneira de medir a temperatura espiritual de uma igreja. Quando nos reunimos para orar, não é para impressionar os outros, mas para nos encorajarmos e nos edificarmos."
+        },
+        {
+          "type": "encadre",
+          "texte": "Ámen: uma palavra universal (igual em todas as línguas) que quer dizer «assim seja, que isto se cumpra.»"
+        }
+      ]
+    },
+    {
+      "titre": "As orações de Jesus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Nos Evangelhos, encontramos o próprio Jesus, o Filho de Deus, muitas vezes em oração. No jardim do Getsémani, nomeadamente, ele soube «vigiar e orar» para enfrentar a provação, enquanto os outros discípulos dormiam. Em vez de procurar apenas o seu conforto, orou assim: *«Pai, todas as coisas te são possíveis; afasta de mim este cálice! Todavia, não o que eu quero, mas o que tu queres»* (Marcos 14:36)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Mas Jesus dá-nos mais do que um exemplo perfeito; dá-nos a salvação. Na epístola aos Hebreus, é comparado ao sumo sacerdote que ora pela salvação do seu povo: *«Foi ele que, nos dias da sua carne, apresentou, com grande clamor e lágrimas, orações e súplicas..., e foi atendido por causa da sua piedade»* (Hebreus 5:7), e agora, que ressuscitou, *«pode salvar perfeitamente os que se aproximam de Deus por meio dele, vivendo sempre para interceder por eles»* (Hebreus 7:25). Afinal de contas, não é a qualidade das nossas orações e das nossas obras que nos salva, mas a das dele, sempre perfeitas e sempre eficazes."
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [
+    {
+      "reference": "Filipenses 4:6",
+      "texte": "Não vos inquieteis com nada; mas, em tudo, fazei conhecer as vossas necessidades a Deus por meio de orações e súplicas, com ações de graças.",
+      "source": "livret"
+    },
+    {
+      "reference": "João 15:7",
+      "texte": "Se permanecerdes em mim, e as minhas palavras permanecerem em vós, pedi o que quiserdes, e ser-vos-á concedido.",
+      "source": "livret"
+    }
+  ],
+  "questions": [
+    {
+      "numero": 1,
+      "texte": "Recite os versículos: Filipenses 4:6 & João 15:7",
+      "recitation": true
+    },
+    {
+      "numero": 2,
+      "texte": "Na maior parte das religiões, para que serve a oração?"
+    },
+    {
+      "numero": 3,
+      "texte": "Segundo Filipenses 4:6-7, qual é o antídoto contra a inquietação?"
+    },
+    {
+      "numero": 4,
+      "texte": "Segundo Tiago, com que objetivo oram muitas pessoas?"
+    },
+    {
+      "numero": 5,
+      "texte": "Que prioridades devemos ter nos nossos pedidos de oração?"
+    },
+    {
+      "numero": 6,
+      "texte": "Se não obtemos resposta, ao que parece, às nossas orações, o que significa isso?"
+    },
+    {
+      "numero": 7,
+      "texte": "Se a oração se dirige principalmente a Deus, que interesse há em orar em assembleia com outros?"
+    },
+    {
+      "numero": 8,
+      "texte": "Que interesse há em aliar a oração e a Palavra de Deus?"
+    },
+    {
+      "numero": 9,
+      "texte": "No Antigo Testamento, o sumo sacerdote fazia sacrifícios e orações pelo povo, a fim de interceder por ele. Explique como Jesus desempenha perfeitamente esse papel junto de Deus por nós."
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "numero": 10,
+  "slug": "l-ebtm-et-moi",
+  "titre": "La EBTM y yo",
+  "pages": "39-42",
+  "introduction": [
+    "En la lección anterior vimos la importancia, para un cristiano, de vivir su fe en el seno de una asamblea local. Este estudio busca presentar algunas características de la EBTM como iglesia para que cada uno pueda vivir bien su papel de miembro en la iglesia, con sus privilegios y sus responsabilidades."
+  ],
+  "sections": [
+    {
+      "titre": "Nuestra visión y nuestros valores",
+      "blocs": [
+        {
+          "type": "figure",
+          "fichier": "logo-ebtm.png",
+          "texte": "Logotipo de la iglesia: la palabra «ebtm» en letras violetas redondeadas, en la que la t se sustituye por una cruz pintada a pincel, en degradado del rojo al rosa, que baja por debajo de la palabra. Debajo, un trazo curvo marrón y luego la mención «EGLISE BAPTISTE TOULOUSE MÉTROPOLE».",
+          "largeur": 500,
+          "hauteur": 316
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para ayudarnos a avanzar juntos, hemos resumido la visión que tenemos para nuestra iglesia con estas palabras: **Hacer, por medio del Evangelio, en el área metropolitana de Toulouse y en el mundo, discípulos de Jesucristo que celebren la gloria de Dios con su vida transformada y el gozo de servirle en la iglesia.**"
+        },
+        {
+          "type": "encadre",
+          "titre": "Nuestra historia",
+          "texte": "**1958**\nEglise Baptiste Toulouse **Centre**\n\n**1962** Place Wilson\n**1989** rue de la Concorde\n\n**2000**\nEglise Baptiste Toulouse **Minimes**\nave des Minimes\n\n**2015**\nEglise Baptiste Toulouse **Métropole**\nave des Etats-Unis"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para cumplir esta visión, buscamos, con la ayuda de Dios, formar juntos:"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "una iglesia que anuncia y vive apasionadamente el Evangelio",
+            "una iglesia que vive relaciones fraternales auténticas",
+            "una iglesia que celebra a Dios con una alabanza entusiasta",
+            "una iglesia que está conectada con su barrio y su ciudad para hacerles bien",
+            "una iglesia que ama y estudia la Biblia para ponerla en práctica",
+            "una iglesia que se compromete en la obra misionera, cerca y lejos, compartiendo el amor de Dios",
+            "una iglesia que celebra la visión bíblica del matrimonio, de la familia y del celibato",
+            "una iglesia que forma discípulos que forman discípulos",
+            "una iglesia que ora, que busca a Dios y que lo escucha",
+            "una iglesia que busca la santidad y la conformidad con Jesucristo",
+            "una iglesia que crece e implanta otras iglesias",
+            "una iglesia acogedora que busca la excelencia"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Esta visión y estos valores nos ayudan a definir nuestra identidad, a determinar nuestros objetivos y a medir nuestra salud. Al tomar a pecho estos valores, cada miembro contribuye a la salud y a la unidad de la EBTM."
+        }
+      ]
+    },
+    {
+      "titre": "Nuestra organización y nuestro funcionamiento",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Congregacionalista"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La EBTM quiere ser una iglesia de tipo *congregacionalista*, puesto que creemos que la decisión final reside en la congregación (el conjunto de los miembros), y no en un papa en Roma, un sínodo en París, una oficina en Nueva York o incluso un pastor en Toulouse. En el Nuevo Testamento vemos que cada iglesia es gestionada por sus propios miembros. Encontramos varios casos en los que decisiones importantes (la elección de los líderes, casos de disciplina, la necesidad de juzgar la sana doctrina, etc.¹) se presentaron ante el conjunto de los miembros de la iglesia, que, iluminados por los principios de la Palabra de Dios y guiados por el Espíritu Santo, debían decidir."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para funcionar así, es evidentemente necesario saber quién forma parte de la iglesia y quién no (más allá de quienes puedan estar presentes el domingo por la mañana). Sería una falta de sabiduría pedir a un visitante de paso o a una persona no convertida que tome parte en la dirección y en los ministerios de la iglesia. De ahí la importancia de que los miembros de una iglesia sean realmente nacidos de nuevo, estén de acuerdo con las verdades fundamentales de la fe (ver la **Confesión de fe de la EBTM**) y sean activos en su participación."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Es cierto que en Francia las iglesias se rigen por leyes asociativas (con estatutos, junta directiva, asambleas generales, asociaciones de 1901 y de 1905, etc.) que no se encuentran en la Biblia. Agradecidos por la libertad de culto que existe, intentamos hacer lo mejor posible para *«dar a César lo que es de César, y a Dios lo que es de Dios»*, sometiéndonos al marco legal en la medida en que este nos permite funcionar como Dios nos lo pide."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Conocer al consejo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "El Señor quiso que las iglesias se dotaran de líderes para guiar el rebaño y velar por él. Varios pasajes (1 Timoteo 3, Tito 1) describen las cualidades morales requeridas para los líderes, con el fin de ayudar a la iglesia a elegirlos y establecerlos. Nuestra iglesia funciona con pastores, ancianos y diáconos. Sin poder hacer una distinción absoluta, parece que los pastores y los ancianos tienen sobre todo un papel de enseñanza y de dirección espiritual, mientras que los diáconos se ocupan más de los detalles prácticos y materiales."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "En la EBTM funcionamos con un consejo compuesto por pastores y ancianos. También hemos nombrado líderes, entre ellos diáconos, para los diferentes ministerios de la iglesia. Esto permite compartir las responsabilidades y practicar la sabiduría de Proverbios 15:22: *«Los proyectos fracasan por falta de una asamblea que delibere; pero tienen éxito cuando hay muchos consejeros.»*"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Asociada"
+        },
+        {
+          "type": "figure",
+          "fichier": "logo-association-baptiste.png",
+          "texte": "Logotipo de la Association Baptiste: una B estilizada fundida con una cruz, la cruz y el bucle superior en azul claro, el bucle inferior en rojo. A la derecha, en dos líneas en gris, «Association» y luego «baptiste».",
+          "largeur": 537,
+          "hauteur": 232
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Para no aislarnos y encerrarnos en nosotros mismos, y para tomar a pecho lo que Dios hace en otros lugares, nuestra iglesia forma parte de una unión de iglesias, la Association Évangélique d’Églises Baptistes de Langue Française (www.associationbaptiste.org). La propia Association Baptiste forma parte de una red de iglesias y de obras evangélicas que se llama Réseau FEF (Réseau Fraternel des Évangéliques de France, *www.reseaufef.com*). Una comunión fraternal con otros cristianos y otras iglesias es importante y bíblica para poder animarse, ayudarse mutuamente, orar los unos por los otros y hacer avanzar el Evangelio en nuestro país y en nuestro mundo."
+        },
+        {
+          "type": "note",
+          "texte": "¹ Hechos 6:1-6; Mateo 18:17; Hechos 15:22"
+        }
+      ]
+    },
+    {
+      "titre": "Nuestro compromiso moral",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Al identificarnos con una iglesia local, damos a entender a los miembros y a los líderes que tenemos la intención de comprometernos realmente con nuestra presencia, con nuestras ofrendas, con la oración y con el servicio. He aquí el compromiso moral de los miembros de la EBTM, que nos recuerda el tipo de vida de iglesia que agrada a Dios:"
+        },
+        {
+          "type": "encadre",
+          "titre": "Compromiso moral de los miembros de la EBTM",
+          "texte": "Habiendo sido llevados por la gracia divina al arrepentimiento y a la fe en Jesucristo, para entregarnos a él, y habiendo sido bautizados tras nuestra profesión de fe, en el nombre del Padre, del Hijo y del Espíritu Santo, apoyándonos en la gracia del Señor, renovamos nuestro compromiso solemne y gozoso los unos con los otros:\n\n• Trabajaremos y oraremos para conservar la unidad del Espíritu en el vínculo de la paz.\n\n• Andaremos juntos en el amor fraternal, como conviene a los miembros de una iglesia cristiana; nos ocuparemos los unos de los otros con ternura, y velaremos los unos por los otros, exhortándonos fielmente y suplicándonos mutuamente si la ocasión lo requiere.\n\n• No abandonaremos nuestra asamblea, y no descuidaremos orar por nosotros mismos y por los demás.\n\n• Procuraremos edificar a todos los que están bajo nuestra dirección, corrigiéndolos e instruyéndolos según el Señor, y sirviendo de ejemplo de pureza y de amor para llevar al Señor al mayor número posible de nuestros allegados y de nuestros amigos.\n\n• Nos alegraremos con las alegrías de los demás e intentaremos llevar con ternura y compasión las cargas de los otros.\n\n• Procuraremos, con la ayuda de Dios, vivir de manera prudente en este mundo; recordando que hemos sido sepultados por el bautismo para salir de él «resucitados». Tenemos así la obligación de vivir una vida nueva y santa.\n\n• Trabajaremos juntos para asegurar la continuidad del ministerio de evangelización en esta iglesia, sosteniendo la alabanza, las ordenanzas, la disciplina y la sana doctrina. Contribuiremos con alegría y regularidad al sostenimiento del ministerio, a las necesidades financieras de la iglesia, a la asistencia de los pobres y a la propagación del Evangelio entre todas las naciones.\n\n• Prometemos, si llegamos a dejar esta iglesia, unirnos lo antes posible a otra iglesia donde podamos continuar en el espíritu de este compromiso y en los principios de la Palabra de Dios.\n\nQue la gracia del Señor Jesucristo, el amor de Dios y la comunión del Espíritu Santo sean con todos nosotros. Amén."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Nuestra participación en la vida de la iglesia"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Veamos más de cerca algunos de los privilegios y responsabilidades del miembro que se mencionan en este compromiso."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "**Con nuestra presencia**: Como iglesia, tenemos varias ocasiones de reunirnos y de crecer en nuestra vida con Cristo. Estas reuniones se preparan con el fin de darnos una «dieta espiritual» completa: la adoración del domingo por la mañana, la comunión y la conversación en los momentos fraternales, las células de barrio, la evangelización regular, así como formaciones, ocasiones especiales e incluso asambleas generales.",
+            "**Con nuestro servicio**: Dios ha dado a cada cristiano dones espirituales por su Espíritu Santo. Quiere que se desarrollen y se pongan en práctica. Animamos a cada miembro a participar en un ministerio o en un servicio de la iglesia, para ser una bendición para los demás y para recibir una bendición de parte de los demás.",
+            "**Con la oración**: Debemos orar mucho por nuestros hermanos en Cristo, por nuestra iglesia, por nuestros pastores y nuestros diáconos (Efesios 6:18-20). Es lo que nos une y nos recuerda que estamos en el mismo equipo.",
+            "**Con una vida pura**: Una vez que llegamos a ser miembros de la iglesia local, somos sus representantes dondequiera que vayamos. Por eso, el mundo juzga a Cristo mirando su cuerpo. ¿Qué mensaje dan al mundo nuestra vida y nuestra participación en la iglesia?",
+            "**Con nuestro apoyo financiero**: En 2 Corintios 9:6-15, el Señor nos dice que solo quiere las ofrendas que vienen de corazones alegres y agradecidos. Dios no habría necesitado de nosotros para transmitir el Evangelio; pero quiso colaborar con nosotros en una obra eterna. Nos da el poder, el mensaje, el Espíritu Santo, el gozo y todo lo que necesitamos, pero nos pide participar. Como iglesia, nos guardamos de pedir dinero constantemente o de manipular a la gente para que lo dé, pero reconocemos que, si Jesús habló mucho del dinero, es porque nuestra gestión del dinero refleja a menudo el estado de nuestro corazón y de nuestra fe. *«Porque donde está tu tesoro, allí estará también tu corazón.»*",
+            "**Con nuestra obediencia y nuestro apoyo a los guías.** En el mundo de hoy, donde la rebelión y la anarquía son verdaderas plagas, reaccionamos muchas veces contra cualquier idea de autoridad, sea cual sea. Pero en la iglesia de Dios la autoridad tiene su lugar y es querida por Dios."
+          ]
+        },
+        {
+          "type": "verset",
+          "texte": "En cuanto a la colecta para los santos... Que cada uno de ustedes, el primer día de la semana, aparte en su casa lo que pueda, según su prosperidad...",
+          "reference": "1 Corintios 16:1-2"
+        },
+        {
+          "type": "encadre",
+          "titre": "El cristiano y el diezmo",
+          "texte": "A veces, algunas personas vienen a verme, como pastor, para hablar del «diezmo», es decir, dar el 10 % de sus ingresos anuales. Han observado que el Antiguo Testamento manda varias veces a los creyentes dar el diezmo. Pero el Nuevo Testamento habla mucho menos de una suma precisa. Estas personas me preguntan a menudo: «Tú no crees que estemos obligados imperativamente a dar el 10 % hoy, ¿verdad?». Yo niego con la cabeza, y ellos suspiran aliviados. Y luego continúo: «Les voy a decir por qué no creo que el diezmo sea obligatorio en la era del Nuevo Testamento. Piensen. ¿Hemos recibido más, o menos, de la revelación de Dios, de su verdad y de su gracia que los creyentes del Antiguo Testamento?». A menudo sigue un silencio incómodo. «¿Somos más, o menos, deudores de su gracia que ellos? ¿Dio Jesús el diezmo de su vida y de su sangre para salvarnos, o lo dio todo?». El diezmo es un mínimo para un creyente.\n*Para profundizar:*\n*Counterfeit Gods, Tim Keller*\n*The Treasure Principle, de Randy Alcorn*"
+        }
+      ]
+    },
+    {
+      "titre": "El vínculo de la perfección",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Pablo dice a la iglesia de Colosas: *«Pero sobre todas estas cosas revístanse de amor, que es el vínculo de la perfección.»* En efecto, la vida de iglesia que hemos descrito en esta lección se resume en una palabra: el amor. Como en el matrimonio, el amor y la plenitud son mayores gracias al compromiso de fidelidad prometido por los esposos. Nuestro compromiso en la iglesia es una manera de amar a los demás. Este compromiso exigirá a veces un sacrificio, pero pensando en Jesús y en lo que hizo por nosotros, ¿cómo no comprometernos? *«Este es mi mandamiento: Que se amen los unos a los otros, como yo los he amado.»* (Juan 15:12)"
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [],
+  "questions": []
+}

@@ -26,4 +26,13 @@ export function poserIconesOnglets() {
   for (const lien of navigationBas.querySelectorAll("[data-onglet]")) {
     lien.insertAdjacentHTML("afterbegin", icone(TRACES[ICONES_ONGLETS[lien.dataset.onglet]]));
   }
+  new ResizeObserver(ajusterLibellesOnglets).observe(navigationBas);
+}
+
+export function ajusterLibellesOnglets() {
+  for (const lien of navigationBas.querySelectorAll("[data-onglet]")) {
+    lien.style.fontSize = "";
+    let taille = parseFloat(getComputedStyle(lien).fontSize);
+    while (lien.scrollWidth > lien.clientWidth && taille > 9) lien.style.fontSize = `${(taille -= 0.5)}px`;
+  }
 }

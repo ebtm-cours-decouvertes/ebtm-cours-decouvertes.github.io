@@ -1,0 +1,300 @@
+{
+  "application": {
+    "nom": "Cours découvertes",
+    "titreOnglet": "{titre} — Cours découvertes",
+    "nomCourt": "Cours déc."
+  },
+  "erreur": {
+    "titre": "Ein Problem ist aufgetreten.",
+    "connexion": "Beim ersten Öffnen ist eine Internetverbindung nötig; danach funktioniert die App offline.",
+    "titreOnglet": "Fehler",
+    "chargement": "Laden nicht möglich: {chemin} ({statut})"
+  },
+  "stockage": {
+    "bloque": "Das Speichern auf diesem Gerät ist blockiert (privates Surfen oder Speicher voll).",
+    "perte": "Ihre Antworten bleiben nach dem Schließen nicht erhalten."
+  },
+  "retour": {
+    "vers": "Zurück: ",
+    "lecons": "Lektionen",
+    "eglise": "Gemeinde"
+  },
+  "references": {
+    "lire": "Bibelstelle {ref} lesen"
+  },
+  "confirmation": {
+    "annuler": "Abbrechen"
+  },
+  "loupe": {
+    "nom": "Vergrößertes Bild",
+    "fermer": "Vergrößertes Bild schließen"
+  },
+  "fenetre": {
+    "fermer": "Schließen"
+  },
+  "verset": {
+    "indisponible": "Der Text dieser Stelle ist in der App nicht verfügbar."
+  },
+  "contenu": {
+    "leconAbsente": "Die Lektion {numero} gibt es nicht.",
+    "documentAbsent": "Dieses Dokument gibt es nicht."
+  },
+  "notes": {
+    "sortes": {
+      "comprends": {
+        "nom": "Nicht verstanden",
+        "invite": "Was ich nicht verstanden habe …"
+      },
+      "question": {
+        "nom": "Meine Frage",
+        "invite": "Was ich fragen möchte …"
+      },
+      "vivre": {
+        "nom": "Umsetzen",
+        "invite": "Was ich ändern möchte …"
+      },
+      "prier": {
+        "nom": "Zum Beten",
+        "invite": "Mein Gebet …"
+      },
+      "encourage": {
+        "nom": "Ermutigt mich",
+        "invite": "Warum mich diese Stelle ermutigt …"
+      },
+      "retenir": {
+        "nom": "Merken",
+        "invite": "Warum ich sie mir merken möchte …"
+      }
+    },
+    "aide": {
+      "exemple": {
+        "question": "„Was muss ich tun, um gerettet zu werden?“",
+        "debut": "Beunruhigt fragte ein Gefängniswärter im ersten Jahrhundert eines Tages zwei christliche Leiter: ",
+        "reference": "(Apostelgeschichte 16,30)",
+        "suite": "Das ist tatsächlich die wichtigste Frage überhaupt."
+      },
+      "titre": "Eine Notiz in einer Lektion anlegen",
+      "etape1": "Drücken Sie lange auf ein Wort und ziehen Sie dann die blauen Griffe, um ein Wort, mehrere Wörter oder einen ganzen Satz auszuwählen.",
+      "etape2": "Tippen Sie auf eine Notizart: {sortes}.",
+      "suite": "Die Stelle wird farbig markiert und die Notiz wird hier abgelegt, nach Lektionen geordnet. Zum Schreiben tippen Sie auf die markierte Stelle.",
+      "dansLaLecon": "In der Lektion",
+      "dansNotes": "In Notizen"
+    },
+    "aucune": "Noch keine Notizen.",
+    "supprimees": {
+      "titre": "Zuletzt gelöscht"
+    },
+    "titre": "Notizen",
+    "nombre": {
+      "one": "{n} Notiz",
+      "other": "{n} Notizen"
+    },
+    "vider": {
+      "bouton": "Alle löschen",
+      "oui": "Ja, löschen",
+      "refus": "Achtung: Dieses Gerät verweigert das Speichern. Die Notizen bleiben hier.",
+      "question": {
+        "one": "Diese {n} Notiz endgültig löschen? Sie kann nicht wiederhergestellt werden.",
+        "other": "Diese {n} Notizen endgültig löschen? Sie können nicht wiederhergestellt werden."
+      },
+      "fait": "Notizen gelöscht.",
+      "questionUne": "Diese Notiz endgültig löschen? Sie kann nicht wiederhergestellt werden.",
+      "faitUne": "Notiz gelöscht."
+    },
+    "origine": "Lektion {numero} · {sorte}",
+    "recuperer": "Wiederherstellen",
+    "plusAucune": "Hier gibt es keine Notizen mehr.",
+    "citation": "„{passage}“",
+    "laNote": ": Notiz „{passage}“",
+    "plusAucuneLecon": "Keine Notizen mehr in dieser Lektion.",
+    "titreOngletLecon": "Notizen, Lektion {numero}",
+    "retirer": "Entfernen",
+    "titreOngletDossier": "{sorte}, Lektion {numero}",
+    "lecon": "Lektion {numero}",
+    "nExistePlus": "Diese Notiz gibt es nicht mehr.",
+    "dejaUneNote": "Diese Stelle trägt schon eine andere Notiz: Entfernen Sie diese zuerst.",
+    "recupererRefus": "Achtung: Dieses Gerät verweigert das Speichern. Die Notiz bleibt hier.",
+    "recuperee": "Notiz wiederhergestellt.",
+    "fenetre": {
+      "ok": "OK",
+      "voir": "In der Lektion ansehen",
+      "ecrit": "Was ich schreibe",
+      "type": "Notizart",
+      "retirer": {
+        "bouton": "Diese Notiz entfernen",
+        "question": "Diese Notiz entfernen? Die Stelle ist dann nicht mehr farbig markiert.",
+        "oui": "Ja, entfernen"
+      },
+      "refus": "Achtung: Dieses Gerät verweigert das Speichern. Ihre Notiz geht verloren."
+    },
+    "selection": {
+      "nom": "Diese Stelle notieren",
+      "refus": "Achtung: Dieses Gerät verweigert das Speichern. Diese Notiz geht verloren.",
+      "note": "Notiert: {sorte}"
+    },
+    "modifier": "Bearbeiten",
+    "retraitRefus": "Achtung: Dieses Gerät verweigert das Speichern. Die Notiz kommt wieder.",
+    "passage": "Notiz „{sorte}“: ",
+    "passageIntrouvable": "Diese Stelle wurde in der Lektion nicht gefunden.",
+    "retirees": {
+      "one": "{n} Notiz entfernt.",
+      "other": "{n} Notizen entfernt."
+    },
+    "retireeUne": "Notiz entfernt."
+  },
+  "reglages": {
+    "affichage": "Anzeige",
+    "taille": {
+      "titre": "Textgröße",
+      "reduire": "Text verkleinern",
+      "moins": "A−",
+      "agrandir": "Text vergrößern",
+      "plus": "A+",
+      "petit": "Klein",
+      "normal": "Normal",
+      "grand": "Groß",
+      "tresGrand": "Sehr groß"
+    },
+    "apparence": {
+      "titre": "Darstellung",
+      "systeme": "System",
+      "clair": "Hell",
+      "sombre": "Dunkel"
+    },
+    "langue": "Sprache"
+  },
+  "partage": {
+    "titre": "Den Kurs teilen",
+    "agrandir": "QR-Code vergrößern",
+    "qr": "QR-Code für Cours découvertes",
+    "indice": "Zum Vergrößern tippen",
+    "scanner": "Mit der Kamera scannen",
+    "bouton": "Link teilen",
+    "copier": "Link kopieren",
+    "copie": "Link kopiert.",
+    "copieImpossible": "Kopieren nicht möglich. Die Adresse: {lien}"
+  },
+  "installation": {
+    "titre": "Installation",
+    "bouton": "App installieren",
+    "pourquoi": "Der Kurs bleibt auf Ihrem Gerät, funktioniert ohne Verbindung, und Ihre Antworten sind vor dem Aufräumen des Browsers geschützt.",
+    "titreOnglet": "Installieren",
+    "iphone": {
+      "partager": "Teilen",
+      "boutonMenu": "die Menütaste",
+      "etape1": "Tippen Sie in der Adressleiste auf {menu} und dann auf „Teilen“.",
+      "etape1Ancien": "Tippen Sie unten auf dem Bildschirm auf {partager}. Wenn Sie diese Taste nicht sehen, tippen Sie auf {points} und dann auf „Teilen“.",
+      "etape2": "Tippen Sie auf „Mehr anzeigen“ und dann auf „Zum Home-Bildschirm“.",
+      "etape2Ancien": "Scrollen Sie nach unten und tippen Sie dann auf „Zum Home-Bildschirm“.",
+      "etape3": "Tippen Sie auf „Hinzufügen“."
+    },
+    "faite": "Die App ist installiert. Sie finden sie auf dem Home-Bildschirm Ihres Telefons unter dem Namen „{nom}“.",
+    "icone": "App-Symbol: ein weißes Kreuz auf einem violett-rosa Kreis",
+    "texte": "Installieren Sie die App auf Ihrem Telefon: So haben Sie sie immer dabei, auch ohne Verbindung, und Ihre Antworten bleiben dort gespeichert.",
+    "installer": "Installieren",
+    "autres": {
+      "etape1": "Öffnen Sie das Menü Ihres Browsers.",
+      "etape2": "Tippen Sie auf „Installieren“ oder „Zum Startbildschirm hinzufügen“."
+    }
+  },
+  "donnees": {
+    "titre": "Meine Antworten und Notizen",
+    "confidentialite": "Sie bleiben auf diesem Gerät: Weder die Gemeinde noch der Kursleiter haben Zugriff darauf.",
+    "effacer": {
+      "bouton": "Alle meine Antworten löschen",
+      "oui": "Ja, alles löschen",
+      "fait": "Ihre Antworten wurden gelöscht.",
+      "question": "Sind Sie sicher? Alle Ihre Antworten, Ihre Notizen, die abgehakten Verse und die abgeschlossenen Lektionen werden von diesem Gerät gelöscht. Das ist endgültig, und sie sind nirgendwo sonst gespeichert."
+    }
+  },
+  "plus": {
+    "titre": "Mehr"
+  },
+  "aPropos": {
+    "titre": "Über den Kurs",
+    "donnees": {
+      "titre": "Ihre Daten",
+      "ou": "Ihre Antworten, Ihre Notizen, die abgehakten Verse und die abgeschlossenen Lektionen bleiben auf diesem Gerät. Weder die Gemeinde noch der Kursleiter haben Zugriff darauf. Wenn Sie die Daten Ihres Browsers löschen oder das Telefon wechseln, gehen sie verloren.",
+      "installer": "Wenn Sie den Kurs auf Ihrem Home-Bildschirm installieren, sind sie geschützt: Ohne Installation kann der Browser nach einigen Tagen ohne Besuch von selbst aufräumen."
+    },
+    "version": "Version {version}",
+    "titreOnglet": "Über"
+  },
+  "eglise": {
+    "documents": "Glaube und Praxis",
+    "titre": "Gemeinde"
+  },
+  "lienExterne": " (öffnet sich im Browser)",
+  "accueil": {
+    "lecon": "Lektion ",
+    "terminee": "Abgeschlossen",
+    "titreContour": "Cours",
+    "titrePlein": "Découvertes"
+  },
+  "lecon": {
+    "onglets": {
+      "lecture": "Lesen",
+      "versets": "Verse",
+      "questions": "Fragen",
+      "nom": "Teile der Lektion",
+      "aApprendre": {
+        "one": "{n} zum Lernen",
+        "other": "{n} zum Lernen"
+      }
+    },
+    "titreCache": "Lektion {numero} · ",
+    "pages": "Seiten {pages} im Kursheft",
+    "titreOngletLecon": "Lektion {numero} · {titre} — {onglet}",
+    "titreOnglet": "Lektion {numero} · {titre}",
+    "entrainer": "Verse üben",
+    "agrandirImage": "Bild vergrößern",
+    "fin": {
+      "terminee": "Lektion abgeschlossen.",
+      "toutes": "Alle Lektionen",
+      "nonTerminee": "Als nicht abgeschlossen markieren",
+      "marquer": "Lektion als abgeschlossen markieren",
+      "invite": "Wenn Sie die Lektion gelesen haben, markieren Sie sie als abgeschlossen.",
+      "inviteAvecQuestions": "Wenn Sie die Lektion gelesen und die Fragen beantwortet haben, markieren Sie sie als abgeschlossen."
+    },
+    "versetsAApprendre": "Verse zum Auswendiglernen:"
+  },
+  "versets": {
+    "sourceSegond": "Text: Bibel Louis Segond 1910",
+    "modes": {
+      "nom": "Anzeige des Verses",
+      "complet": "Ganzer Text",
+      "lettres": "Anfangsbuchstaben",
+      "cache": "Verdeckt"
+    },
+    "masque": "Vers verdeckt."
+  },
+  "questions": {
+    "numero": "Frage {numero}",
+    "reciter": "Ich kann sie auswendig aufsagen",
+    "invite": "Ihre Antwort …",
+    "surCetAppareil": "Ihre Antworten bleiben auf diesem Gerät.",
+    "refus": "Achtung: Dieses Gerät verweigert das Speichern. Ihre Antwort geht verloren."
+  },
+  "ordinateur": {
+    "texte": "Dieser Kurs wird auf dem Telefon oder dem Tablet genutzt. Scannen Sie diesen Code mit der Kamera des einen oder des anderen.",
+    "qr": "Code zum Scannen, der zu {adresse} führt",
+    "continuer": "Auf diesem Bildschirm fortfahren"
+  },
+  "invite": {
+    "titreIPhone": "Den Kurs auf Ihrem iPhone installieren",
+    "titre": "Den Kurs auf Ihrem Telefon installieren",
+    "texte": "Sie finden ihn bei Ihren anderen Apps, er funktioniert ohne Verbindung, und Ihre Antworten bleiben erhalten.",
+    "plusTard": "Später"
+  },
+  "page": {
+    "saut": "Zum Inhalt springen",
+    "affichage": "Anzeige: Textgröße und Darstellung",
+    "navigation": "Hauptnavigation",
+    "onglets": {
+      "cours": "Kurs",
+      "notes": "Notizen",
+      "eglise": "Gemeinde",
+      "plus": "Mehr"
+    }
+  }
+}

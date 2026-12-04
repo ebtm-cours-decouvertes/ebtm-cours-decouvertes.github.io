@@ -1,0 +1,80 @@
+{
+  "numero": 4,
+  "slug": "principes-ecclesiastiques",
+  "titre": "Princípios eclesiásticos",
+  "soustitre": "da nossa união de igrejas, a Association Baptiste",
+  "pages": "26-28",
+  "sections": [
+    {
+      "titre": "1. A Igreja local",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cremos que a Igreja local é uma assembleia de pessoas que reconheceram em Jesus Cristo o seu Salvador e o seu Senhor, e que manifestaram, pelo seu batismo, o seu compromisso de o servir na comunhão dos seus irmãos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cada Igreja local deve, na medida dos meios que lhe foram confiados pelo seu Senhor e nas circunstâncias que são as suas, contribuir para a edificação do Corpo de Cristo, ajudando os cristãos a progredir na fé e na santificação. Pela sua vida e pela dos seus membros, dá testemunho da graça de Deus, cuja glória celebra pelo seu culto. Anuncia o Evangelho e cultiva uma visão missionária. Atenta às necessidades do mundo que a rodeia, esforça-se por lhes responder com sabedoria, num espírito de compaixão e de generosidade."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja local só tem um Senhor, Jesus Cristo. Autónoma e responsável por si mesma diante de Deus, é independente, em matéria religiosa, de qualquer outra autoridade. Não pode, contudo, viver no isolamento e deve, na medida do possível, procurar e manter relações fraternas com outras Igrejas que partilhem a mesma fé. Para as Igrejas que dela são membros, a Association évangélique d’Églises baptistes de langue française é o lugar privilegiado onde podem viver uma interdependência e uma solidariedade que respeitem a sua personalidade."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cremos que as Igrejas devem estar separadas do Estado. Os cristãos submetem-se às autoridades civis, exceto se acontecer que estas os queiram obrigar a agir contra a sua consciência; intercedem por elas no interesse da paz, da justiça e da liberdade."
+        }
+      ]
+    },
+    {
+      "titre": "2. Ministérios",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cremos que cada cristão é chamado a pôr ao serviço dos outros os dons que recebeu de Deus."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Segundo o Novo Testamento, a condução da Igreja é confiada a responsáveis que podem ser designados de diferentes maneiras: anciãos, pastores, líderes… Velam em conjunto pela qualidade do ensino e da vida espiritual da Igreja local. Sem nunca dominarem sobre os seus irmãos, esforçam-se por ser exemplos de vida cristã, lembrando-se de que terão de prestar contas a Deus do seu serviço."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Igreja local tem outros responsáveis para cumprir as suas diversas missões. Cabe-lhe discernir as pessoas mais qualificadas, pelas suas competências e pelo seu carácter cristão, para realizar essas tarefas. Seja qual for a sua função, aqueles ou aquelas que dela estão encarregados assumem-na sob o controlo da Igreja, num espírito de desinteresse, de humildade, de sabedoria e de amor."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "É privilégio e dever dos membros da Igreja apoiar aqueles que a servem, secundá-los na sua tarefa e ter por eles amor e respeito, por causa da obra que realizam."
+        }
+      ]
+    },
+    {
+      "titre": "3. Funcionamento",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cremos que a Igreja local é soberana em todos os domínios que dizem respeito à sua vida espiritual. Esta soberania exprime-se nas assembleias dos membros devidamente constituídas. Nelas, a Igreja esforça-se por discernir, à luz das Escrituras e na submissão ao seu Senhor Jesus Cristo, como realizar a vocação que Deus lhe dirige. Cada um dos seus membros põe-se, segundo os seus meios, ao serviço desta vocação."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A admissão dos novos membros, pronunciada pela Igreja local, cria entre todos eles uma união que implica direitos e deveres, comuns ou recíprocos."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Cremos que o respeito pelos direitos da consciência individual é ensinado pela Bíblia. Nenhuma convicção religiosa pode, portanto, ser fruto de uma coação. É por isso que ninguém se pode ligar a uma Igreja local senão de livre vontade e com pleno conhecimento de causa. Do mesmo modo, cada um permanece livre de se retirar dela, se essa for a sua escolha."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Um dos deveres da Igreja é conduzir cada um dos seus membros à maturidade espiritual, pelo ensino da Palavra de Deus e pela exortação fraterna. Mas podem encontrar-se no seu seio atitudes ou opiniões que contradizem o Evangelho de forma grave e evidente. A Igreja local pode então ver-se na obrigação de excluir, depois de os ter advertido solenemente, aqueles dos seus membros cuja profissão de fé é desmentida pela sua conduta, ou que se desinteressam manifestamente da sua vida, e que rejeitam as exortações que lhes são dirigidas. Devem, no entanto, continuar a beneficiar da benevolência e da solicitude daqueles que tiveram a dor de se separar deles. Podem, a seu pedido, ser readmitidos na Igreja, se se verificar que mudaram."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conscientes das exigências da vocação que nos é dirigida e da grandeza da esperança que lhe está ligada, confiamo-nos «àquele que pode, pelo poder que atua em nós, fazer infinitamente mais do que tudo o que pedimos ou pensamos,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A Ele seja a glória na Igreja e em Jesus Cristo.» (Efésios 3:20,21)"
+        }
+      ]
+    }
+  ]
+}

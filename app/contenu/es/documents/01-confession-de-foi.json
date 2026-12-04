@@ -1,0 +1,424 @@
+{
+  "numero": 1,
+  "slug": "confession-de-foi",
+  "titre": "Confesión de fe",
+  "soustitre": "afirmada y enseñada por el consejo de ancianos de la EBTM",
+  "pages": "2-16",
+  "sections": [
+    {
+      "titre": "Las Santas Escrituras",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Biblia es la revelación escrita de Dios al hombre, y que así los 66 libros de la Biblia que nos han sido dados por el Espíritu Santo constituyen la Palabra de Dios entera, inspirada de manera igual en cada una de sus partes. (1 Co 2:7-14, 2 P 1:20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Palabra de Dios es una revelación objetiva, en forma de proposiciones (1 Co 2:13, 1 Ts 2:13), verbalmente inspirada en cada uno de sus términos (2 Ti 3:16), absolutamente inerrante en los documentos originales, infalible e inspirada por Dios. Creemos en la interpretación literal, histórico-gramatical de la Escritura. Sobre esta base, afirmamos que los primeros capítulos de Génesis hablan de una creación en seis días tomados en sentido literal. (Gn 1:31, Éx 20:11; 31:17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Biblia constituye la única autoridad infalible para la fe y la práctica (Mt 5:18, 24:35, Jn 10:35, 16:12-13, 17:17, 1 Co 2:13, 2 Ti 3:15-17, He 4:12, 2 P 1:20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Dios ha hablado en su Palabra escrita recurriendo al principio de un doble autor: el Espíritu Santo, el cual dirigió a los autores humanos de tal manera que, a través de sus diferencias de personalidad y de estilo de redacción, transcribieron y comunicaron la Palabra de Dios al hombre (2 P 1:20-21) sin error, ya sea en el mensaje de conjunto o en los puntos de detalle (Mt 5:18, 2 Ti 3:16)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, aunque pueda haber varias aplicaciones de un pasaje dado de la Escritura, no puede haber más que una sola interpretación verdadera. Quien aplique con celo y bajo la iluminación del Espíritu Santo el método de interpretación literal, histórico-gramatical descubrirá el sentido de la Escritura (Jn 7:17, 16:12-15, 1 Co 2:7-15, 1 Jn 2:20). Los creyentes tienen la responsabilidad de examinar con cuidado el objetivo y el significado verdaderos de la Escritura, reconociendo que su aplicación correcta concierne a todas las generaciones. Sin embargo, es la verdad de la Escritura la que juzga a los hombres, y nunca a la inversa (Jn 12:48)."
+        }
+      ]
+    },
+    {
+      "titre": "Dios",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que no hay más que un solo verdadero Dios vivo y verdadero (Dt 6:4, Is 45:5-7, 1 Co 8:4), Espíritu infinito y omnisciente (Jn 4:24), perfecto en todos sus atributos, uno en su esencia, que existe eternamente en tres personas —el Padre, el Hijo y el Espíritu Santo (Mt 28:19, 2 Co 13:14)—, cada una de las cuales tiene el mismo derecho a la obediencia."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Dios el Padre"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Dios el Padre, la primera persona de la Trinidad, ordena y dispone todas las cosas según su propio designio y su gracia (Sal 145:8-9, 1 Co 8:6). Es creador de todas las cosas (Gn 1:1-31, Ef 3:9). Como único dueño absoluto y omnipotente del universo, ejerce su soberanía sobre la creación, la providencia y la redención (Sal 103:19, Ro 11:36). Su paternidad concierne a la vez a su función en el seno de la Trinidad y a su relación con los hombres. Como creador, es el Padre de todos los hombres (Ef 3:15), pero es el Padre espiritual únicamente de los creyentes (Ro 8:14, 2 Co 6:18). Ha decretado para su propia gloria que todas las cosas sucederán (Ef 1:11). Continuamente sostiene, dirige y gobierna a todas las criaturas y todos los acontecimientos (1 Cr 29:11). Aunque es soberano, no es el autor del pecado ni lo aprueba (Hab 1:13), y no disminuye la responsabilidad de los seres que ha creado, dotados de sentido moral y de inteligencia (1 P 1:17). En su gracia, escogió a los suyos desde la eternidad pasada (Ef 1:4-6); libra del pecado a todos los que vienen a él por medio de Jesucristo; adopta como hijos suyos a todos los que vienen a él y llega a ser, por adopción, un Padre para todos los suyos (Jn 1:12, Ro 8:15, Gá 4:5, He 12:5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Dios el Hijo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Jesucristo, la segunda persona de la Trinidad, posee todas las perfecciones divinas y es en ellas igual y consustancial al Padre, coeterno con él (Jn 10:30, 14:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que es por medio de su Hijo Jesucristo como Dios el Padre creó «los cielos y la tierra y todo lo que hay en ellos» según su propia voluntad, y que es también por medio de él como todas las cosas subsisten y funcionan (Jn 1:3, Col 1:15-17, He 1:2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que en la encarnación (Dios hecho hombre) Cristo renunció únicamente a sus prerrogativas divinas, pero no abandonó nada de su esencia divina, ni en grado ni en género. En su encarnación, la segunda persona de la Trinidad, aunque existía desde toda la eternidad, aceptó todas las características esenciales de la humanidad y llegó a ser así Dios-hombre (Fil 2:5-8, Col 2:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Jesucristo representa la humanidad y la divinidad en una unidad indivisible (Mi 5:2, Jn 5:23, 14:9-10, Col 2:9)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que nuestro Señor Jesucristo nació de una virgen (Is 7:14, Mt 1:23, 25, Lc 1:26-35), que era Dios encarnado (Jn 1:1,14) y que el propósito de la encarnación era revelar a Dios (Jn 1:18), redimir a los hombres y reinar sobre el reino de Dios (Sal 2:7-9, Is 9:6, Jn 1:29, Fil 2:9-11; He 7:25-26, 1 P 1:18-19)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que nuestro Señor Jesucristo realizó nuestra redención derramando su sangre y muriendo en sacrificio en la cruz. Su muerte fue voluntaria, sustitutiva, propiciatoria y redentora (Jn 10:15/18, Ro 3:24-25, 5:8, 1 P 2:24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, sobre la base de la eficacia de la muerte de nuestro Señor Jesucristo, el pecador creyente es liberado del castigo, del poder y, un día, de la presencia misma del pecado; es declarado justo, recibe la vida eterna y es adoptado en la familia de Dios (Ro 3:25, 5:8-9, 2 Co 5:14-15, 1 P 2:24, 3:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que nuestra justificación está asegurada por la resurrección, en sentido literal y físico, de Cristo de entre los muertos, y que él se encuentra ahora a la diestra del Padre, desde donde intercede por nosotros como abogado y sumo sacerdote (Mt 28:6, Lc 24:38-39, Hch 2:30-31, Ro 4:25, 8:34, He 7:25, 9:24, 1 Jn 2:1)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, por la resurrección de Jesucristo, Dios confirmó la divinidad de su Hijo (Ro 1:4) y dio la prueba de que había aceptado la obra expiatoria de Cristo en la cruz. La resurrección corporal de Jesús garantiza también la futura vida de resurrección de todos los creyentes (Jn 5:26-29, 14:19, Ro 4:25, 6:5-10, 1 Co 15:20,23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Jesucristo volverá para recibir junto a sí a la Iglesia, que es su cuerpo, en el arrebatamiento, y que, volviendo con ella en gloria, establecerá su reino de mil años sobre la tierra (Hch 1:9-11, 1 Ts 4:13-18, Ap 20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Jesucristo es el único por medio del cual Dios juzgará a todos los hombres (Jn 5:22-23): a los creyentes (1 Co 3:10-15; 2 Co 5:10), a las personas que vivan sobre la tierra cuando vuelva en gloria (Mt 25:31-46), y a los que murieron incrédulos, ante el gran trono blanco (Ap 20:11-15). Como mediador entre Dios y los hombres (1 Ti 2:5), cabeza de la Iglesia, que es su cuerpo (Ef 1:22, 5:23, Col 1:18), y rey universal que se sentará en el trono de David (Is 9:6-7, Ez 37:24-28, Lc 1:31-33), Cristo es el juez supremo de todos los que se niegan a poner su confianza en él como Señor y Salvador (Mt 25:14-46, Hch 17:30-31)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Dios el Espíritu Santo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el Espíritu Santo es una persona divina, eterna, no creada, que posee todos los atributos de la personalidad y de la divinidad, incluidos la inteligencia (1 Co 2:10-13), las emociones (Ef 4:30), la voluntad (1 Co 2:11), la eternidad (He 9:14), la omnipresencia (Sal 139:7-10), la omnisciencia (Is 40:13-14), la omnipotencia (Ro 15:13) y la veracidad (Jn 16:13). En todos los atributos divinos, es igual y consustancial al Padre y al Hijo (Mt 28:19, Hch 5:3-4, 28:25-26, 1 Co 12:4-6, 2 Co 13:14, cf. Jer 31:31-34 con He 10:15-17.)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que su obra consiste en ejecutar la voluntad divina en relación con toda la humanidad. Podemos reconocer su actividad soberana en la creación (Gn 1:2), la encarnación (Mt 1:18), la revelación escrita (2 P 1:20-21) y la obra de la salvación (Jn 3:5-7)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que una obra única del Espíritu Santo en este mundo comenzó en Pentecostés, cuando vino del Padre, como Cristo había prometido (Jn 14:16-17, 15:26), para comenzar y llevar a término la edificación del cuerpo de Cristo. Su actividad consiste en particular en convencer al mundo de pecado, de justicia y de juicio, en glorificar al Señor Jesucristo y en transformar a los creyentes a la imagen de Cristo (Jn 16:7-9; Hch 1:5, 2:4, Ro 8:29, 2 Co 3:18, Ef 2:22)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el Espíritu Santo es el agente sobrenatural y soberano de la regeneración, que bautiza a todos los creyentes para introducirlos en el cuerpo de Cristo (1 Co 12:13). El Espíritu Santo mora en los creyentes, los santifica, los instruye, los llena de poder para servir y los sella para el día de la redención (Ro 8:9-11, 2 Co 3:6, Ef 1:13)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el Espíritu Santo es el maestro divino que guió a los apóstoles y a los profetas a toda la verdad mientras escribían la revelación de Dios, la Biblia (2 P 1:19-21). El Espíritu Santo reside en cada creyente desde el día en que este aceptó la salvación, y es deber de todos los que han nacido del Espíritu dejarse enseñar, guiar y llenar por él (ser controlados por él; Ro 8:9-11; Ef 5:18, 1 Jn 2:20-27)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el Espíritu Santo distribuye sus dones espirituales a la Iglesia. El Espíritu Santo no se glorifica a sí mismo ni glorifica tampoco sus dones mediante demostraciones pretenciosas; glorifica a Cristo haciendo efectiva su obra de rescate de los perdidos y de fortalecimiento de los creyentes en la santísima fe (Jn 16:13-14, Hch 1:8, 1 Co 12:4-11, 2 Co 3:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos, a este respecto, que Dios el Espíritu Santo es soberano en la distribución de sus dones para el perfeccionamiento de los santos, y que el hablar en lenguas y la realización de señales y milagros en la época de la Iglesia primitiva tenían como finalidad señalar y autenticar a los apóstoles como reveladores de la verdad divina; nunca estuvieron destinados a convertirse en características de la vida de los creyentes (1 Co 12:4-11, 13:8-10; 2 Co 12:12, Ef 4:7-12, He 2:1-4)."
+        }
+      ]
+    },
+    {
+      "titre": "El hombre",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el hombre fue creado directa e inmediatamente por Dios a su imagen y a su semejanza. El hombre fue creado libre de pecado, con una naturaleza racional, una inteligencia, una voluntad y una responsabilidad moral ante Dios (Gn 2:7, 15-25, Stg 3:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, al crear al hombre, Dios quería que este lo glorificara, que disfrutara de su intimidad y viviera en la obediencia a su voluntad a fin de cumplir su propósito en el mundo (Is 43:7, Col 1:16 Ap 4:11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, por el pecado que representó la desobediencia de Adán a la voluntad revelada y a la Palabra de Dios (Gn 2:16-17), el hombre perdió su inocencia, sufrió el castigo de la muerte espiritual y física (Gn 3:1-19) y llegó a ser objeto de la ira de Dios (Jn 3:36; Ro 3:23); también llegó a estar fundamentalmente corrompido y absolutamente incapaz de elegir o de hacer lo que es aceptable a los ojos de Dios sin la gracia divina (Ro 3). En la imposibilidad de restablecerse por sí mismo, el hombre está desesperadamente perdido (6:23, 1 Co 2:14). Su salvación es, por consiguiente, enteramente un don de la gracia de Dios por la obra redentora de nuestro Señor Jesucristo (Ef 2:1-3, 1 Ti 2:13-14, 1 Jn 1:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, puesto que todos los hombres estaban en Adán, una naturaleza corrompida por el pecado de Adán ha sido transmitida a todos los hombres de todas las épocas, siendo Jesucristo la única excepción, puesto que no fue engendrado por la simiente del hombre (Lc 1:34-35). Todos los hombres son así pecadores por naturaleza, por elección y por declaración divina (Sal 14:1-3, Jer 17:9, Ro 3:9-18,23; 5:10-12)."
+        }
+      ]
+    },
+    {
+      "titre": "La salvación",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la salvación es un don de la gracia de Dios concedido al hombre sobre la base de la redención realizada por Jesucristo —el precio de su sangre derramada— y no sobre la base del mérito humano, de ritos sacramentales o de las obras (Jn 1:12, Ef 1:4-7; 2:8-10, 1 P 1:18-19)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La elección"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la elección es el acto de Dios por el cual, antes de la fundación del mundo, escogió en Cristo a los que él regenera, salva y santifica en su gracia (Ro 8:28-30, Ef 1:4-11, 2 Ts 2:13, 2 Ti 2:10, 1 P 1:1-2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que esta elección soberana no contradice ni anula la responsabilidad del hombre de arrepentirse y de creer en Cristo como Salvador y Señor (Ez 18:23,32, 33:11, Jn 3:18-19,36 , 5:40, 2 Ts 2:10-12, Ap 22:17). Sin embargo, puesto que la gracia soberana incluye los medios para recibir el don de la salvación tanto como el don mismo, la elección soberana producirá lo que Dios decide. Todos los que el Padre llama a sí vendrán a la fe y todos los que vienen a la fe serán recibidos por el Padre (Jn 6:37-40, 44; Hch 13:48; Stg 4:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el favor inmerecido que Dios concede a pecadores totalmente corrompidos no está ligado a ninguna iniciativa de su parte ni a la previsión por parte de Dios de lo que ellos pudieran decidir por sí mismos, sino que está ligado únicamente a su gracia soberana y a su misericordia (Ef 1:4-7, Tit 3:4-7, 1 P 1:2,)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la elección no debería considerarse basada únicamente en una soberanía abstracta o aleatoria. Dios es verdaderamente soberano, pero ejerce esta soberanía en armonía con sus otros atributos, en particular su omnisciencia, su justicia, su santidad, su sabiduría, su gracia y su amor (Ro 9:11-16). Esta soberanía exaltará siempre la voluntad de Dios de una manera totalmente coherente con su carácter tal como ha sido revelado en la vida de nuestro Señor Jesucristo (Mt 11:25-28, 2 Ti 1:9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La regeneración"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la regeneración es una obra espiritual del Espíritu Santo por la cual se dan la simiente y la vida divinas (Jn 3:3-8, Tit 3:5). Esta obra es instantánea y realizada únicamente por el poder del Espíritu Santo, por medio del instrumento de la Palabra de Dios (Jn 5:24; 1 P 1:23), cuando el pecador arrepentido, convencido por el Espíritu Santo, acepta por la fe el don divino de la salvación. La regeneración verdadera se manifiesta en frutos dignos de arrepentimiento, tales como una actitud y una conducta rectas. Las buenas obras son su prueba y su fruto (1 Co 6:19-20, Ef 5:17-21, Fil 2:12b, Col 3:12-17, 2 P 1:4-11). Esta obediencia hace que el creyente sea cada vez más conforme a la imagen de nuestro Señor Jesucristo (2 Co 3:18). Tal conformidad alcanza su punto culminante en la glorificación del creyente en el regreso de Cristo (Ro 8:16-17, 2 P 1:4, 1 Jn 3:2-3)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La justificación"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la justificación es un acto de Dios (Ro 8:30, 33) por el cual declara justos a quienes, por la fe en Cristo, se arrepienten de sus pecados (Lc 13:3, Hch 2:38, 3:19, 11:18, Ro 2:4, 2 Co 7:10, Is 55:6-7) y lo confiesan como su Señor soberano (Ro 10:9-10, 1 Co 12:3, 2 Co 4:5, Fil 2:11). Esta justicia es distinta de toda virtud u obra propia del hombre (Ro 3:20, 4:6); implica la transferencia a Cristo de todos nuestros pecados (Col 2:14; 1 P 2:24) y la imputación a nosotros mismos de la justicia de Cristo (1 Co 1:2,30, 6:11, 2 Co 5:21). Así, Dios puede ser «justo, a la vez que justifica al que tiene fe en Jesús». (Ro 3:26)"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La santificación"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que cada creyente es santificado (apartado) para Dios por la justificación. Es, por consiguiente, declarado santo y reconocido como tal. Esta santificación es una santificación instantánea ligada a un estatus y no debe confundirse con la santificación progresiva. Concierne a la posición del creyente, y no a su andar o a su condición actual (Hch 20:32, 1 Co 1:2, 30, 6:11, 2 Ts 2:13, He 2:11, 3:1, 10:10, 14, 13:12, 1 P 1:2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que hay también una santificación progresiva gracias a la obra del Espíritu Santo. El creyente se parece cada vez más a Cristo obedeciendo la Palabra de Dios y dejándose llenar por el poder del Espíritu Santo. Puede vivir una vida siempre santa en conformidad con la voluntad de Dios y llegar a ser cada vez más semejante a nuestro Señor Jesucristo (Jn 17:17, 19, Ro 6:1-22; 2 Co 3:18, 1 Ts 4:1-4, 5:23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A este respecto, creemos que cada persona salvada está inmersa en un conflicto diario —la nueva creación en Cristo librando batalla contra la carne—, pero dispone de medios apropiados para obtener la victoria, gracias al poder del Espíritu Santo que mora en ella. La lucha continúa, sin embargo, a lo largo de toda esta vida terrenal sin terminar nunca realmente. Toda declaración que afirme la erradicación del pecado en esta vida es contraria a la Escritura. La erradicación del pecado no es posible, pero el Espíritu Santo concede la victoria sobre el pecado (Gá 5:16-25, Ef 4:22-24, Fil 3:12, Col 3:9-10, 1 P 1:14-16, 1 Jn 3:5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La seguridad"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que todos los redimidos, una vez salvados, son guardados por el poder de Dios y están así para siempre seguros en Cristo (Jn 5:24, 6:37-40; 10:27-30, Ro 5:9-10, 8:1, 31-39, 1 Co 1:4-9, Ef 4:30, He 7:25, 13:5, 1 P 1:4-5, Jud 24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que los cristianos tienen el privilegio de disfrutar de la certeza de su salvación por el testimonio interior que da el Espíritu Santo de acuerdo con la Palabra de Dios (Ro 8:15-16; 1 Jn 5:12-13); esta prohíbe, sin embargo, claramente recurrir a la libertad cristiana como excusa para llevar una vida pecaminosa e inmoral (Ro 6:15-22, 13:13-14, Gá 5:13, 16-17, 25-26, Tit 2:11-14)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La separación"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el Antiguo y el Nuevo Testamento nos llaman claramente a separarnos del pecado y que, según una enseñanza clara de las Escrituras, en los últimos días la apostasía y el materialismo aumentarán en este mundo (2 Co 6:14-7:1, 2 Ti 3:1-5, 2 Ts 2:3, 10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que todos los creyentes deben vivir de manera que manifiesten su amor lleno de adoración por Dios y que no desacrediten a nuestro Señor y Salvador, en gratitud por la gracia inmerecida que Dios les ha concedido y porque nuestro Dios de gloria tiene verdaderamente derecho a una consagración total. Creemos también que Dios nos ha ordenado renunciar a toda asociación con la apostasía religiosa y a todas las prácticas malas del mundo (Ro 12:1-2, 1 Co 5:9-13, 2 Co 6:14-7:1; 1 Jn 2:15-17, 2 Jn 9-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que esta separación debe llevar a los creyentes a aferrarse a nuestro Señor Jesucristo (2 Ts 1:11-12, He 12:1-2), y afirmamos que la vida cristiana es una vida gozosa de justicia y de obediencia (Mt 5:2-12; Fil 2:17; 4:4) manifestada en una búsqueda constante de la santidad (Ro 12:1-2, 2 Co 7:1, He 12:14; Tit 2:11-14; 1 Jn 3:1-10)."
+        }
+      ]
+    },
+    {
+      "titre": "La Iglesia",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que todos los que ponen su fe en Jesucristo son inmediatamente incorporados por el Espíritu Santo al cuerpo espiritual que es la Iglesia (1 Co 12:12-13), la esposa de Cristo (2 Co 11:2, Ef 5:23-32, Ap 19:7-8), el cual es su cabeza (Ef 1:22, 4:15, Col 1:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la formación de la Iglesia, el cuerpo de Cristo, comenzó el día de Pentecostés (Hch 2:1-21, 38-47) y será completada en la venida de Cristo por los suyos, en el arrebatamiento (1 Co 15:51-52, 1 Ts 4:13-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Iglesia es así un organismo espiritual único creado por Cristo y constituido por todos los creyentes nacidos de nuevo (Ef 2:11-3:6). La Iglesia es distinta de Israel (1 Co 10:32); es un misterio guardado en secreto hasta nuestra era (Ef 3:1-6, 5:32)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la implantación de Iglesias locales está claramente enseñada y definida en los escritos del Nuevo Testamento (Hch 14:23,27, 20:17,28, Gá 1:2, Fil 1:1, 1 Ts 1:1, 2 Ts 1:1) y que se recomienda a los miembros del cuerpo espiritual de Cristo reunirse en asambleas locales (1 Co 11:18-20, He 10:25)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la autoridad suprema de la Iglesia es Cristo (Ef 1:22, Col 1:18) y que es su soberanía la que preside la atribución de responsabilidades y de dones, el orden, la disciplina y la adoración en su seno, conforme a las enseñanzas de la Escritura. Los oficiantes que, según la Biblia, sirven bajo la autoridad de Cristo a la cabeza de la asamblea, son los ancianos (hombres también llamados obispos, pastores y maestros, (Hch 20:28, Ro 12:7; Ef 4:11) y los diáconos. Estos dos grupos deben cumplir los requisitos bíblicos (1 Ti 3:1-13, Tit 1:5-9, 1 P 5:1-5)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que estos líderes cumplen su tarea de guiar o dirigir como siervos de Cristo (1 Ti 5:17-22) y gozan de su autoridad para dirigir la Iglesia. La asamblea debe someterse a su dirección de acuerdo con el espíritu de la Biblia (He 13:7, 17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos en la importancia de hacer discípulos (Mt 28:19-20, 2 Ti 2:2), en la responsabilidad mutua de los creyentes (Mt 18:15-17), así como en la necesidad de ejercer la disciplina, de acuerdo con las normas de la Escritura, con los miembros de la asamblea que pecan (Mt 18:15-22; Hch 5:1-11, 1 Co 5:1-13, 2 Ts 3:6-15, 1 Ti 1:19-20; 5:20, Tit 1:10-16; 3:10-11; Ro 16:17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos en la autonomía de la Iglesia local, en su independencia respecto de toda autoridad y de todo control externos. Tiene el derecho de gobernarse sola, sin injerencia de ninguna jerarquía constituida por individuos u organizaciones (Tit 1:5). De acuerdo con la Escritura, declaramos que es justo que las verdaderas Iglesias cooperen unas con otras para presentar y propagar la fe. Sin embargo, las Iglesias locales deberían ser las únicas jueces, por medio de sus pastores y de su interpretación y aplicación de la Escritura, de los límites y de la forma de su cooperación (Hch 15:19-31, 20:28, 1 Co 5:4-7,13, 1 P 5:1-4)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el propósito de la Iglesia es glorificar a Dios (Ef 3:21) progresando en la fe (Ef 4:13-16), enseñando la Palabra (2 Ti 2:2,15; 3:16-17), viviendo la comunión fraternal (Hch 2:47, 1 Jn 1:3), observando las ordenanzas (Lc 22:19, Hch 2:38-42) y anunciando y comunicando el Evangelio al mundo entero (Mt 28:19, Hch 1:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos en el llamamiento de todos los santos a servir (1 Co 15:58, Ef 4:11ss., Ap 22:12). Creemos en la necesaria cooperación de la Iglesia con Dios mientras él cumple su propósito en el mundo. Con este fin, concede dones espirituales a la Iglesia. Da en primer lugar personas escogidas a fin de equipar a los santos para la obra del ministerio (Ef 4:7-12), pero da también aptitudes espirituales únicas y específicas a cada miembro del cuerpo de Cristo (Ro 12:5-8, 1 Co 12:4-31, 1 P 4:10-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que había dos clases de dones concedidos a la Iglesia primitiva: los dones milagrosos de revelación divina, de conocimiento, de sanidad y de lenguas, dados temporalmente en la época apostólica con el fin de confirmar la autenticidad del mensaje de los apóstoles (He 2:3-4, 2 Co 12:12), y los dones ligados al servicio, concedidos para equipar a los creyentes con miras a la edificación mutua. Puesto que la revelación del Nuevo Testamento está ahora completa, la Escritura se convierte en la única prueba de autenticidad del mensaje de un hombre. Los dones milagrosos de confirmación ya no son necesarios para acreditar a un hombre o su mensaje (1 Co 13:8-12); la soberanía de Dios sigue siendo, sin embargo, la regla. Los dones milagrosos no son una señal segura de Dios, e incluso pueden ser falsificados por Satanás para engañar a los creyentes (Mt 7:22-23; 24:24; 2 Co 11:14; 2 Ts 2:9). Los únicos dones vigentes hoy son los que no están ligados a la revelación y que equipan con miras a la edificación (Ro 12:6-8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que nadie posee el don de sanidad en nuestros días, pero que Dios oye la oración hecha con fe y responde a ella según su soberanía, su voluntad particular y perfecta, por la persona enferma o que sufre (Lc 18:1-8, Jn 5:7-9, 2 Co 12:6-10, Stg 5:13-16, 1 Jn 5:14-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Los símbolos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que se han confiado dos ordenanzas simbólicas a la Iglesia local: el bautismo y la Cena (Hch 2:38-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "El bautismo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Puesto que la palabra «bautismo» significa «inmersión», creemos en la necesidad de la inmersión total del creyente. Este modo de bautismo es el único enseñado y practicado en las Escrituras (Mt 28:19; Jn 3:23; Hch 2:38-41; Hch 8:36-39; Hch 10:47-48; 1 P 3:21). Es el testimonio solemne y magnífico de un creyente que manifiesta su fe en el Salvador crucificado, sepultado y resucitado, y proclama su unión con él en su muerte al pecado y en su resurrección a una vida nueva (Ro 6:1-11; Gá 3:26-27; Col 2:12). Es también una señal de la comunión y de la identificación con el cuerpo visible de Cristo (Hch 2:41-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La Santa Cena, o Cena, o Cena del Señor"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la Cena es la conmemoración y la proclamación de la muerte del Señor hasta que él vuelva. Debería ir siempre precedida de un examen de conciencia. Una persona que vive en el pecado, que come y bebe sin discernir el cuerpo del Señor, atrae un juicio contra sí misma (1 Co 11:23-32). Creemos también que, si bien los elementos de la Cena no hacen más que representar el cuerpo y la sangre de Cristo, esta Cena del Señor constituye, sin embargo, una comunión real con el Cristo resucitado; este está presente de una manera única y se asocia a su pueblo. (1 Co 10:16-22)."
+        }
+      ]
+    },
+    {
+      "titre": "Los ángeles",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Los ángeles santos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos en la existencia de los ángeles, los cuales poseen una inteligencia y un poder superiores a los del hombre en su estado actual (Sal 8:5; He 2:7)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que los ángeles son seres creados y, por consiguiente, no deben ser adorados (Ap 19:10; 22:8-9). Aunque representan un orden más elevado en la creación del hombre, fueron creados para servir a Dios y adorarle (Lc 2:9-14, He 1:6-7, 14, 2:6-7, Ap 5:11-14)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Dios emplea a sus santos ángeles para ejecutar sus juicios (2 S 24:16; 2 R 19:35; Zac 1:7-12), así como para ejercer un ministerio en favor de los hijos de Dios (Gn 28:12; 48:16; Is 63:9; Lc 1:11ss.; 1:26ss.; Lc 22:43; Hch 12:7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Los ángeles caídos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Satanás es un ángel creado y el autor del pecado. Incurrió en el juicio de Dios, porque se rebeló contra su Creador (Is 14:12-17; Ez 28:11-19), arrastró a varios ángeles consigo en su caída (Mt 25:41; Ap 12:1-4) e introdujo el pecado en la raza humana tentando a Eva (Gn 3:1-15)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que Satanás es el enemigo declarado de Dios y del hombre (Is 14:13-14, Mt 4:1-11, Ap 12:9-10), el príncipe de este mundo vencido por la muerte y la resurrección de Jesucristo (Jn 12:31-32; Ro 16:20; Col 2:15, 1 Jn 3:8, He 2:14-15), y que será castigado eternamente en el lago de fuego (Is 14:12-17, Ez 28:11-19, Mt 25:41, Ap 20:10)."
+        }
+      ]
+    },
+    {
+      "titre": "Los últimos tiempos",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "La muerte"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que la muerte física no entraña ninguna pérdida de nuestra conciencia inmaterial (Lc 16:24-31; Ap 6:9-11), que hay una separación del alma y del cuerpo (Ec 12:7; Stg 2:26), que el alma del redimido pasa inmediatamente a la presencia de Cristo (Lc 23:43, 2 Co 5:8, Fil 1:23). Para el redimido, esta separación durará hasta el arrebatamiento (1 Ts 4:13-17), que constituye la primera resurrección (Ap 20:4-6), el momento en que nuestra alma y nuestro cuerpo serán reunidos para ser glorificados para siempre con nuestro Señor (1 Co 15:35-44, 50-54, Fil 3:21). En espera de ese momento, el alma de los redimidos permanece en una gozosa comunión con nuestro Señor Jesucristo (2 Co 5:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos en la resurrección corporal de todos los hombres (Dn 12:2; Jn 5:28-29 Ap 20:6, 13-15): los que son salvos, para la vida eterna (Jn 6:39-40, Ro 8:10-11, 19-23, 2 Co 4:14), y los que no son salvos, para el juicio y el castigo eternos (Mt 25:41; 2 Ts 1:8-9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el alma de los que mueren sin haber aceptado la salvación está reservada para el castigo hasta la última resurrección (Lc 16:19-26; Ap 20:13-15), en el momento en que el alma y el cuerpo resucitados serán reunidos (Jn 5:28-29). Comparecerán entonces ante el gran trono blanco (Ap 20:11-13) y serán arrojados al lago de fuego (Mt 25:41-46; Ap 20:10,14-15), separados para siempre de la vida de Dios, lo que será la segunda muerte, eterna esta vez (Mt 25:41-46, 2 Ts 1:7-9; Ap 21:8)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "El arrebatamiento de la Iglesia"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, antes de la tribulación de siete años, nuestro Señor Jesucristo volverá en persona, físicamente (1 Ts 4:16, Tit 2:13), para arrebatar a su Iglesia de esta tierra (Jn 14:1-3, 1 Co 15:51-53, 1 Ts 4:15-5:11) y para recompensar a los creyentes según sus obras (1 Co 3:11-15, 2 Co 5:10). Después de lo cual, volverá con todos sus santos (2 Ts 1:10)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "El período de la tribulación"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, inmediatamente después del arrebatamiento de la iglesia (Jn 14:1-3, 1 Ts 4:13-18), Dios ejercerá su justo juicio sobre un mundo incrédulo (Jer 30:7, Dn 9:27, 12:1, 2 Ts 2:7-12, Ap 16) y que sus juicios alcanzarán su punto culminante en el regreso de Cristo en gloria a la tierra (Mt 24:27-31, 25:31-46, 2 Ts 2:7-12; Ap 19). En ese momento, los santos del Antiguo Testamento y del período de la tribulación resucitarán, y los vivos serán juzgados (Dn 12:2-3, Ap 20:4-6). Este período incluye la 70.ª semana de la profecía de Daniel (Dn 9:24-27, Mt 24:15-31, 25:31-46)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La segunda venida y el reinado de 1000 años"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, después del período de la tribulación, Cristo vendrá a la tierra para ocupar el trono de David (Mt 25:31, Lc 1:32-33, Hch 1:10-11, 2:29-30) y establecer su reino mesiánico de 1000 años sobre la tierra (Ap 20:1-7). Durante ese tiempo, los santos resucitados reinarán con él sobre Israel y sobre todas las naciones de la tierra (Ez 37:21-28, Dn 7:17-22, Ap 19:11-16). Este reinado será precedido por el derrocamiento del Anticristo y del falso profeta y por la retirada de Satanás del mundo (Dn 7:26, Ap 20:1-10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el reino mismo será el cumplimiento de la promesa hecha por Dios a los israelitas (Is 65:17-25, Ez 37:21-28, Zac 8:1-17) de devolverles la tierra que habían perdido a causa de su desobediencia (Dt 28:15-68). Esta desobediencia tuvo como consecuencia que fueran apartados provisionalmente (Mt 21:43, Ro 11:1-26), pero se producirá un avivamiento entre ellos por medio de su arrepentimiento (Zac 12:10), y entrarán en la tierra de bendiciones (Jer 31:34, Ez 36:22-32, Ro 11:25-29)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que el período en que nuestro Señor reinará se caracterizará por la armonía, la justicia, la paz, la rectitud y una larga vida (Is 11, 65:17-25, Ez 36:33-38) y terminará cuando Satanás sea soltado (Ap 20:7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "El juicio de los perdidos"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, una vez soltado al final del reinado milenario de Cristo (Ap 20:7), Satanás engañará a las naciones de la tierra y las reunirá para combatir de nuevo contra los santos y la ciudad amada; entonces él y su ejército serán devorados por el fuego del cielo (Ap 20:9). Después será arrojado al lago de fuego y azufre (Mt 25:41, Ap 20:10), mientras que Cristo, que es el juez de todos los hombres (Jn 5:22), resucitará a grandes y pequeños y los juzgará ante el gran trono blanco (Ap 20:11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que esta resurrección de los perdidos para el juicio será una resurrección física. Después de su juicio (Jn 5:29), serán arrojados al lago de fuego para un castigo consciente y eterno (Mt 25:41, Ap 20:11-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La eternidad"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Creemos que, al final del milenio, después de la liberación temporal de Satanás y del juicio de los incrédulos (2 Ts 1:9, Ap 20:7-15), los que son salvos entrarán en un estado eterno de gloria con Dios. Luego los elementos de esta tierra se disolverán (2 P 3:10) y serán reemplazados por una nueva tierra donde habitará la justicia (Is 51:16; 65:17; 66:22; 2 P 3:13; Ap 21:1; Ef 5:5, Ap 20:15, Ap 21 y 22). Después, la ciudad celestial descenderá del cielo (Ap 21:2) y será el lugar donde morarán los santos, donde disfrutarán para siempre de la intimidad con Dios y los unos con los otros (Jn 17:3,24, Ap 21 y 22). Nuestro Señor Jesucristo, habiendo cumplido su misión redentora, entregará entonces el reino a Dios el Padre (1 Co 15:23-28) para que el Dios trino pueda reinar para siempre sobre el universo entero (1 Co 15:28)."
+        }
+      ]
+    }
+  ]
+}

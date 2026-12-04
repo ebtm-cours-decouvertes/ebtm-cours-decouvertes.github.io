@@ -39,6 +39,11 @@ export function cheminFigure(fichier) {
   return traduite ? `contenu/${langue.code}/figures/${fichier}` : `contenu/figures/${fichier}`;
 }
 
+export function etiquetteDe(code) {
+  const langue = langues.find((l) => l.code === code);
+  return (langue && langue.etiquette) || code;
+}
+
 export function aDesVersets(code) {
   const langue = langues.find((l) => l.code === code);
   return Boolean(langue && langue.versets);

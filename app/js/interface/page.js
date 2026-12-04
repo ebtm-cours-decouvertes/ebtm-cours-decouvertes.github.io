@@ -1,5 +1,5 @@
 import { icone, TRACES } from "../outils/icones.js";
-import { langueCourante, t } from "../outils/textes.js";
+import { etiquetteCourante, t } from "../outils/textes.js";
 
 export const principal = document.getElementById("principal");
 
@@ -33,7 +33,7 @@ export function ajusterHauteurBarre() {
 }
 
 function traduirePage() {
-  document.documentElement.lang = langueCourante();
+  document.documentElement.lang = etiquetteCourante();
   for (const element of document.querySelectorAll("[data-texte]")) element.textContent = t(element.dataset.texte);
   for (const element of document.querySelectorAll("[data-texte-aria-label]")) {
     element.setAttribute("aria-label", t(element.dataset.texteAriaLabel));

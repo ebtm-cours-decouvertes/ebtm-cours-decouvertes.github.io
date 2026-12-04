@@ -1,0 +1,424 @@
+{
+  "numero": 1,
+  "slug": "confession-de-foi",
+  "titre": "Glaubensbekenntnis",
+  "soustitre": "bekräftigt und gelehrt vom Ältestenrat der EBTM",
+  "pages": "2-16",
+  "sections": [
+    {
+      "titre": "Die Heilige Schrift",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Bibel die schriftliche Offenbarung Gottes an den Menschen ist und dass somit die 66 Bücher der Bibel, die uns vom Heiligen Geist gegeben wurden, das ganze Wort Gottes bilden, das in jedem seiner Teile gleichermaßen inspiriert ist. (1Kor 2,7-14; 2Petr 1,20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass das Wort Gottes eine objektive Offenbarung in Form von Aussagen ist (1Kor 2,13; 1Thess 2,13), in jedem seiner Worte verbal inspiriert (2Tim 3,16), in den Originaldokumenten absolut irrtumslos, unfehlbar und von Gott inspiriert. Wir glauben an die wörtliche, grammatisch-historische Auslegung der Schrift. Auf dieser Grundlage bekräftigen wir, dass die ersten Kapitel des 1. Buches Mose von einer Schöpfung in sechs Tagen sprechen, im wörtlichen Sinn verstanden. (1Mo 1,31; 2Mo 20,11; 31,17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Bibel die einzige unfehlbare Autorität für Glauben und Leben ist (Mt 5,18; 24,35; Joh 10,35; 16,12-13; 17,17; 1Kor 2,13; 2Tim 3,15-17; Hebr 4,12; 2Petr 1,20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott in seinem geschriebenen Wort nach dem Grundsatz einer doppelten Urheberschaft gesprochen hat: Der Heilige Geist hat die menschlichen Verfasser so geleitet, dass sie durch ihre unterschiedlichen Persönlichkeiten und Schreibstile hindurch das Wort Gottes an den Menschen niedergeschrieben und überliefert haben (2Petr 1,20-21), ohne Irrtum, sei es in der Gesamtbotschaft oder in den Einzelheiten (Mt 5,18; 2Tim 3,16)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass es zwar mehrere Anwendungen eines bestimmten Abschnitts der Schrift geben kann, aber nur eine einzige wahre Auslegung. Wer mit Eifer und unter der Erleuchtung des Heiligen Geistes die Methode der wörtlichen, grammatisch-historischen Auslegung anwendet, wird den Sinn der Schrift entdecken (Joh 7,17; 16,12-15; 1Kor 2,7-15; 1Joh 2,20). Die Gläubigen haben die Verantwortung, das wahre Anliegen und die wahre Bedeutung der Schrift sorgfältig zu prüfen, in der Erkenntnis, dass ihre richtige Anwendung alle Generationen betrifft. Doch ist es die Wahrheit der Schrift, die über die Menschen urteilt, und niemals umgekehrt (Joh 12,48)."
+        }
+      ]
+    },
+    {
+      "titre": "Gott",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass es nur einen einzigen wahren, lebendigen und wahren Gott gibt (5Mo 6,4; Jes 45,5-7; 1Kor 8,4), unendlicher und allwissender Geist (Joh 4,24), vollkommen in all seinen Eigenschaften, einer in seinem Wesen, ewig existierend in drei Personen – dem Vater, dem Sohn und dem Heiligen Geist (Mt 28,19; 2Kor 13,13) –, denen jeder ebenso sehr Gehorsam gebührt."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Gott der Vater"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott der Vater, die erste Person der Dreieinigkeit, alle Dinge nach seinem eigenen Ratschluss und seiner Gnade anordnet und lenkt (Ps 145,8-9; 1Kor 8,6). Er ist der Schöpfer aller Dinge (1Mo 1,1-31; Eph 3,9). Als einziger absoluter und allmächtiger Herr des Universums übt er seine Souveränität über die Schöpfung, die Vorsehung und die Erlösung aus (Ps 103,19; Röm 11,36). Seine Vaterschaft betrifft sowohl seine Funktion innerhalb der Dreieinigkeit als auch seine Beziehung zu den Menschen. Als Schöpfer ist er der Vater aller Menschen (Eph 3,15), aber geistlicher Vater ist er nur für die Gläubigen (Röm 8,14; 2Kor 6,18). Er hat zu seiner eigenen Ehre beschlossen, dass alle Dinge geschehen werden (Eph 1,11). Fortwährend erhält, lenkt und regiert er alle Geschöpfe und alle Ereignisse (1Chr 29,11). Obwohl er souverän ist, ist er nicht der Urheber der Sünde und billigt sie nicht (Hab 1,13), und er mindert nicht die Verantwortung der Wesen, die er geschaffen und mit einem sittlichen Bewusstsein und mit Verstand ausgestattet hat (1Petr 1,17). In seiner Gnade hat er die Seinen von Ewigkeit her erwählt (Eph 1,4-6); er befreit von der Sünde alle, die durch Jesus Christus zu ihm kommen; er nimmt alle, die zu ihm kommen, als seine Kinder an und wird durch Adoption allen den Seinen ein Vater (Joh 1,12; Röm 8,15; Gal 4,5; Hebr 12,5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Gott der Sohn"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Jesus Christus, die zweite Person der Dreieinigkeit, alle göttlichen Vollkommenheiten besitzt und in ihnen dem Vater gleich und wesensgleich ist, gleich ewig mit ihm (Joh 10,30; 14,9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott der Vater durch seinen Sohn Jesus Christus „die Himmel und die Erde und alles, was darin ist“ nach seinem eigenen Willen erschaffen hat und dass auch durch ihn alle Dinge bestehen und funktionieren (Joh 1,3; Kol 1,15-17; Hebr 1,2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Christus bei der Menschwerdung (Gott wurde Mensch) nur auf seine göttlichen Vorrechte verzichtet, aber nichts von seinem göttlichen Wesen aufgegeben hat, weder dem Grad noch der Art nach. Bei seiner Menschwerdung hat die zweite Person der Dreieinigkeit, obwohl sie von aller Ewigkeit her existiert, alle wesentlichen Merkmale des Menschseins angenommen und ist so Gottmensch geworden (Phil 2,5-8; Kol 2,9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Jesus Christus Menschsein und Gottsein in einer unteilbaren Einheit darstellt (Mi 5,1; Joh 5,23; 14,9-10; Kol 2,9)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass unser Herr Jesus Christus von einer Jungfrau geboren wurde (Jes 7,14; Mt 1,23.25; Lk 1,26-35), dass er der menschgewordene Gott war (Joh 1,1.14) und dass das Ziel der Menschwerdung war, Gott zu offenbaren (Joh 1,18), die Menschen zu erlösen und über das Reich Gottes zu herrschen (Ps 2,7-9; Jes 9,5; Joh 1,29; Phil 2,9-11; Hebr 7,25-26; 1Petr 1,18-19)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass unser Herr Jesus Christus unsere Erlösung vollbracht hat, indem er sein Blut vergoss und als Opfer am Kreuz starb. Sein Tod war freiwillig, stellvertretend, versöhnend und erlösend (Joh 10,15/18; Röm 3,24-25; 5,8; 1Petr 2,24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass auf der Grundlage der Wirksamkeit des Todes unseres Herrn Jesus Christus der glaubende Sünder von der Strafe, von der Macht und eines Tages selbst von der Gegenwart der Sünde befreit ist; er wird für gerecht erklärt, empfängt das ewige Leben und wird in die Familie Gottes aufgenommen (Röm 3,25; 5,8-9; 2Kor 5,14-15; 1Petr 2,24; 3,18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass unsere Rechtfertigung durch die buchstäbliche, leibliche Auferstehung Christi von den Toten gesichert ist und dass er sich jetzt zur Rechten des Vaters befindet, von wo aus er als Fürsprecher und Hoherpriester für uns eintritt (Mt 28,6; Lk 24,38-39; Apg 2,30-31; Röm 4,25; 8,34; Hebr 7,25; 9,24; 1Joh 2,1)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott durch die Auferstehung Jesu Christi die Gottheit seines Sohnes bestätigt (Röm 1,4) und den Beweis erbracht hat, dass er das sühnende Werk Christi am Kreuz angenommen hatte. Die leibliche Auferstehung Jesu verbürgt auch das künftige Auferstehungsleben aller Gläubigen (Joh 5,26-29; 14,19; Röm 4,25; 6,5-10; 1Kor 15,20.23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Jesus Christus wiederkommen wird, um die Gemeinde, die sein Leib ist, bei der Entrückung zu sich zu holen, und dass er, wenn er mit ihr in Herrlichkeit zurückkehrt, sein Reich von tausend Jahren auf der Erde aufrichten wird (Apg 1,9-11; 1Thess 4,13-18; Offb 20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Jesus Christus der Einzige ist, durch den Gott alle Menschen richten wird (Joh 5,22-23): die Gläubigen (1Kor 3,10-15; 2Kor 5,10), die Menschen, die bei seiner Wiederkunft in Herrlichkeit auf der Erde leben (Mt 25,31-46), und die, die im Unglauben gestorben sind, vor dem großen weißen Thron (Offb 20,11-15). Als Mittler zwischen Gott und den Menschen (1Tim 2,5), Haupt der Gemeinde, die sein Leib ist (Eph 1,22; 5,23; Kol 1,18), und universaler König, der auf dem Thron Davids sitzen wird (Jes 9,5-6; Hes 37,24-28; Lk 1,31-33), ist Christus der höchste Richter aller, die sich weigern, ihr Vertrauen auf ihn als Herrn und Retter zu setzen (Mt 25,14-46; Apg 17,30-31)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Gott der Heilige Geist"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Heilige Geist eine göttliche, ewige, nicht geschaffene Person ist, die alle Eigenschaften der Persönlichkeit und der Gottheit besitzt, einschließlich des Verstandes (1Kor 2,10-13), der Gefühle (Eph 4,30), des Willens (1Kor 2,11), der Ewigkeit (Hebr 9,14), der Allgegenwart (Ps 139,7-10), der Allwissenheit (Jes 40,13-14), der Allmacht (Röm 15,13) und der Wahrhaftigkeit (Joh 16,13). In allen göttlichen Eigenschaften ist er dem Vater und dem Sohn gleich und wesensgleich (Mt 28,19; Apg 5,3-4; 28,25-26; 1Kor 12,4-6; 2Kor 13,13; vgl. Jer 31,31-34 mit Hebr 10,15-17.)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass sein Werk darin besteht, den göttlichen Willen in Bezug auf die ganze Menschheit auszuführen. Wir können sein souveränes Wirken in der Schöpfung (1Mo 1,2), der Menschwerdung (Mt 1,18), der schriftlichen Offenbarung (2Petr 1,20-21) und dem Werk der Errettung (Joh 3,5-7) erkennen."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass ein einzigartiges Werk des Heiligen Geistes in dieser Welt zu Pfingsten begonnen hat, als er vom Vater kam, wie Christus es verheißen hatte (Joh 14,16-17; 15,26), um den Aufbau des Leibes Christi zu beginnen und zu vollenden. Sein Wirken besteht insbesondere darin, die Welt von Sünde, Gerechtigkeit und Gericht zu überführen, den Herrn Jesus Christus zu verherrlichen und die Gläubigen in das Bild Christi zu verwandeln (Joh 16,7-9; Apg 1,5; 2,4; Röm 8,29; 2Kor 3,18; Eph 2,22)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Heilige Geist der übernatürliche und souveräne Urheber der Wiedergeburt ist, der alle Gläubigen tauft, um sie in den Leib Christi einzufügen (1Kor 12,13). Der Heilige Geist wohnt in den Gläubigen, heiligt sie, unterweist sie, erfüllt sie mit Kraft zum Dienst und versiegelt sie für den Tag der Erlösung (Röm 8,9-11; 2Kor 3,6; Eph 1,13)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Heilige Geist der göttliche Lehrer ist, der die Apostel und Propheten in alle Wahrheit geleitet hat, als sie die Offenbarung Gottes, die Bibel, niederschrieben (2Petr 1,19-21). Der Heilige Geist wohnt in jedem Gläubigen von dem Tag an, an dem dieser die Errettung angenommen hat, und es ist die Pflicht aller, die aus dem Geist geboren sind, sich von ihm lehren, leiten und erfüllen zu lassen (von ihm bestimmen zu lassen; Röm 8,9-11; Eph 5,18; 1Joh 2,20-27)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Heilige Geist seine geistlichen Gaben an die Gemeinde austeilt. Der Heilige Geist verherrlicht weder sich selbst noch seine Gaben durch anmaßende Vorführungen; er verherrlicht Christus, indem er dessen Werk der Erlösung der Verlorenen und der Festigung der Gläubigen im allerheiligsten Glauben verwirklicht (Joh 16,13-14; Apg 1,8; 1Kor 12,4-11; 2Kor 3,18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben in dieser Hinsicht, dass Gott der Heilige Geist souverän ist in der Austeilung seiner Gaben zur Ausrüstung der Heiligen, dass das Reden in Sprachen und das Vollbringen von Zeichen und Wundern in der Zeit der Urgemeinde dazu dienten, die Apostel als Offenbarer der göttlichen Wahrheit kenntlich zu machen und zu beglaubigen; sie waren niemals dazu bestimmt, kennzeichnend für das Leben der Gläubigen zu werden (1Kor 12,4-11; 13,8-10; 2Kor 12,12; Eph 4,7-12; Hebr 2,1-4)."
+        }
+      ]
+    },
+    {
+      "titre": "Der Mensch",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Mensch direkt und unmittelbar von Gott nach seinem Bild und ihm ähnlich geschaffen wurde. Der Mensch wurde frei von Sünde geschaffen, mit einer vernunftbegabten Natur, einem Verstand, einem Willen und einer sittlichen Verantwortung vor Gott (1Mo 2,7.15-25; Jak 3,9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott, als er den Menschen schuf, wollte, dass dieser ihn verherrliche, seine Nähe genieße und im Gehorsam gegenüber seinem Willen lebe, um sein Ziel in der Welt zu erfüllen (Jes 43,7; Kol 1,16 Offb 4,11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der Mensch durch die Sünde, die Adams Ungehorsam gegenüber dem geoffenbarten Willen und dem Wort Gottes darstellte (1Mo 2,16-17), seine Unschuld verloren, die Strafe des geistlichen und leiblichen Todes erlitten hat (1Mo 3,1-19) und zum Gegenstand des Zornes Gottes geworden ist (Joh 3,36; Röm 3,23); er ist auch von Grund auf verdorben und völlig unfähig geworden, ohne die göttliche Gnade zu wählen oder zu tun, was in Gottes Augen annehmbar ist (Röm 3). Da er sich nicht aus eigener Kraft wiederherstellen kann, ist der Mensch hoffnungslos verloren (6,23; 1Kor 2,14). Seine Errettung ist folglich ganz und gar ein Gnadengeschenk Gottes durch das erlösende Werk unseres Herrn Jesus Christus (Eph 2,1-3; 1Tim 2,13-14; 1Joh 1,8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass, weil alle Menschen in Adam waren, eine durch Adams Sünde verdorbene Natur auf alle Menschen aller Zeiten übertragen worden ist, mit Jesus Christus als einziger Ausnahme, da er nicht durch den Samen des Mannes gezeugt wurde (Lk 1,34-35). Alle Menschen sind so Sünder von Natur aus, durch eigene Wahl und durch göttliche Erklärung (Ps 14,1-3; Jer 17,9; Röm 3,9-18.23; 5,10-12)."
+        }
+      ]
+    },
+    {
+      "titre": "Die Errettung",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Errettung ein Gnadengeschenk Gottes ist, das dem Menschen auf der Grundlage der von Jesus Christus vollbrachten Erlösung gewährt wird – um den Preis seines vergossenen Blutes – und nicht auf der Grundlage menschlichen Verdienstes, sakramentaler Riten oder der Werke (Joh 1,12; Eph 1,4-7; 2,8-10; 1Petr 1,18-19)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Erwählung"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Erwählung die Tat Gottes ist, durch die er vor Grundlegung der Welt in Christus diejenigen erwählt hat, die er in seiner Gnade wiedergebiert, rettet und heiligt (Röm 8,28-30; Eph 1,4-11; 2Thess 2,13; 2Tim 2,10; 1Petr 1,1-2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass diese souveräne Erwählung der Verantwortung des Menschen, Buße zu tun und an Christus als Retter und Herrn zu glauben, weder widerspricht noch sie aufhebt (Hes 18,23.32; 33,11; Joh 3,18-19.36; 5,40; 2Thess 2,10-12; Offb 22,17). Doch da die souveräne Gnade die Mittel zum Empfang des Geschenks der Errettung ebenso einschließt wie das Geschenk selbst, wird die souveräne Erwählung bewirken, was Gott beschließt. Alle, die der Vater zu sich ruft, werden zum Glauben kommen, und alle, die zum Glauben kommen, werden vom Vater angenommen werden (Joh 6,37-40.44; Apg 13,48; Jak 4,8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die unverdiente Gunst, die Gott völlig verdorbenen Sündern gewährt, weder an irgendeine Initiative ihrerseits gebunden ist noch an Gottes Vorauswissen dessen, was sie von sich aus entscheiden könnten, sondern allein an seine souveräne Gnade und an seine Barmherzigkeit (Eph 1,4-7; Tit 3,4-7; 1Petr 1,2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Erwählung nicht als allein auf einer abstrakten oder willkürlichen Souveränität beruhend betrachtet werden sollte. Gott ist wahrhaft souverän, aber er übt diese Souveränität im Einklang mit seinen anderen Eigenschaften aus, insbesondere seiner Allwissenheit, seiner Gerechtigkeit, seiner Heiligkeit, seiner Weisheit, seiner Gnade und seiner Liebe (Röm 9,11-16). Diese Souveränität wird den Willen Gottes immer auf eine Weise erheben, die völlig mit seinem Wesen übereinstimmt, wie es im Leben unseres Herrn Jesus Christus offenbart worden ist (Mt 11,25-28; 2Tim 1,9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Wiedergeburt"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Wiedergeburt ein geistliches Werk des Heiligen Geistes ist, durch das der göttliche Same und das göttliche Leben geschenkt werden (Joh 3,3-8; Tit 3,5). Dieses Werk geschieht augenblicklich und wird allein durch die Kraft des Heiligen Geistes vollbracht, durch das Werkzeug des Wortes Gottes (Joh 5,24; 1Petr 1,23), wenn der bußfertige Sünder, vom Heiligen Geist überführt, das göttliche Geschenk der Errettung im Glauben annimmt. Die wahre Wiedergeburt zeigt sich in Früchten, die der Buße würdig sind, wie einer rechtschaffenen Haltung und einem rechtschaffenen Wandel. Die guten Werke sind ihr Beweis und ihre Frucht (1Kor 6,19-20; Eph 5,17-21; Phil 2,12b; Kol 3,12-17; 2Petr 1,4-11). Dieser Gehorsam macht den Gläubigen dem Bild unseres Herrn Jesus Christus immer ähnlicher (2Kor 3,18). Eine solche Gleichgestaltung erreicht ihren Höhepunkt in der Verherrlichung des Gläubigen bei der Wiederkunft Christi (Röm 8,16-17; 2Petr 1,4; 1Joh 3,2-3)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Rechtfertigung"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Rechtfertigung eine Tat Gottes ist (Röm 8,30.33), durch die er diejenigen für gerecht erklärt, die durch den Glauben an Christus über ihre Sünden Buße tun (Lk 13,3; Apg 2,38; 3,19; 11,18; Röm 2,4; 2Kor 7,10; Jes 55,6-7) und ihn als ihren souveränen Herrn bekennen (Röm 10,9-10; 1Kor 12,3; 2Kor 4,5; Phil 2,11). Diese Gerechtigkeit unterscheidet sich von jeder Tugend oder jedem Werk, das dem Menschen eigen ist (Röm 3,20; 4,6); sie schließt die Übertragung aller unserer Sünden auf Christus ein (Kol 2,14; 1Petr 2,24) und die Zurechnung der Gerechtigkeit Christi an uns selbst (1Kor 1,2.30; 6,11; 2Kor 5,21). So kann Gott „gerecht sein und zugleich den rechtfertigen, der an Jesus glaubt“. (Röm 3,26)"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Heiligung"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass jeder Gläubige durch die Rechtfertigung für Gott geheiligt (abgesondert) ist. Er ist folglich für heilig erklärt und als solcher anerkannt. Diese Heiligung ist eine augenblickliche Heiligung, die an einen Status gebunden ist, und darf nicht mit der fortschreitenden Heiligung verwechselt werden. Sie betrifft die Stellung des Gläubigen und nicht seinen Wandel oder seinen gegenwärtigen Zustand (Apg 20,32; 1Kor 1,2.30; 6,11; 2Thess 2,13; Hebr 2,11; 3,1; 10,10.14; 13,12; 1Petr 1,2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass es auch eine fortschreitende Heiligung gibt, dank des Wirkens des Heiligen Geistes. Der Gläubige wird Christus immer ähnlicher, indem er dem Wort Gottes gehorcht und sich von der Kraft des Heiligen Geistes erfüllen lässt. Er kann ein immer heiliges Leben in Übereinstimmung mit dem Willen Gottes führen und unserem Herrn Jesus Christus immer ähnlicher werden (Joh 17,17.19; Röm 6,1-22; 2Kor 3,18; 1Thess 4,1-4; 5,23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In dieser Hinsicht glauben wir, dass jeder gerettete Mensch in einem täglichen Kampf steht – die neue Schöpfung in Christus liefert dem Fleisch eine Schlacht –, aber über geeignete Mittel verfügt, um den Sieg zu erringen, dank der Kraft des Heiligen Geistes, der in ihm wohnt. Der Kampf setzt sich jedoch das ganze irdische Leben hindurch fort, ohne je wirklich zu enden. Jede Behauptung, die die Ausrottung der Sünde in diesem Leben vertritt, ist unbiblisch. Die Ausrottung der Sünde ist nicht möglich, aber der Heilige Geist schenkt den Sieg über die Sünde (Gal 5,16-25; Eph 4,22-24; Phil 3,12; Kol 3,9-10; 1Petr 1,14-16; 1Joh 3,5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Sicherheit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass alle Erlösten, einmal gerettet, durch die Kraft Gottes bewahrt werden und so für immer sicher in Christus sind (Joh 5,24; 6,37-40; 10,27-30; Röm 5,9-10; 8,1.31-39; 1Kor 1,4-9; Eph 4,30; Hebr 7,25; 13,5; 1Petr 1,4-5; Jud 24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Christen das Vorrecht haben, sich der Gewissheit ihrer Errettung zu erfreuen durch das innere Zeugnis, das der Heilige Geist im Einklang mit dem Wort Gottes gibt (Röm 8,15-16; 1Joh 5,12-13); das Wort Gottes verbietet jedoch klar, die christliche Freiheit als Vorwand zu gebrauchen, um ein sündiges und unmoralisches Leben zu führen (Röm 6,15-22; 13,13-14; Gal 5,13.16-17.25-26; Tit 2,11-14)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Absonderung"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass das Alte und das Neue Testament uns klar aufrufen, uns von der Sünde abzusondern, und dass nach einer klaren Lehre der Schrift in den letzten Tagen der Abfall vom Glauben und der Materialismus in dieser Welt zunehmen werden (2Kor 6,14-7,1; 2Tim 3,1-5; 2Thess 2,3.10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass alle Gläubigen so leben sollen, dass sie ihre von Anbetung erfüllte Liebe zu Gott zeigen und unseren Herrn und Retter nicht in Verruf bringen, aus Dankbarkeit für die unverdiente Gnade, die Gott ihnen gewährt hat, und weil unser Gott der Herrlichkeit wirklich ein Recht auf völlige Hingabe hat. Wir glauben auch, dass Gott uns geboten hat, jeder Verbindung mit dem religiösen Abfall und allen bösen Praktiken der Welt zu entsagen (Röm 12,1-2; 1Kor 5,9-13; 2Kor 6,14-7,1; 1Joh 2,15-17; 2Joh 9-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass diese Absonderung die Gläubigen dazu führen soll, unserem Herrn Jesus Christus anzuhangen (2Thess 1,11-12; Hebr 12,1-2), und wir bekräftigen, dass das christliche Leben ein freudiges Leben der Gerechtigkeit und des Gehorsams ist (Mt 5,2-12; Phil 2,17; 4,4), das sich in einem beständigen Streben nach Heiligkeit zeigt (Röm 12,1-2; 2Kor 7,1; Hebr 12,14; Tit 2,11-14; 1Joh 3,1-10)."
+        }
+      ]
+    },
+    {
+      "titre": "Die Gemeinde",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass alle, die ihren Glauben auf Jesus Christus setzen, durch den Heiligen Geist sofort in den geistlichen Leib eingefügt werden, der die Gemeinde ist (1Kor 12,12-13), die Braut Christi (2Kor 11,2; Eph 5,23-32; Offb 19,7-8), deren Haupt er ist (Eph 1,22; 4,15; Kol 1,18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Bildung der Gemeinde, des Leibes Christi, am Pfingsttag begonnen hat (Apg 2,1-21.38-47) und beim Kommen Christi für die Seinen, bei der Entrückung, vollendet sein wird (1Kor 15,51-52; 1Thess 4,13-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Gemeinde somit ein einzigartiger geistlicher Organismus ist, von Christus geschaffen und aus allen von Neuem geborenen Gläubigen gebildet (Eph 2,11-3,6). Die Gemeinde ist von Israel unterschieden (1Kor 10,32); sie ist ein Geheimnis, das bis in unser Zeitalter verborgen gehalten wurde (Eph 3,1-6; 5,32)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Gründung örtlicher Gemeinden in den Schriften des Neuen Testaments klar gelehrt und bestimmt wird (Apg 14,23.27; 20,17.28; Gal 1,2; Phil 1,1; 1Thess 1,1; 2Thess 1,1) und dass den Gliedern des geistlichen Leibes Christi empfohlen wird, sich in örtlichen Versammlungen zusammenzufinden (1Kor 11,18-20; Hebr 10,25)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die höchste Autorität der Gemeinde Christus ist (Eph 1,22; Kol 1,18) und dass seine Souveränität über die Zuteilung von Verantwortung und Gaben, über die Ordnung, die Zucht und die Anbetung in ihr bestimmt, in Übereinstimmung mit den Lehren der Schrift. Die Amtsträger, von denen die Bibel sagt, dass sie unter der Autorität Christi an der Spitze der Versammlung dienen, sind die Ältesten (Männer, die auch Aufseher, Pastoren und Lehrer genannt werden, (Apg 20,28; Röm 12,7; Eph 4,11) und die Diakone. Diese beiden Gruppen müssen den biblischen Anforderungen entsprechen (1Tim 3,1-13; Tit 1,5-9; 1Petr 5,1-5)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass diese Leiter ihre Aufgabe, zu führen oder zu leiten, als Diener Christi erfüllen (1Tim 5,17-22) und seine Autorität besitzen, um die Gemeinde zu leiten. Die Versammlung muss sich ihrer Leitung im Einklang mit dem Geist der Bibel unterordnen (Hebr 13,7.17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben an die Wichtigkeit, Jünger zu machen (Mt 28,19-20; 2Tim 2,2), an die gegenseitige Verantwortung der Gläubigen (Mt 18,15-17) sowie an die Notwendigkeit, gegenüber den Mitgliedern der Versammlung, die sündigen, Gemeindezucht in Übereinstimmung mit den Maßstäben der Schrift auszuüben (Mt 18,15-22; Apg 5,1-11; 1Kor 5,1-13; 2Thess 3,6-15; 1Tim 1,19-20; 5,20; Tit 1,10-16; 3,10-11; Röm 16,17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben an die Autonomie der örtlichen Gemeinde, an ihre Unabhängigkeit von jeder äußeren Autorität und Kontrolle. Sie hat das Recht, sich selbst zu verwalten, ohne Einmischung irgendeiner Hierarchie aus Einzelpersonen oder Organisationen (Tit 1,5). In Übereinstimmung mit der Schrift erklären wir, dass es richtig ist, dass die wahren Gemeinden miteinander zusammenarbeiten, um den Glauben darzulegen und zu verbreiten. Die örtlichen Gemeinden sollten jedoch, durch ihre Pastoren und durch ihre Auslegung und Anwendung der Schrift, die einzigen Richter über die Grenzen und die Form ihrer Zusammenarbeit sein (Apg 15,19-31; 20,28; 1Kor 5,4-7.13; 1Petr 5,1-4)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass das Ziel der Gemeinde ist, Gott zu verherrlichen (Eph 3,21), indem sie im Glauben vorankommt (Eph 4,13-16), das Wort lehrt (2Tim 2,2.15; 3,16-17), die geschwisterliche Gemeinschaft lebt (Apg 2,47; 1Joh 1,3), die Anordnungen befolgt (Lk 22,19; Apg 2,38-42) und das Evangelium der ganzen Welt verkündigt und mitteilt (Mt 28,19; Apg 1,8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben an die Berufung aller Heiligen zum Dienst (1Kor 15,58; Eph 4,11ff.; Offb 22,12). Wir glauben an die notwendige Zusammenarbeit der Gemeinde mit Gott, während er sein Ziel in der Welt verwirklicht. Zu diesem Zweck gewährt er der Gemeinde geistliche Gaben. Er gibt zuerst auserwählte Personen, um die Heiligen für das Werk des Dienstes auszurüsten (Eph 4,7-12), aber er gibt auch jedem Glied des Leibes Christi einzigartige und besondere geistliche Fähigkeiten (Röm 12,5-8; 1Kor 12,4-31; 1Petr 4,10-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass es zwei Arten von Gaben gab, die der Urgemeinde gewährt wurden: die Wundergaben der göttlichen Offenbarung, der Erkenntnis, der Heilung und der Sprachen, die in der apostolischen Zeit vorübergehend gegeben wurden, um die Echtheit der Botschaft der Apostel zu bestätigen (Hebr 2,3-4; 2Kor 12,12), und die Gaben, die mit dem Dienst verbunden sind und gewährt wurden, um die Gläubigen zur gegenseitigen Erbauung auszurüsten. Da die Offenbarung des Neuen Testaments nun vollständig ist, wird die Schrift zum einzigen Beweis der Echtheit der Botschaft eines Menschen. Die bestätigenden Wundergaben sind nicht mehr nötig, um einen Menschen oder seine Botschaft zu beglaubigen (1Kor 13,8-12); die Souveränität Gottes bleibt jedoch maßgebend. Die Wundergaben sind kein sicheres Zeichen Gottes und können sogar von Satan nachgeahmt werden, um die Gläubigen zu täuschen (Mt 7,22-23; 24,24; 2Kor 11,14; 2Thess 2,9). Die einzigen heute gültigen Gaben sind die, die nicht an die Offenbarung gebunden sind und zur Erbauung ausrüsten (Röm 12,6-8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass heute niemand die Gabe der Heilung besitzt, dass Gott aber das im Glauben gesprochene Gebet hört und es nach seiner Souveränität, seinem besonderen und vollkommenen Willen für den kranken oder leidenden Menschen beantwortet (Lk 18,1-8; Joh 5,7-9; 2Kor 12,6-10; Jak 5,13-16; 1Joh 5,14-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Symbole"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der örtlichen Gemeinde zwei symbolische Anordnungen anvertraut worden sind: die Taufe und das Abendmahl (Apg 2,38-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Taufe"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Da das Wort „Taufe“ „Untertauchen“ bedeutet, glauben wir an die Notwendigkeit des vollständigen Untertauchens des Gläubigen. Diese Form der Taufe ist die einzige, die in der Schrift gelehrt und praktiziert wird (Mt 28,19; Joh 3,23; Apg 2,38-41; Apg 8,36-39; Apg 10,47-48; 1Petr 3,21). Sie ist das feierliche und herrliche Zeugnis eines Gläubigen, der seinen Glauben an den gekreuzigten, begrabenen und auferstandenen Retter bekundet und seine Einheit mit ihm verkündet, in seinem Tod, durch den er der Sünde gestorben ist, und in seiner Auferstehung zu einem neuen Leben (Röm 6,1-11; Gal 3,26-27; Kol 2,12). Sie ist auch ein Zeichen der Gemeinschaft und der Identifikation mit dem sichtbaren Leib Christi (Apg 2,41-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Das Abendmahl oder Nachtmahl oder Mahl des Herrn"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass das Abendmahl das Gedächtnis und die Verkündigung des Todes des Herrn ist, bis er wiederkommt. Ihm sollte immer eine Gewissensprüfung vorausgehen. Ein Mensch, der in der Sünde lebt und der isst und trinkt, ohne den Leib des Herrn zu unterscheiden, zieht sich selbst ein Gericht zu (1Kor 11,23-32). Wir glauben auch, dass, obwohl die Elemente des Abendmahls den Leib und das Blut Christi nur darstellen, dieses Mahl des Herrn dennoch eine wirkliche Gemeinschaft mit dem auferstandenen Christus ist; dieser ist auf einzigartige Weise gegenwärtig und verbindet sich mit seinem Volk. (1Kor 10,16-22)."
+        }
+      ]
+    },
+    {
+      "titre": "Die Engel",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Die heiligen Engel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben an die Existenz der Engel, die einen Verstand und eine Macht besitzen, die denen des Menschen in seinem gegenwärtigen Zustand überlegen sind (Ps 8,6; Hebr 2,7)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Engel geschaffene Wesen sind und folglich nicht angebetet werden dürfen (Offb 19,10; 22,8-9). Obwohl sie eine höhere Ordnung in der Schöpfung des Menschen darstellen, wurden sie geschaffen, um Gott zu dienen und ihn anzubeten (Lk 2,9-14; Hebr 1,6-7.14; 2,6-7; Offb 5,11-14)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott seine heiligen Engel gebraucht, um seine Gerichte auszuführen (2Sam 24,16; 2Kö 19,35; Sach 1,7-12), ebenso wie um einen Dienst zugunsten der Kinder Gottes auszuüben (1Mo 28,12; 48,16; Jes 63,9; Lk 1,11ff.; 1,26ff.; Lk 22,43; Apg 12,7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die gefallenen Engel"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Satan ein geschaffener Engel und der Urheber der Sünde ist. Er hat sich das Gericht Gottes zugezogen, denn er hat sich gegen seinen Schöpfer aufgelehnt (Jes 14,12-17; Hes 28,11-19), hat mehrere Engel in seinen Fall mit sich gerissen (Mt 25,41; Offb 12,1-4) und hat die Sünde in das Menschengeschlecht hineingebracht, indem er Eva versuchte (1Mo 3,1-15)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Satan der erklärte Feind Gottes und des Menschen ist (Jes 14,13-14; Mt 4,1-11; Offb 12,9-10), der Fürst dieser Welt, besiegt durch den Tod und die Auferstehung Jesu Christi (Joh 12,31-32; Röm 16,20; Kol 2,15; 1Joh 3,8; Hebr 2,14-15), und dass er im Feuersee ewig bestraft werden wird (Jes 14,12-17; Hes 28,11-19; Mt 25,41; Offb 20,10)."
+        }
+      ]
+    },
+    {
+      "titre": "Die Endzeit",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Der Tod"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass der leibliche Tod keinen Verlust unseres immateriellen Bewusstseins mit sich bringt (Lk 16,24-31; Offb 6,9-11), dass es eine Trennung von Seele und Leib gibt (Pred 12,7; Jak 2,26), dass die Seele des Erlösten sofort in die Gegenwart Christi übergeht (Lk 23,43; 2Kor 5,8; Phil 1,23). Für den Erlösten wird diese Trennung bis zur Entrückung dauern (1Thess 4,13-17), die die erste Auferstehung ist (Offb 20,4-6), der Augenblick, in dem unsere Seele und unser Leib wieder vereint werden, um für immer mit unserem Herrn verherrlicht zu sein (1Kor 15,35-44.50-54; Phil 3,21). Bis zu diesem Augenblick bleibt die Seele der Erlösten in freudiger Gemeinschaft mit unserem Herrn Jesus Christus (2Kor 5,8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben an die leibliche Auferstehung aller Menschen (Dan 12,2; Joh 5,28-29 Offb 20,6.13-15): die Geretteten zum ewigen Leben (Joh 6,39-40; Röm 8,10-11.19-23; 2Kor 4,14) und die, die nicht gerettet sind, zum ewigen Gericht und zur ewigen Strafe (Mt 25,41; 2Thess 1,8-9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Seele derer, die sterben, ohne die Errettung angenommen zu haben, bis zur letzten Auferstehung für die Strafe aufbewahrt wird (Lk 16,19-26; Offb 20,13-15), zu der Zeit, da Seele und auferstandener Leib wieder vereint werden (Joh 5,28-29). Sie werden dann vor dem großen weißen Thron erscheinen (Offb 20,11-13) und in den Feuersee geworfen werden (Mt 25,41-46; Offb 20,10.14-15), für immer vom Leben Gottes getrennt, was der zweite Tod sein wird, diesmal ewig (Mt 25,41-46; 2Thess 1,7-9; Offb 21,8)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Entrückung der Gemeinde"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass unser Herr Jesus Christus vor der siebenjährigen Trübsal persönlich und leiblich wiederkommen wird (1Thess 4,16; Tit 2,13), um seine Gemeinde von dieser Erde zu entrücken (Joh 14,1-3; 1Kor 15,51-53; 1Thess 4,15-5,11) und um die Gläubigen nach ihren Werken zu belohnen (1Kor 3,11-15; 2Kor 5,10). Danach wird er mit allen seinen Heiligen wiederkommen (2Thess 1,10)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Zeit der Trübsal"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Gott unmittelbar nach der Entrückung der Gemeinde (Joh 14,1-3; 1Thess 4,13-18) sein gerechtes Gericht über eine ungläubige Welt ausüben wird (Jer 30,7; Dan 9,27; 12,1; 2Thess 2,7-12; Offb 16) und dass seine Gerichte bei der Wiederkunft Christi in Herrlichkeit auf die Erde ihren Höhepunkt erreichen werden (Mt 24,27-31; 25,31-46; 2Thess 2,7-12; Offb 19). Zu diesem Zeitpunkt werden die Heiligen des Alten Testaments und der Zeit der Trübsal auferstehen, und die Lebenden werden gerichtet werden (Dan 12,2-3; Offb 20,4-6). Diese Zeit schließt die 70. Woche der Prophetie Daniels ein (Dan 9,24-27; Mt 24,15-31; 25,31-46)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Wiederkunft und die Herrschaft von 1000 Jahren"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Christus nach der Zeit der Trübsal auf die Erde kommen wird, um den Thron Davids einzunehmen (Mt 25,31; Lk 1,32-33; Apg 1,10-11; 2,29-30) und sein messianisches Reich von 1000 Jahren auf der Erde aufzurichten (Offb 20,1-7). Während dieser Zeit werden die auferstandenen Heiligen mit ihm über Israel und über alle Nationen der Erde herrschen (Hes 37,21-28; Dan 7,17-22; Offb 19,11-16). Dieser Herrschaft wird der Sturz des Antichristen und des falschen Propheten und die Entfernung Satans aus der Welt vorausgehen (Dan 7,26; Offb 20,1-10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass das Reich selbst die Erfüllung der Verheißung sein wird, die Gott den Israeliten gegeben hat (Jes 65,17-25; Hes 37,21-28; Sach 8,1-17), ihnen das Land zurückzugeben, das sie wegen ihres Ungehorsams verloren hatten (5Mo 28,15-68). Dieser Ungehorsam hatte ihre vorläufige Beiseitesetzung zur Folge (Mt 21,43; Röm 11,1-26), aber eine Erweckung wird bei ihnen durch ihre Buße geschehen (Sach 12,10), und sie werden in das Land der Segnungen eingehen (Jer 31,34; Hes 36,22-32; Röm 11,25-29)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass die Zeit, in der unser Herr herrschen wird, von Harmonie, Gerechtigkeit, Frieden, Rechtschaffenheit und langem Leben geprägt sein wird (Jes 11; 65,17-25; Hes 36,33-38) und enden wird, wenn Satan losgelassen wird (Offb 20,7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Das Gericht über die Verlorenen"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass Satan, wenn er am Ende der tausendjährigen Herrschaft Christi losgelassen wird (Offb 20,7), die Nationen der Erde verführen und sie versammeln wird, um erneut gegen die Heiligen und die geliebte Stadt zu kämpfen; dann werden er und sein Heer vom Feuer vom Himmel verzehrt werden (Offb 20,9). Er wird danach in den Feuer- und Schwefelsee geworfen werden (Mt 25,41; Offb 20,10), während Christus, der der Richter aller Menschen ist (Joh 5,22), Große und Kleine auferwecken und sie vor dem großen weißen Thron richten wird (Offb 20,11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass diese Auferstehung der Verlorenen zum Gericht eine leibliche Auferstehung sein wird. Nach ihrem Gericht (Joh 5,29) werden sie in den Feuersee geworfen werden zu einer bewussten und ewigen Strafe (Mt 25,41; Offb 20,11-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Die Ewigkeit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Wir glauben, dass am Ende des Tausendjährigen Reiches, nach dem vorübergehenden Loslassen Satans und dem Gericht über die Ungläubigen (2Thess 1,9; Offb 20,7-15), die Geretteten in einen ewigen Zustand der Herrlichkeit bei Gott eingehen werden. Dann werden die Elemente dieser Erde sich auflösen (2Petr 3,10) und durch eine neue Erde ersetzt werden, auf der Gerechtigkeit wohnen wird (Jes 51,16; 65,17; 66,22; 2Petr 3,13; Offb 21,1; Eph 5,5; Offb 20,15; Offb 21 und 22). Danach wird die himmlische Stadt aus dem Himmel herabkommen (Offb 21,2) und der Ort sein, an dem die Heiligen wohnen werden, wo sie für immer die Nähe zu Gott und zueinander genießen werden (Joh 17,3.24; Offb 21 und 22). Unser Herr Jesus Christus wird, nachdem er seinen Erlösungsauftrag vollendet hat, danach das Reich Gott dem Vater übergeben (1Kor 15,23-28), damit der dreieinige Gott in Ewigkeit über das ganze Universum herrschen kann (1Kor 15,28)."
+        }
+      ]
+    }
+  ]
+}

@@ -1268,6 +1268,14 @@ a[href^="#/"] {
   letter-spacing: -0.02em;
 }
 
+.lecture :is(h2, h3) {
+  overflow-wrap: break-word;
+}
+
+:root:not(:lang(fr)) .lecture :is(h2, h3) {
+  hyphens: auto;
+}
+
 .lecture h3 {
   margin: 1.5rem 0 0.35rem;
   color: var(--magenta);

@@ -1,4 +1,8 @@
 [
   {"code": "fr", "nom": "Français", "versets": true},
-  {"code": "en", "nom": "English", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]}
+  {"code": "en", "nom": "English", "etiquette": "en-US", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
+  {"code": "es", "nom": "Español", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
+  {"code": "pt", "nom": "Português", "etiquette": "pt-PT", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
+  {"code": "de", "nom": "Deutsch", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
+  {"code": "uk", "nom": "Українська", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]}
 ]

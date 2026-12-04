@@ -1262,6 +1262,10 @@ test("3 · Réponses et réglages", "changer la taille du texte dans Plus : le b
   const page = await t.page({ hauteur: 600 });
   await aller(page, "/plus");
   const position = () => page.locator('#principal [data-reglage="plus"]').evaluate((b) => Math.round(b.getBoundingClientRect().top));
+  // Le bouton d'abord à l'écran, comme le lecteur l'y amène : avec six langues, la liste des
+  // langues le pousse sous le bas d'un écran de 600 px, et le toucher ferait défiler la page.
+  await page.locator('#principal [data-reglage="plus"]').scrollIntoViewIfNeeded();
+  await pause(200);
   const avant = await position();
   for (let i = 0; i < 2; i++) {
     await toucher(page, '#principal [data-reglage="plus"]');
