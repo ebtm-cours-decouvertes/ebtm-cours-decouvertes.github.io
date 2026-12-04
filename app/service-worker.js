@@ -1,4 +1,4 @@
-const VERSION = "2026-12-04-5";
+const VERSION = "2026-12-04-6";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -109,9 +109,22 @@ self.addEventListener("activate", (evenement) => {
   );
 });
 
+const ANCIENNE_ADRESSE =
+  /^(.*\/contenu\/)((?:index|interface|a-propos|eglise|versets|versets-documents)\.json|(?:lecons|documents)\/[^/]+)$/;
+
 self.addEventListener("fetch", (evenement) => {
   const requete = evenement.request;
-  if (requete.method !== "GET" || new URL(requete.url).origin !== self.location.origin) return;
+  const url = new URL(requete.url);
+  if (requete.method !== "GET" || url.origin !== self.location.origin) return;
+
+  const ancienne = url.pathname.match(ANCIENNE_ADRESSE);
+  if (ancienne) {
+    const adresse = `${ancienne[1]}fr/${ancienne[2]}`;
+    evenement.respondWith(
+      (async () => (await (await caches.open(CACHE)).match(adresse)) || fetch(adresse, { cache: "no-cache" }))()
+    );
+    return;
+  }
 
   evenement.respondWith(
     (async () => {

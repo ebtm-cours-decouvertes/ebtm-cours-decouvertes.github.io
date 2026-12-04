@@ -1973,6 +1973,34 @@ test("7 · Hors connexion", "l'application installée s'ouvre et se parcourt san
   await repos(page);
   const pilote = await page.evaluate(() => Boolean(navigator.serviceWorker.controller));
   t.verifier(pilote, "après rechargement, la page n'est pas servie par la copie hors connexion");
+  // Pendant une mise à jour, la page de la version d'avant le rangement par langue reste ouverte
+  // et demande ses fichiers aux anciennes adresses (contenu/lecons/…) : la copie hors connexion
+  // doit les servir depuis le français (défaut publié le 4 décembre 2026, version 2026-12-04-5).
+  // Le serveur de test répond la page d'accueil à une adresse inconnue : on vérifie le contenu.
+  const anciennes = await page.evaluate(async (fichier) => {
+    const lire = async (a) => {
+      const r = await fetch(a);
+      const texte = await r.text();
+      try {
+        return { statut: r.status, json: JSON.parse(texte) };
+      } catch {
+        return { statut: r.status, debut: texte.slice(0, 30) };
+      }
+    };
+    const lecon = await lire(`contenu/lecons/${fichier}`);
+    const index = await lire("contenu/index.json");
+    const textes = await lire("contenu/interface.json");
+    return {
+      lecon: Boolean(lecon.json && lecon.json.sections),
+      index: Boolean(index.json && index.json.lecons),
+      textes: Boolean(textes.json && textes.json.application),
+      detail: [lecon, index, textes].map((x) => `${x.statut} ${x.json ? Object.keys(x.json).slice(0, 2).join(",") : x.debut}`).join(" | "),
+    };
+  }, INDEX.lecons[0].fichier);
+  t.verifier(
+    anciennes.lecon && anciennes.index && anciennes.textes,
+    `une page de l'ancienne version ouverte pendant la mise à jour ne trouverait pas ses fichiers (anciennes adresses : ${JSON.stringify(anciennes)})`
+  );
   await page.context().setOffline(true);
   t.journal.length = 0;
   await recharger(page).catch((e) => t.defaut(`sans réseau, l'application ne se recharge pas (${e.message.split("\n")[0]})`));
