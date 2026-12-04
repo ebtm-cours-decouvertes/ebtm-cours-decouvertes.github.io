@@ -1,0 +1,80 @@
+{
+  "numero": 4,
+  "slug": "principes-ecclesiastiques",
+  "titre": "Ecclesiastical Principles",
+  "soustitre": "of our union of churches, the Association Baptiste",
+  "pages": "26-28",
+  "sections": [
+    {
+      "titre": "1. The local Church",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the local Church is an assembly of people who have recognized Jesus Christ as their Savior and their Lord, and who have shown, through their baptism, their commitment to serve him in fellowship with their brothers."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Each local Church must, to the measure of the means entrusted to it by its Lord, and in its own particular circumstances, contribute to the building up of the Body of Christ, by helping Christians to progress in faith and in sanctification. Through its life and that of its members, it bears witness to the grace of God, whose glory it celebrates in its worship. It proclaims the Gospel and cultivates a missionary vision. Attentive to the needs of the world around it, it strives to meet them with wisdom, in a spirit of compassion and generosity."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The local Church has only one Lord, Jesus Christ. Autonomous and responsible for itself before God, it is independent in religious matters from any other authority. It cannot, however, live in isolation and must, as far as possible, seek and maintain brotherly relations with other Churches that share the same faith. For the Churches that are members of it, the Association évangélique d’Églises baptistes de langue française is the privileged place where they can live out an interdependence and a solidarity that respect their individual character."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Churches must be separate from the State. Christians submit to the civil authorities, unless those authorities should seek to force them to act against their conscience; they intercede for them in the interest of peace, justice and freedom."
+        }
+      ]
+    },
+    {
+      "titre": "2. Ministries",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that every Christian is called to put the gifts he or she has received from God at the service of others."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "According to the New Testament, the leadership of the Church is entrusted to people in positions of responsibility who may be designated in different ways: elders, pastors, leaders… Together they watch over the quality of the teaching and of the spiritual life of the local Church. Without ever lording it over their brothers, they strive to be examples of Christian living, remembering that they will have to give an account to God of their service."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The local Church has other people in positions of responsibility to carry out its various missions. It is up to the Church to discern the people best qualified by their skills and their Christian character to accomplish these tasks. Whatever their function, those, men or women, who are entrusted with it carry it out under the oversight of the Church, in a spirit of selflessness, humility, wisdom and love."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "It is the privilege and the duty of the members of the Church to support those who serve it, to assist them in their task, and to have love and respect for them, because of the work they accomplish."
+        }
+      ]
+    },
+    {
+      "titre": "3. Functioning",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the local Church is sovereign in all areas that concern its spiritual life. This sovereignty is expressed in duly constituted meetings of the members. There, the Church strives to discern, in the light of the Scriptures and in submission to its Lord Jesus Christ, how to fulfill the calling that God addresses to it. Each of its members, according to his or her means, places himself or herself at the service of this calling."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The admission of new members, pronounced by the local Church, creates among all of them a union involving rights and duties, shared or mutual."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that respect for the rights of the individual conscience is taught by the Bible. No religious conviction can therefore be the fruit of coercion. That is why no one may join a local Church except of his or her own free will and with full knowledge of the facts. Likewise, everyone remains free to withdraw from it, if that is his or her choice."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "One of the duties of the Church is to lead each of its members toward spiritual maturity through the teaching of the Word of God and brotherly exhortation. But attitudes or opinions may arise within it that contradict the Gospel in a serious and obvious way. The local Church may then find itself obliged to exclude, after having solemnly warned them, those of its members whose profession of faith is contradicted by their conduct, or who show a manifest lack of interest in its life, and who reject the exhortations addressed to them. They must nevertheless continue to receive the goodwill and care of those who have had the sorrow of separating from them. They may, at their request, be readmitted to the Church, if it is seen that they have changed."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aware of the demands of the calling addressed to us, and of the greatness of the hope attached to it, we entrust ourselves “to him who is able, by the power at work within us, to do infinitely more than all that we ask or think,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "To him be the glory in the Church and in Jesus Christ.” (Ephesians 3:20, 21)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "On Sundays",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10 a.m.",
+          "texte": "Welcome coffee."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30 a.m.",
+          "texte": "Service with singing, readings and preaching, about 1 hour 30 minutes."
+        },
+        {
+          "type": "texte",
+          "debut": "Children",
+          "texte": "Nursery for ages 0-3; children aged 4-11 join Envol during the preaching."
+        },
+        {
+          "type": "texte",
+          "debut": "Translation",
+          "texte": "English, Arabic, Persian, Portuguese and French Sign Language (LSF). Bibles to borrow on site."
+        }
+      ]
+    },
+    {
+      "titre": "Getting to the church",
+      "lignes": [
+        {
+          "type": "lien",
+          "icone": "plan",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "In the cul-de-sac; parking in the cul-de-sac or on the service road",
+          "adresse": "https://maps.apple.com/?q=195%20avenue%20des%20%C3%89tats-Unis%2C%20Toulouse"
+        },
+        {
+          "type": "texte",
+          "debut": "Metro",
+          "texte": "Shuttle from La Vache on Sundays, from 9:50 to 10:10 a.m., and after the service."
+        },
+        {
+          "type": "texte",
+          "debut": "Bus",
+          "texte": "Line 29, Dulong stop."
+        }
+      ]
+    },
+    {
+      "titre": "Getting involved",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Home groups",
+          "detail": "Every week, in the neighborhoods of the metropolitan area",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "Training",
+          "detail": "Courses to grow in the faith",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "Service teams",
+          "detail": "Welcome, shuttle, children, maintenance work…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "Interest groups",
+          "detail": "Sports, hiking, music, games…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "Youth",
+          "detail": "SMS (middle schoolers), G2J, Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "Listening to sermons",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Recent sermons",
+          "detail": "On the church website",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "YouTube channel",
+          "detail": "Services live and on video",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "Podcast",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "Contacting a pastor",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "Pastor",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "Pastor",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "Let’s stay in touch",
+          "detail": "Appointment, prayer request, home group",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "application": {
+    "nom": "Cours découvertes",
+    "titreOnglet": "{titre} — Cours découvertes",
+    "nomCourt": "Cours déc."
+  },
+  "erreur": {
+    "titre": "Something went wrong.",
+    "connexion": "The first time you open it, the app needs an internet connection; after that it works offline.",
+    "titreOnglet": "Error",
+    "chargement": "Unable to load: {chemin} ({statut})"
+  },
+  "stockage": {
+    "bloque": "Saving on this device is blocked (private browsing or storage full).",
+    "perte": "Your answers will not be kept after you close the app."
+  },
+  "retour": {
+    "vers": "Back to ",
+    "lecons": "Lessons",
+    "eglise": "Church"
+  },
+  "references": {
+    "lire": "Read the passage {ref}"
+  },
+  "confirmation": {
+    "annuler": "Cancel"
+  },
+  "loupe": {
+    "nom": "Enlarged image",
+    "fermer": "Close the enlarged image"
+  },
+  "fenetre": {
+    "fermer": "Close"
+  },
+  "verset": {
+    "indisponible": "The text of this passage is not available in the app."
+  },
+  "contenu": {
+    "leconAbsente": "Lesson {numero} does not exist.",
+    "documentAbsent": "This document does not exist."
+  },
+  "notes": {
+    "sortes": {
+      "comprends": {
+        "nom": "Not understood",
+        "invite": "What I didn’t understand…"
+      },
+      "question": {
+        "nom": "My question",
+        "invite": "What I want to ask…"
+      },
+      "vivre": {
+        "nom": "To live out",
+        "invite": "What I want to change…"
+      },
+      "prier": {
+        "nom": "To pray about",
+        "invite": "My prayer…"
+      },
+      "encourage": {
+        "nom": "This encourages me",
+        "invite": "Why this passage encourages me…"
+      },
+      "retenir": {
+        "nom": "To remember",
+        "invite": "Why I want to remember it…"
+      }
+    },
+    "aide": {
+      "exemple": {
+        "question": "“What must I do to be saved?”",
+        "debut": "Troubled, a jailer in the first century once asked two Christian leaders: ",
+        "reference": "(Acts 16:30)",
+        "suite": "This is indeed the most important question there is."
+      },
+      "titre": "Taking a note in a lesson",
+      "etape1": "Press and hold on a word, then drag the blue handles to select one word, several words or a whole sentence.",
+      "etape2": "Tap a type of note: {sortes}.",
+      "suite": "The passage is highlighted and the note is filed here, by lesson. To write, tap the highlighted passage.",
+      "dansLaLecon": "In the lesson",
+      "dansNotes": "In Notes"
+    },
+    "aucune": "No notes yet.",
+    "supprimees": {
+      "titre": "Recently deleted"
+    },
+    "titre": "Notes",
+    "nombre": {
+      "one": "{n} note",
+      "other": "{n} notes"
+    },
+    "vider": {
+      "bouton": "Delete all",
+      "oui": "Yes, delete",
+      "refus": "Warning: this device is refusing to save. The notes remain here.",
+      "question": {
+        "one": "Permanently delete {n} note? It can no longer be recovered.",
+        "other": "Permanently delete these {n} notes? They can no longer be recovered."
+      },
+      "fait": "Notes deleted.",
+      "questionUne": "Permanently delete this note? It can no longer be recovered.",
+      "faitUne": "Note deleted."
+    },
+    "origine": "Lesson {numero} · {sorte}",
+    "recuperer": "Recover",
+    "plusAucune": "No notes left here.",
+    "citation": "“{passage}”",
+    "laNote": " the note “{passage}”",
+    "plusAucuneLecon": "No notes left in this lesson.",
+    "titreOngletLecon": "Notes, lesson {numero}",
+    "retirer": "Remove",
+    "titreOngletDossier": "{sorte}, lesson {numero}",
+    "lecon": "Lesson {numero}",
+    "nExistePlus": "This note no longer exists.",
+    "dejaUneNote": "This passage already has another note: remove that one first.",
+    "recupererRefus": "Warning: this device is refusing to save. The note remains here.",
+    "recuperee": "Note recovered.",
+    "fenetre": {
+      "ok": "OK",
+      "voir": "See in the lesson",
+      "ecrit": "What I write",
+      "type": "Type of note",
+      "retirer": {
+        "bouton": "Remove this note",
+        "question": "Remove this note? The passage will no longer be highlighted.",
+        "oui": "Yes, remove"
+      },
+      "refus": "Warning: this device is refusing to save. Your note will be lost."
+    },
+    "selection": {
+      "nom": "Note this passage",
+      "refus": "Warning: this device is refusing to save. This note will be lost.",
+      "note": "Noted: {sorte}"
+    },
+    "modifier": "Edit",
+    "retraitRefus": "Warning: this device is refusing to save. The note will come back.",
+    "passage": "“{sorte}” note: ",
+    "passageIntrouvable": "This passage could not be found in the lesson.",
+    "retirees": {
+      "one": "{n} note removed.",
+      "other": "{n} notes removed."
+    },
+    "retireeUne": "Note removed."
+  },
+  "reglages": {
+    "affichage": "Display",
+    "taille": {
+      "titre": "Text size",
+      "reduire": "Decrease text size",
+      "moins": "A−",
+      "agrandir": "Increase text size",
+      "plus": "A+",
+      "petit": "Small",
+      "normal": "Normal",
+      "grand": "Large",
+      "tresGrand": "Very large"
+    },
+    "apparence": {
+      "titre": "Appearance",
+      "systeme": "System",
+      "clair": "Light",
+      "sombre": "Dark"
+    },
+    "langue": "Language"
+  },
+  "partage": {
+    "titre": "Share the course",
+    "agrandir": "Enlarge the QR code",
+    "qr": "QR code for Cours découvertes",
+    "indice": "Tap to enlarge",
+    "scanner": "Scan with the camera",
+    "bouton": "Share the link",
+    "copier": "Copy the link",
+    "copie": "Link copied.",
+    "copieImpossible": "Unable to copy. The address: {lien}"
+  },
+  "installation": {
+    "titre": "Installation",
+    "bouton": "Install the app",
+    "pourquoi": "The course stays on your device, works without a connection, and your answers are safe from the browser’s clean-ups.",
+    "titreOnglet": "Install",
+    "iphone": {
+      "partager": "Share",
+      "boutonMenu": "the menu button",
+      "etape1": "Tap {menu} in the address bar, then “Share”.",
+      "etape1Ancien": "Tap {partager} at the bottom of the screen. If you don’t see it, tap {points}, then “Share”.",
+      "etape2": "Tap “View More”, then “Add to Home Screen”.",
+      "etape2Ancien": "Scroll down, then tap “Add to Home Screen”.",
+      "etape3": "Tap “Add”."
+    },
+    "faite": "The app is installed. You will find it on your phone’s home screen, under the name “{nom}”.",
+    "icone": "App icon: a white cross on a purple and pink circle",
+    "texte": "Install the app on your phone: you will always have it with you, even without a connection, and your answers will be kept there.",
+    "installer": "Install",
+    "autres": {
+      "etape1": "Open your browser’s menu.",
+      "etape2": "Tap “Install” or “Add to Home screen”."
+    }
+  },
+  "donnees": {
+    "titre": "My answers and my notes",
+    "confidentialite": "They stay on this device: neither the church nor the teacher has access to them.",
+    "effacer": {
+      "bouton": "Erase all my answers",
+      "oui": "Yes, erase everything",
+      "fait": "Your answers have been erased.",
+      "question": "Are you sure? All your answers, your notes, the checked verses and the completed lessons will be erased from this device. This is permanent, and they are not saved anywhere else."
+    }
+  },
+  "plus": {
+    "titre": "More"
+  },
+  "aPropos": {
+    "titre": "About the course",
+    "donnees": {
+      "titre": "Your data",
+      "ou": "Your answers, your notes, the checked verses and the completed lessons stay on this device. Neither the church nor the teacher has access to them. If you clear your browser data or change phones, they will be lost.",
+      "installer": "Installing the course on your home screen keeps them safe: without installation, the browser may clean up on its own after a few days without a visit."
+    },
+    "version": "Version {version}",
+    "titreOnglet": "About"
+  },
+  "eglise": {
+    "documents": "Faith and practice",
+    "titre": "Church"
+  },
+  "lienExterne": " (opens in the browser)",
+  "accueil": {
+    "lecon": "Lesson ",
+    "terminee": "Completed",
+    "titreContour": "Cours",
+    "titrePlein": "Découvertes"
+  },
+  "lecon": {
+    "onglets": {
+      "lecture": "Reading",
+      "versets": "Verses",
+      "questions": "Questions",
+      "nom": "Parts of the lesson",
+      "aApprendre": {
+        "one": "{n} to learn",
+        "other": "{n} to learn"
+      }
+    },
+    "titreCache": "Lesson {numero} · ",
+    "pages": "Pages {pages} of the booklet",
+    "titreOngletLecon": "Lesson {numero} · {titre} — {onglet}",
+    "titreOnglet": "Lesson {numero} · {titre}",
+    "entrainer": "Practice the verses",
+    "agrandirImage": "Enlarge the image",
+    "fin": {
+      "terminee": "Lesson completed.",
+      "toutes": "All lessons",
+      "nonTerminee": "Mark as not completed",
+      "marquer": "Mark the lesson as completed",
+      "invite": "When you have read the lesson, mark it as completed.",
+      "inviteAvecQuestions": "When you have read the lesson and answered the questions, mark it as completed."
+    },
+    "versetsAApprendre": "Verses to learn by heart:"
+  },
+  "versets": {
+    "sourceSegond": "Text: Louis Segond 1910 Bible",
+    "modes": {
+      "nom": "Verse display mode",
+      "complet": "Full text",
+      "lettres": "First letters",
+      "cache": "Hidden"
+    },
+    "masque": "Verse hidden."
+  },
+  "questions": {
+    "numero": "Question {numero}",
+    "reciter": "I can recite them by heart",
+    "invite": "Your answer…",
+    "surCetAppareil": "Your answers stay on this device.",
+    "refus": "Warning: this device is refusing to save. Your answer will be lost."
+  },
+  "ordinateur": {
+    "texte": "This course is meant to be used on a phone or a tablet. Scan this code with the camera of either one.",
+    "qr": "Code to scan, leading to {adresse}",
+    "continuer": "Continue on this screen"
+  },
+  "invite": {
+    "titreIPhone": "Install the course on your iPhone",
+    "titre": "Install the course on your phone",
+    "texte": "You will find it with your other apps, it will work without a connection, and your answers will be kept.",
+    "plusTard": "Later"
+  },
+  "page": {
+    "saut": "Skip to content",
+    "affichage": "Display: text size and appearance",
+    "navigation": "Main navigation",
+    "onglets": {
+      "cours": "Course",
+      "notes": "Notes",
+      "eglise": "Church",
+      "plus": "More"
+    }
+  }
+}

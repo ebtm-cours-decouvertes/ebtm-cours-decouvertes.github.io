@@ -838,6 +838,23 @@ a[href^="#/"] {
   letter-spacing: -0.02em;
 }
 
+.ligne-langue {
+  width: 100%;
+  border: 0;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.ligne-langue[aria-pressed="true"] .ligne-lecon__titre {
+  color: var(--violet);
+  font-weight: 500;
+}
+.ligne-langue__coche {
+  display: flex;
+  margin-inline-start: auto;
+  color: var(--violet);
+}
+
 .ligne-lecon__etat {
   display: block;
   margin-top: 0.125rem;

@@ -1,3 +1,4 @@
 [
-  { "code": "fr", "nom": "Français" }
+  {"code": "fr", "nom": "Français", "versets": true},
+  {"code": "en", "nom": "English", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]}
 ]

@@ -14,7 +14,7 @@ import { ajusterHauteurBarre, hauteurBarre, principal } from "./interface/page.j
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "./navigation/fenetres.js";
 import { dejaInstallee } from "./outils/appareil.js";
 import { echapper, html } from "./outils/html.js";
-import { CROIX } from "./outils/icones.js";
+import { CROIX, icone, TRACES } from "./outils/icones.js";
 import { langueCourante, t } from "./outils/textes.js";
 
 const ECHELLES = { "-1": 0.9, 0: 1, 1: 1.15, 2: 1.3 };
@@ -70,17 +70,18 @@ const adresseDuCours = () => location.origin + location.pathname + "?installer";
 function htmlLangues() {
   if (langues.length < 2) return "";
   return html`<h2 class="titre-section">${t("reglages.langue")}</h2>
-      <div class="reglage">
-        <div class="groupe-boutons" role="group" aria-label="${t("reglages.langue")}">
-          ${langues
-            .map(
-              (l) =>
-                html`<button type="button" class="bouton-choix" data-langue="${echapper(l.code)}" lang="${echapper(l.code)}"
-                  aria-pressed="${l.code === langueCourante()}">${echapper(l.nom)}</button>`
-            )
-            .join("")}
-        </div>
-      </div>`;
+      <ul class="liste-lignes liste-langues" aria-label="${t("reglages.langue")}">
+        ${langues
+          .map((l) => {
+            const choisie = l.code === langueCourante();
+            return html`<li>
+                <button type="button" class="ligne-lecon ligne-lecon--fine ligne-langue" data-langue="${echapper(l.code)}"
+                  lang="${echapper(l.code)}" aria-pressed="${choisie}"
+                  ><span class="ligne-lecon__titre">${echapper(l.nom)}</span>${choisie ? `<span class="ligne-langue__coche">${icone(TRACES.coche, 22, 2.2)}</span>` : ""}</button>
+              </li>`;
+          })
+          .join("")}
+      </ul>`;
 }
 
 export function htmlReglages({ complet }) {

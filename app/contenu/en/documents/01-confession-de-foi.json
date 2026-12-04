@@ -1,0 +1,424 @@
+{
+  "numero": 1,
+  "slug": "confession-de-foi",
+  "titre": "Confession of Faith",
+  "soustitre": "affirmed and taught by the council of elders of the EBTM",
+  "pages": "2-16",
+  "sections": [
+    {
+      "titre": "The Holy Scriptures",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Bible is God’s written revelation to man, and that thus the 66 books of the Bible given to us by the Holy Spirit constitute the entire Word of God, equally inspired in each of its parts. (1 Cor 2:7-14, 2 Pet 1:20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Word of God is an objective revelation, in propositional form (1 Cor 2:13, 1 Thess 2:13), verbally inspired in every one of its words (2 Tim 3:16), absolutely inerrant in the original documents, infallible and God-breathed. We believe in the literal, historical-grammatical interpretation of Scripture. On this basis, we affirm that the first chapters of Genesis speak of a creation in six days taken in the literal sense. (Gen 1:31, Exod 20:11; 31:17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Bible constitutes the only infallible authority for faith and practice (Matt 5:18, 24:35, John 10:35, 16:12-13, 17:17, 1 Cor 2:13, 2 Tim 3:15-17, Heb 4:12, 2 Pet 1:20-21)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that God spoke in his written Word by means of the principle of dual authorship: the Holy Spirit directed the human authors in such a way that, through their differences of personality and writing style, they wrote down and reported the Word of God to man (2 Pet 1:20-21) without error, whether in the overall message or in the points of detail (Matt 5:18, 2 Tim 3:16)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, although there may be several applications of any given passage of Scripture, there can be only one true interpretation. Whoever applies with diligence, and under the illumination of the Holy Spirit, the literal, historical-grammatical method of interpretation will discover the meaning of Scripture (John 7:17, 16:12-15, 1 Cor 2:7-15, 1 John 2:20). Believers have the responsibility to examine carefully the true intent and meaning of Scripture, recognizing that its proper application concerns all generations. However, it is the truth of Scripture that passes judgment on men, and never the reverse (John 12:48)."
+        }
+      ]
+    },
+    {
+      "titre": "God",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that there is only one true, living and true God (Deut 6:4, Isa 45:5-7, 1 Cor 8:4), an infinite and all-knowing Spirit (John 4:24), perfect in all his attributes, one in essence, existing eternally in three persons – the Father, the Son and the Holy Spirit (Matt 28:19, 2 Cor 13:14) – each equally deserving of obedience."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "God the Father"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that God the Father, the first person of the Trinity, orders and disposes all things according to his own purpose and grace (Ps 145:8-9, 1 Cor 8:6). He is the creator of all things (Gen 1:1-31, Eph 3:9). As the only absolute and omnipotent ruler of the universe, he exercises his sovereignty over creation, providence and redemption (Ps 103:19, Rom 11:36). His fatherhood concerns both his function within the Trinity and his relationship with mankind. As creator, he is the Father of all men (Eph 3:15), but he is the spiritual Father of believers only (Rom 8:14, 2 Cor 6:18). He has decreed for his own glory all things that come to pass (Eph 1:11). He continually upholds, directs and governs all creatures and all events (1 Chr 29:11). Although sovereign, he is not the author of sin and does not approve of it (Hab 1:13), and he does not diminish the responsibility of the beings he has created, endowed with a moral sense and with intelligence (1 Pet 1:17). In his grace, he chose his own from eternity past (Eph 1:4-6); he delivers from sin all who come to him through Jesus Christ; he adopts as his children all who come to him and becomes, by adoption, a Father to all his own (John 1:12, Rom 8:15, Gal 4:5, Heb 12:5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "God the Son"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Jesus Christ, the second person of the Trinity, possesses all the divine perfections, and in them is equal and consubstantial with the Father, co-eternal with him (John 10:30, 14:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that it is through his Son Jesus Christ that God the Father created “the heavens and the earth and all that is in them” according to his own will, and that it is also through him that all things hold together and function (John 1:3, Col 1:15-17, Heb 1:2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that in the incarnation (God made man) Christ gave up only his divine prerogatives, but abandoned nothing of his divine essence, either in degree or in kind. In his incarnation, the second person of the Trinity, although existing from all eternity, took on all the essential characteristics of humanity and thus became the God-man (Phil 2:5-8, Col 2:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Jesus Christ represents humanity and deity in indivisible oneness (Mic 5:2, John 5:23, 14:9-10, Col 2:9)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that our Lord Jesus Christ was born of a virgin (Isa 7:14, Matt 1:23, 25, Luke 1:26-35), that he was God incarnate (John 1:1, 14) and that the purpose of the incarnation was to reveal God (John 1:18), to redeem men and to reign over the kingdom of God (Ps 2:7-9, Isa 9:6, John 1:29, Phil 2:9-11; Heb 7:25-26, 1 Pet 1:18-19)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that our Lord Jesus Christ accomplished our redemption by shedding his blood and dying as a sacrifice on the cross. His death was voluntary, substitutionary, propitiatory and redemptive (John 10:15/18, Rom 3:24-25, 5:8, 1 Pet 2:24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, on the basis of the efficacy of the death of our Lord Jesus Christ, the believing sinner is freed from the punishment, from the power and, one day, from the very presence of sin; he is declared righteous, receives eternal life and is adopted into the family of God (Rom 3:25, 5:8-9, 2 Cor 5:14-15, 1 Pet 2:24, 3:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that our justification is assured by the literal, physical resurrection of Christ from the dead, and that he is now at the right hand of the Father, from where he intercedes for us as advocate and high priest (Matt 28:6, Luke 24:38-39, Acts 2:30-31, Rom 4:25, 8:34, Heb 7:25, 9:24, 1 John 2:1)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, by the resurrection of Jesus Christ, God confirmed the deity of his Son (Rom 1:4) and gave proof that he had accepted Christ’s atoning work on the cross. The bodily resurrection of Jesus also guarantees the future resurrection life of all believers (John 5:26-29, 14:19, Rom 4:25, 6:5-10, 1 Cor 15:20, 23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Jesus Christ will return to receive to himself the Church, which is his body, at the rapture, and that, returning with her in glory, he will establish his thousand-year kingdom on earth (Acts 1:9-11, 1 Thess 4:13-18, Rev 20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Jesus Christ is the only one through whom God will judge all men (John 5:22-23): believers (1 Cor 3:10-15; 2 Cor 5:10), the people living on the earth at the time of his return in glory (Matt 25:31-46), and those who have died in unbelief, before the great white throne (Rev 20:11-15). As the mediator between God and men (1 Tim 2:5), head of the Church, which is his body (Eph 1:22, 5:23, Col 1:18), and universal king who will sit on the throne of David (Isa 9:6-7, Ezek 37:24-28, Luke 1:31-33), Christ is the supreme judge of all who refuse to place their trust in him as Lord and Savior (Matt 25:14-46, Acts 17:30-31)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "God the Holy Spirit"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Holy Spirit is a divine person, eternal, uncreated, possessing all the attributes of personality and of deity, including intellect (1 Cor 2:10-13), emotions (Eph 4:30), will (1 Cor 2:11), eternity (Heb 9:14), omnipresence (Ps 139:7-10), omniscience (Isa 40:13-14), omnipotence (Rom 15:13) and truthfulness (John 16:13). In all the divine attributes, he is equal and consubstantial with the Father and the Son (Matt 28:19, Acts 5:3-4, 28:25-26, 1 Cor 12:4-6, 2 Cor 13:14, cf. Jer 31:31-34 with Heb 10:15-17.)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that his work consists in carrying out the divine will in relation to all mankind. We can recognize his sovereign activity in creation (Gen 1:2), the incarnation (Matt 1:18), written revelation (2 Pet 1:20-21) and the work of salvation (John 3:5-7)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that a unique work of the Holy Spirit in this world began at Pentecost, when he came from the Father, as Christ had promised (John 14:16-17, 15:26), to begin and bring to completion the building up of the body of Christ. His activity includes convicting the world of sin, of righteousness and of judgment, glorifying the Lord Jesus Christ and transforming believers into the image of Christ (John 16:7-9; Acts 1:5, 2:4, Rom 8:29, 2 Cor 3:18, Eph 2:22)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Holy Spirit is the supernatural and sovereign agent of regeneration, who baptizes all believers into the body of Christ (1 Cor 12:13). The Holy Spirit indwells believers, sanctifies them, instructs them, fills them with power for service and seals them for the day of redemption (Rom 8:9-11, 2 Cor 3:6, Eph 1:13)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Holy Spirit is the divine teacher who guided the apostles and prophets into all truth as they wrote down God’s revelation, the Bible (2 Pet 1:19-21). The Holy Spirit dwells in every believer from the day that believer accepted salvation, and it is the duty of all who are born of the Spirit to let themselves be taught, guided and filled by him (controlled by him; Rom 8:9-11; Eph 5:18, 1 John 2:20-27)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Holy Spirit distributes his spiritual gifts to the Church. The Holy Spirit does not glorify himself, nor does he glorify his gifts by ostentatious displays; he glorifies Christ by bringing to fulfillment his work of redeeming the lost and of building up believers in the most holy faith (John 16:13-14, Acts 1:8, 1 Cor 12:4-11, 2 Cor 3:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe, in this regard, that God the Holy Spirit is sovereign in the distribution of his gifts for the equipping of the saints, and that speaking in tongues and the working of signs and miracles in the days of the early Church were intended to point to and authenticate the apostles as revealers of divine truth; they were never intended to become characteristic of the lives of believers (1 Cor 12:4-11, 13:8-10; 2 Cor 12:12, Eph 4:7-12, Heb 2:1-4)."
+        }
+      ]
+    },
+    {
+      "titre": "Man",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that man was directly and immediately created by God in his image and likeness. Man was created free of sin, with a rational nature, intelligence, will and moral responsibility to God (Gen 2:7, 15-25, Jas 3:9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that in creating man, God intended that man should glorify him, enjoy his intimacy and live in obedience to his will, so as to accomplish his purpose in the world (Isa 43:7, Col 1:16 Rev 4:11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, through the sin represented by Adam’s disobedience to the revealed will and Word of God (Gen 2:16-17), man lost his innocence, incurred the penalty of spiritual and physical death (Gen 3:1-19), and became subject to the wrath of God (John 3:36; Rom 3:23); he also became fundamentally corrupt and utterly incapable of choosing or doing what is acceptable in God’s sight without divine grace (Rom 3). Unable to recover by himself, man is hopelessly lost (6:23, 1 Cor 2:14). His salvation is therefore wholly a gift of God’s grace through the redemptive work of our Lord Jesus Christ (Eph 2:1-3, 1 Tim 2:13-14, 1 John 1:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, since all men were in Adam, a nature corrupted by Adam’s sin has been passed on to all men of all ages, Jesus Christ being the only exception, since he was not begotten by the seed of man (Luke 1:34-35). All men are thus sinners by nature, by choice and by divine declaration (Ps 14:1-3, Jer 17:9, Rom 3:9-18, 23; 5:10-12)."
+        }
+      ]
+    },
+    {
+      "titre": "Salvation",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that salvation is a gift of God’s grace granted to man on the basis of the redemption accomplished by Jesus Christ – the price of his shed blood — and not on the basis of human merit, sacramental rites or works (John 1:12, Eph 1:4-7; 2:8-10, 1 Pet 1:18-19)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Election"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that election is the act of God by which, before the foundation of the world, he chose in Christ those whom he regenerates, saves and sanctifies in his grace (Rom 8:28-30, Eph 1:4-11, 2 Thess 2:13, 2 Tim 2:10, 1 Pet 1:1-2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that this sovereign election does not contradict or cancel out man’s responsibility to repent and to believe in Christ as Savior and Lord (Ezek 18:23, 32, 33:11, John 3:18-19, 36, 5:40, 2 Thess 2:10-12, Rev 22:17). Nevertheless, since sovereign grace includes the means of receiving the gift of salvation as well as the gift itself, sovereign election will bring about what God decides. All whom the Father calls to himself will come to faith, and all who come to faith will be received by the Father (John 6:37-40, 44; Acts 13:48; Jas 4:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the unmerited favor that God grants to totally depraved sinners is not tied to any initiative on their part, nor to God’s anticipation of what they might decide by themselves, but is tied solely to his sovereign grace and his mercy (Eph 1:4-7, Titus 3:4-7, 1 Pet 1:2,)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that election should not be regarded as based solely on an abstract or random sovereignty. God is truly sovereign, but he exercises this sovereignty in harmony with his other attributes, in particular his omniscience, his justice, his holiness, his wisdom, his grace and his love (Rom 9:11-16). This sovereignty will always exalt the will of God in a way that is totally consistent with his character as revealed in the life of our Lord Jesus Christ (Matt 11:25-28, 2 Tim 1:9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Regeneration"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that regeneration is a spiritual work of the Holy Spirit by which the divine seed and life are given (John 3:3-8, Titus 3:5). This work is instantaneous and accomplished solely by the power of the Holy Spirit, through the instrument of the Word of God (John 5:24; 1 Pet 1:23), when the repentant sinner, convicted by the Holy Spirit, accepts by faith the divine gift of salvation. True regeneration is shown by fruits worthy of repentance, such as right attitudes and conduct. Good works are its proof and its fruit (1 Cor 6:19-20, Eph 5:17-21, Phil 2:12b, Col 3:12-17, 2 Pet 1:4-11). This obedience makes the believer more and more conformed to the image of our Lord Jesus Christ (2 Cor 3:18). Such conformity reaches its climax in the glorification of the believer at the return of Christ (Rom 8:16-17, 2 Pet 1:4, 1 John 3:2-3)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Justification"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that justification is an act of God (Rom 8:30, 33) by which he declares righteous those who, through faith in Christ, repent of their sins (Luke 13:3, Acts 2:38, 3:19, 11:18, Rom 2:4, 2 Cor 7:10, Isa 55:6-7) and confess him as their sovereign Lord (Rom 10:9-10, 1 Cor 12:3, 2 Cor 4:5, Phil 2:11). This righteousness is distinct from any virtue or work of man’s own (Rom 3:20, 4:6); it involves the transfer of all our sins to Christ (Col 2:14; 1 Pet 2:24) and the imputation to us of the righteousness of Christ (1 Cor 1:2, 30, 6:11, 2 Cor 5:21). God can thus be “just while justifying the one who has faith in Jesus”. (Rom 3:26)"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Sanctification"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that every believer is sanctified (set apart) to God by justification. He is therefore declared holy and recognized as such. This sanctification is an instantaneous sanctification linked to a status, and must not be confused with progressive sanctification. It concerns the believer’s position, not his walk or his present condition (Acts 20:32, 1 Cor 1:2, 30, 6:11, 2 Thess 2:13, Heb 2:11, 3:1, 10:10, 14, 13:12, 1 Pet 1:2)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that there is also a progressive sanctification through the work of the Holy Spirit. The believer becomes more and more like Christ by obeying the Word of God and by letting himself be filled with the power of the Holy Spirit. He can live an always holy life in conformity with the will of God and become more and more like our Lord Jesus Christ (John 17:17, 19, Rom 6:1-22; 2 Cor 3:18, 1 Thess 4:1-4, 5:23)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In this regard, we believe that every saved person is engaged in a daily conflict – the new creation in Christ doing battle against the flesh – but has adequate means to win the victory, through the power of the indwelling Holy Spirit. The struggle nevertheless continues throughout this earthly life without ever really coming to an end. Any claim that sin is eradicated in this life is unscriptural. The eradication of sin is not possible, but the Holy Spirit grants victory over sin (Gal 5:16-25, Eph 4:22-24, Phil 3:12, Col 3:9-10, 1 Pet 1:14-16, 1 John 3:5-9)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Security"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that all the redeemed, once saved, are kept by the power of God and are thus secure in Christ forever (John 5:24, 6:37-40; 10:27-30, Rom 5:9-10, 8:1, 31-39, 1 Cor 1:4-9, Eph 4:30, Heb 7:25, 13:5, 1 Pet 1:4-5, Jude 24)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Christians have the privilege of enjoying the assurance of their salvation through the inner witness given by the Holy Spirit in agreement with the Word of God (Rom 8:15-16; 1 John 5:12-13); this Word, however, clearly forbids using Christian liberty as an excuse for leading a sinful and immoral life (Rom 6:15-22, 13:13-14, Gal 5:13, 16-17, 25-26, Titus 2:11-14)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Separation"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Old and New Testaments clearly call us to separate ourselves from sin, and that, according to a clear teaching of the Scriptures, in the last days apostasy and materialism will increase in this world (2 Cor 6:14-7:1, 2 Tim 3:1-5, 2 Thess 2:3, 10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that all believers must live in such a way as to show their adoring love for God, so as not to bring discredit on our Lord and Savior, out of gratitude for the unmerited grace that God has granted them and because our God of glory is truly entitled to total consecration. We also believe that God has commanded us to renounce all association with religious apostasy and with all the evil practices of the world (Rom 12:1-2, 1 Cor 5:9-13, 2 Cor 6:14-7:1; 1 John 2:15-17, 2 John 9-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that this separation must lead believers to cling to our Lord Jesus Christ (2 Thess 1:11-12, Heb 12:1-2), and we affirm that the Christian life is a joyful life of righteousness and obedience (Matt 5:2-12; Phil 2:17; 4:4) shown by a constant pursuit of holiness (Rom 12:1-2, 2 Cor 7:1, Heb 12:14; Titus 2:11-14; 1 John 3:1-10)."
+        }
+      ]
+    },
+    {
+      "titre": "The Church",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "We believe that all who place their faith in Jesus Christ are immediately joined by the Holy Spirit to the spiritual body that is the Church (1 Cor 12:12-13), the bride of Christ (2 Cor 11:2, Eph 5:23-32, Rev 19:7-8), who is her head (Eph 1:22, 4:15, Col 1:18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the formation of the Church, the body of Christ, began on the day of Pentecost (Acts 2:1-21, 38-47) and will be completed at the coming of Christ for his own, at the rapture (1 Cor 15:51-52, 1 Thess 4:13-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Church is thus a unique spiritual organism created by Christ and made up of all born-again believers (Eph 2:11-3:6). The Church is distinct from Israel (1 Cor 10:32); she is a mystery kept secret until our age (Eph 3:1-6, 5:32)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the planting of local Churches is clearly taught and defined in the writings of the New Testament (Acts 14:23, 27, 20:17, 28, Gal 1:2, Phil 1:1, 1 Thess 1:1, 2 Thess 1:1) and that the members of the spiritual body of Christ are encouraged to gather together in local assemblies (1 Cor 11:18-20, Heb 10:25)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the supreme authority of the Church is Christ (Eph 1:22, Col 1:18) and that it is his sovereignty that governs the assignment of responsibilities and gifts, order, discipline and worship within her, in accordance with the teachings of Scripture. The officers whom the Bible designates as serving under the authority of Christ at the head of the assembly are the elders (men also called bishops, pastors and teachers, (Acts 20:28, Rom 12:7; Eph 4:11) and the deacons. Both of these groups must meet the biblical requirements (1 Tim 3:1-13, Titus 1:5-9, 1 Pet 5:1-5)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that these leaders carry out their task of leading or directing as servants of Christ (1 Tim 5:17-22) and have his authority to direct the Church. The assembly must submit to their leadership in accordance with the spirit of the Bible (Heb 13:7, 17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe in the importance of making disciples (Matt 28:19-20, 2 Tim 2:2), in the mutual accountability of believers (Matt 18:15-17), and in the necessity of exercising discipline, in accordance with the standards of Scripture, toward members of the assembly who sin (Matt 18:15-22; Acts 5:1-11, 1 Cor 5:1-13, 2 Thess 3:6-15, 1 Tim 1:19-20; 5:20, Titus 1:10-16; 3:10-11; Rom 16:17)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe in the autonomy of the local Church, in its independence from all external authority and control. It has the right to govern itself, free from interference by any hierarchy of individuals or organizations (Titus 1:5). In accordance with Scripture, we declare that it is right for true Churches to cooperate with one another in presenting and propagating the faith. Local Churches, however, should be the sole judges, through their pastors and their interpretation and application of Scripture, of the limits and the form of their cooperation (Acts 15:19-31, 20:28, 1 Cor 5:4-7, 13, 1 Pet 5:1-4)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the purpose of the Church is to glorify God (Eph 3:21) by growing in the faith (Eph 4:13-16), by teaching the Word (2 Tim 2:2, 15; 3:16-17), by living in fellowship (Acts 2:47, 1 John 1:3), by observing the ordinances (Luke 22:19, Acts 2:38-42) and by proclaiming and communicating the Gospel to the whole world (Matt 28:19, Acts 1:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe in the call of all the saints to serve (1 Cor 15:58, Eph 4:11ff, Rev 22:12). We believe in the necessary cooperation of the Church with God as he accomplishes his purpose in the world. To that end, he grants spiritual gifts to the Church. First, he gives chosen people to equip the saints for the work of ministry (Eph 4:7-12), but he also gives unique and specific spiritual abilities to each member of the body of Christ (Rom 12:5-8, 1 Cor 12:4-31, 1 Pet 4:10-11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that there were two kinds of gifts granted to the early Church: the miraculous gifts of divine revelation, knowledge, healing and tongues, given temporarily in the apostolic age for the purpose of confirming the authenticity of the apostles’ message (Heb 2:3-4, 2 Cor 12:12), and the gifts of service, granted to equip believers for mutual edification. Since the revelation of the New Testament is now complete, Scripture becomes the only proof of the authenticity of a man’s message. The confirming miraculous gifts are no longer necessary to validate a man or his message (1 Cor 13:8-12); God’s sovereignty nevertheless remains the rule. Miraculous gifts are not a sure sign of God, and can even be counterfeited by Satan to deceive believers (Matt 7:22-23; 24:24; 2 Cor 11:14; 2 Thess 2:9). The only gifts in operation today are those that are not tied to revelation and that equip for edification (Rom 12:6-8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that no one possesses the gift of healing today, but that God hears the prayer offered in faith and answers it according to his sovereignty, his particular and perfect will, for the sick or suffering person (Luke 18:1-8, John 5:7-9, 2 Cor 12:6-10, Jas 5:13-16, 1 John 5:14-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The symbols"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that two symbolic ordinances have been entrusted to the local Church: baptism and the Lord’s Supper (Acts 2:38-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Baptism"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Since the word “baptism” means “immersion”, we believe in the necessity of the total immersion of the believer. This mode of baptism is the only one taught and practiced in the Scriptures (Matt 28:19; John 3:23; Acts 2:38-41; Acts 8:36-39; Acts 10:47-48; 1 Pet 3:21). It is the solemn and beautiful testimony of a believer who shows his faith in the crucified, buried and risen Savior, and proclaims his union with him in his death to sin and in his resurrection to a new life (Rom 6:1-11; Gal 3:26-27; Col 2:12). It is also a sign of fellowship and identification with the visible body of Christ (Acts 2:41-42)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The Lord’s Supper, or the Supper, or the Lord’s Meal"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the Lord’s Supper is the commemoration and proclamation of the Lord’s death until he comes again. It should always be preceded by self-examination. A person who lives in sin, who eats and drinks without discerning the body of the Lord, brings judgment upon himself (1 Cor 11:23-32). We also believe that, although the elements of the Lord’s Supper only represent the body and blood of Christ, this Lord’s Meal is nevertheless a real communion with the risen Christ; he is present in a unique way and associates himself with his people. (1 Cor 10:16-22)."
+        }
+      ]
+    },
+    {
+      "titre": "Angels",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Holy angels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe in the existence of angels, who possess an intelligence and a power superior to those of man in his present state (Ps 8:5; Heb 2:7)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that angels are created beings and must therefore not be worshiped (Rev 19:10; 22:8-9). Although they represent a higher order in the creation of man, they were created to serve God and to worship him (Luke 2:9-14, Heb 1:6-7, 14, 2:6-7, Rev 5:11-14)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that God uses his holy angels to carry out his judgments (2 Sam 24:16; 2 Kgs 19:35; Zech 1:7-12), as well as to minister on behalf of the children of God (Gen 28:12; 48:16; Isa 63:9; Luke 1:11ff; 1:26ff; Luke 22:43; Acts 12:7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Fallen angels"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Satan is a created angel and the author of sin. He incurred God’s judgment because he rebelled against his Creator (Isa 14:12-17; Ezek 28:11-19), drew several angels with him in his fall (Matt 25:41; Rev 12:1-4) and introduced sin into the human race by tempting Eve (Gen 3:1-15)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that Satan is the declared enemy of God and of man (Isa 14:13-14, Matt 4:1-11, Rev 12:9-10), the prince of this world, defeated by the death and resurrection of Jesus Christ (John 12:31-32; Rom 16:20; Col 2:15, 1 John 3:8, Heb 2:14-15), and that he will be punished eternally in the lake of fire (Isa 14:12-17, Ezek 28:11-19, Matt 25:41, Rev 20:10)."
+        }
+      ]
+    },
+    {
+      "titre": "The last times",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Death"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that physical death involves no loss of our immaterial consciousness (Luke 16:24-31; Rev 6:9-11), that there is a separation of soul and body (Eccl 12:9; Jas 2:26), and that the soul of the redeemed passes immediately into the presence of Christ (Luke 23:43, 2 Cor 5:8, Phil 1:23). For the redeemed, this separation will last until the rapture (1 Thess 4:13-17), which constitutes the first resurrection (Rev 20:4-6), the moment when our soul and our body will be reunited to be glorified forever with our Lord (1 Cor 15:35-44, 50-54, Phil 3:21). Until that moment, the souls of the redeemed remain in joyful fellowship with our Lord Jesus Christ (2 Cor 5:8)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe in the bodily resurrection of all men (Dan 12:2; John 5:28-29 Rev 20:6, 13-15): those who are saved, to eternal life (John 6:39-40, Rom 8:10-11, 19-23, 2 Cor 4:14), and those who are not saved, to eternal judgment and punishment (Matt 25:41; 2 Thess 1:8-9)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the souls of those who die without having accepted salvation are kept for punishment until the final resurrection (Luke 16:19-26; Rev 20:13-15), when the soul and the resurrected body will be reunited (John 5:28-29). They will then appear before the great white throne (Rev 20:11-13) and will be cast into the lake of fire (Matt 25:41-46; Rev 20:10, 14-15), cut off forever from the life of God, which will be the second death, eternal this time (Matt 25:41-46, 2 Thess 1:7-9; Rev 21:8)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The rapture of the Church"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that before the seven-year tribulation, our Lord Jesus Christ will return in person, physically (1 Thess 4:16, Titus 2:13), to take his Church up from this earth (John 14:1-3, 1 Cor 15:51-53, 1 Thess 4:15-5:11) and to reward believers according to their works (1 Cor 3:11-15, 2 Cor 5:10). After that, he will return with all his saints (2 Thess 1:10)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The tribulation period"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that immediately after the rapture of the church (John 14:1-3, 1 Thess 4:13-18), God will exercise his righteous judgment on an unbelieving world (Jer 30:7, Dan 9:27, 12:1, 2 Thess 2:7-12, Rev 16), and that his judgments will reach their climax at the return of Christ in glory to the earth (Matt 24:27-31, 25:31-46, 2 Thess 2:7-12; Rev 19). At that time, the saints of the Old Testament and of the tribulation period will be raised, and the living will be judged (Dan 12:2-3, Rev 20:4-6). This period includes the 70th week of Daniel’s prophecy (Dan 9:24-27, Matt 24:15-31, 25:31-46)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The second coming and the 1000-year reign"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that after the tribulation period, Christ will come to earth to occupy the throne of David (Matt 25:31, Luke 1:32-33, Acts 1:10-11, 2:29-30) and to establish his messianic kingdom of 1000 years on earth (Rev 20:1-7). During this time, the resurrected saints will reign with him over Israel and over all the nations of the earth (Ezek 37:21-28, Dan 7:17-22, Rev 19:11-16). This reign will be preceded by the overthrow of the Antichrist and the false prophet and by the removal of Satan from the world (Dan 7:26, Rev 20:1-10)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the kingdom itself will be the fulfillment of God’s promise to the Israelites (Isa 65:17-25, Ezek 37:21-28, Zech 8:1-17) to restore to them the land they had lost because of their disobedience (Deut 28:15-68). This disobedience resulted in their being temporarily set aside (Matt 21:43, Rom 11:1-26), but a revival will come about for them through their repentance (Zech 12:10), and they will enter the land of blessings (Jer 31:34, Ezek 36:22-32, Rom 11:25-29)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that the period in which our Lord reigns will be characterized by harmony, justice, peace, uprightness and long life (Isa 11, 65:17-25, Ezek 36:33-38), and will end when Satan is released (Rev 20:7)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "The judgment of the lost"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that, once released at the end of Christ’s millennial reign (Rev 20:7), Satan will deceive the nations of the earth and gather them to fight once again against the saints and the beloved city; it is then that he and his army will be devoured by fire from heaven (Rev 20:9). He will then be cast into the lake of fire and sulfur (Matt 25:41, Rev 20:10), while Christ, who is the judge of all men (John 5:22), will raise great and small and judge them before the great white throne (Rev 20:11)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that this resurrection of the lost for judgment will be a physical resurrection. After their judgment (John 5:29), they will be cast into the lake of fire for conscious and eternal punishment (Matt 25:41, Rev 20:11-15)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Eternity"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "We believe that at the end of the millennium, after the temporary release of Satan and the judgment of unbelievers (2 Thess 1:9, Rev 20:7-15), those who are saved will enter an eternal state of glory with God. Then the elements of this earth will be dissolved (2 Pet 3:10) and replaced by a new earth in which righteousness will dwell (Isa 51:16; 65:17; 66:22; 2 Pet 3:13; Rev 21:1; Eph 5:5, Rev 20:15, Rev 21 and 22). Then the heavenly city will come down out of heaven (Rev 21:2) and will be the place where the saints will dwell, where they will enjoy forever intimacy with God and with one another (John 17:3, 24, Rev 21 and 22). Our Lord Jesus Christ, having accomplished his redemptive mission, will then hand over the kingdom to God the Father (1 Cor 15:23-28), so that the triune God may reign forever over the whole universe (1 Cor 15:28)."
+        }
+      ]
+    }
+  ]
+}

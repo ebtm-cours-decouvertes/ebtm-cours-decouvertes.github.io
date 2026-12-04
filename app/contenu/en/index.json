@@ -1,0 +1,97 @@
+{
+  "lecons": [
+    {
+      "numero": 1,
+      "titre": "The Plan of Salvation",
+      "fichier": "01-plan-du-salut.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 2,
+      "titre": "Following the Master",
+      "fichier": "02-suivre-le-maitre.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 3,
+      "titre": "A Transformed Life",
+      "fichier": "03-une-vie-transformee.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 4,
+      "titre": "Baptism",
+      "fichier": "04-le-bapteme.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 5,
+      "titre": "What About Trials?",
+      "fichier": "05-et-les-epreuves.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 6,
+      "titre": "Reading the Bible",
+      "fichier": "06-lire-la-bible.json",
+      "nbQuestions": 8
+    },
+    {
+      "numero": 7,
+      "titre": "Prayer",
+      "fichier": "07-la-priere.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 8,
+      "titre": "Christian Witness",
+      "fichier": "08-le-temoignage-chretien.json",
+      "nbQuestions": 7
+    },
+    {
+      "numero": 9,
+      "titre": "Joining a Church",
+      "fichier": "09-se-joindre-a-une-eglise.json",
+      "nbQuestions": 9
+    },
+    {
+      "numero": 10,
+      "titre": "The EBTM and Me",
+      "fichier": "10-l-ebtm-et-moi.json",
+      "nbQuestions": 0
+    }
+  ],
+  "figures": [
+    "logo-association-baptiste.png",
+    "logo-ebtm.png",
+    "origine-autres-religions.png",
+    "origine-christianisme.png",
+    "trinite.png"
+  ],
+  "documents": [
+    {
+      "numero": 1,
+      "slug": "confession-de-foi",
+      "titre": "Confession of Faith",
+      "fichier": "01-confession-de-foi.json"
+    },
+    {
+      "numero": 2,
+      "slug": "statuts-de-l-association",
+      "titre": "Statutes of the Association",
+      "fichier": "02-statuts-de-l-association.json"
+    },
+    {
+      "numero": 3,
+      "slug": "reglement-interieur",
+      "titre": "Internal Regulations",
+      "fichier": "03-reglement-interieur.json"
+    },
+    {
+      "numero": 4,
+      "slug": "principes-ecclesiastiques",
+      "titre": "Ecclesiastical Principles",
+      "fichier": "04-principes-ecclesiastiques.json"
+    }
+  ]
+}

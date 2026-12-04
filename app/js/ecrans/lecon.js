@@ -10,6 +10,7 @@ import {
   retirerDeLAttente,
   stockageIndisponible,
 } from "../donnees/enregistrement.js";
+import { cheminFigure } from "../donnees/langue.js";
 import { equiperBandeau } from "../interface/bandeaux.js";
 import { ajusterHauteur } from "../interface/ecriture.js";
 import { rendreOngletsRangeables, reprendreLecture } from "../interface/lecture.js";
@@ -31,7 +32,7 @@ import { retourNotes } from "../notes/liste.js";
 import { montrerNoteDansLecon, peindreNotes } from "../notes/passages.js";
 import { deuxChiffres, echapper, html, insecable } from "../outils/html.js";
 import { LOUPE } from "../outils/icones.js";
-import { enumerer, t } from "../outils/textes.js";
+import { enumerer, langueCourante, t } from "../outils/textes.js";
 
 const ONGLETS = ["lecture", "versets", "questions"];
 
@@ -217,7 +218,7 @@ export function rendreBloc(bloc, adresse) {
     case "figure":
       return html`<figure class="figure">
           <button type="button" class="figure__bouton" aria-label="${t("lecon.agrandirImage")}">
-            <img src="contenu/figures/${echapper(bloc.fichier)}" alt="${echapper(bloc.texte)}" loading="lazy"
+            <img src="${echapper(cheminFigure(bloc.fichier))}" alt="${echapper(bloc.texte)}" loading="lazy"
               ${bloc.largeur ? `width="${bloc.largeur}" height="${bloc.hauteur}"` : ""} />
             <span class="figure__loupe">${LOUPE}</span>
           </button>
@@ -239,7 +240,7 @@ function rendreVersets(lecon) {
           <article class="verset-carte" data-texte="${echapper(verset.texte)}">
             <p class="verset-carte__reference">${echapper(verset.reference)}</p>
             <p class="verset-carte__texte" id="verset-texte-${i}">${echapper(verset.texte)}</p>
-            ${verset.source === "Segond 1910" ? html`<p class="verset-carte__source">${t("versets.sourceSegond")}</p>` : ""}
+            ${verset.source === "Segond 1910" && langueCourante() === "fr" ? html`<p class="verset-carte__source">${t("versets.sourceSegond")}</p>` : ""}
             <div class="groupe-boutons" role="group" aria-label="${t("versets.modes.nom")}">
               <button class="bouton-choix" data-mode="complet" aria-pressed="true">${t("versets.modes.complet")}</button>
               <button class="bouton-choix" data-mode="lettres" aria-pressed="false">${t("versets.modes.lettres")}</button>

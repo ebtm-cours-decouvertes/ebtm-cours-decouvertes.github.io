@@ -1,3 +1,4 @@
+import { langueCourante } from "../outils/textes.js";
 import { chargerJson } from "./contenu.js";
 import { enregistrerEtat, etat } from "./enregistrement.js";
 
@@ -30,4 +31,15 @@ export function choisirLangue(code) {
   if (!langues.some((l) => l.code === code)) return;
   etat.langue = code;
   if (enregistrerEtat()) location.reload();
+}
+
+export function cheminFigure(fichier) {
+  const langue = langues.find((l) => l.code === langueCourante());
+  const traduite = langue && Array.isArray(langue.figures) && langue.figures.includes(fichier);
+  return traduite ? `contenu/${langue.code}/figures/${fichier}` : `contenu/figures/${fichier}`;
+}
+
+export function aDesVersets(code) {
+  const langue = langues.find((l) => l.code === code);
+  return Boolean(langue && langue.versets);
 }

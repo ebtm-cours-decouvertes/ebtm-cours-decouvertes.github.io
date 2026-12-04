@@ -1,0 +1,205 @@
+{
+  "numero": 7,
+  "slug": "la-priere",
+  "titre": "Prayer",
+  "pages": "27-30",
+  "introduction": [
+    "When we hear about prayer, we cannot help thinking of certain very common (and very unappealing) clichés. We picture a religious ascetic kneeling in a dark corner of a room or walking the long corridors of a monastery, a book in hand or a rosary behind the back, diligently reading or repeating ready-made prayers, often scheduled at set times of the day.",
+    "Generally speaking, we will notice that prayer exists in one form or another in every religion. Even our secular society, which has got rid of God, has not been able to stop itself from filling the void thus left with practices that imitate prayer, such as meditation, yoga and relaxation, not to mention the occult and the invoking of the dead and of spirits.",
+    {
+      "type": "encadre",
+      "titre": "What is prayer?",
+      "texte": "Prayer is a presentation of our desires to God, in the name of Christ, for things agreeable to his will, accompanied by the confession of our sins and the expression of heartfelt gratitude for all his favors.\nFrom a catechism for children (1647)"
+    },
+    "This conception of prayer is very far from representing the biblical point of view. Prayer is above all the expression of our faith in God and of our dependence on him as our only savior; it is the expression of a loving relationship between the heavenly Father and his child. In this lesson, we look at the Christian practice of prayer by seeing first what it is not, and then what it is."
+  ],
+  "sections": [
+    {
+      "titre": "What prayer is not",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "A way of earning points"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In most religions, prayer is a meritorious work. Consciously or unconsciously, people pray to build up “points” with God and to be well thought of by him and by others. In this conception of prayer, the emphasis is on the number of hours spent in prayer, the length of the prayers, keeping to regular hours, repeating formulas, etc. Yet Jesus criticized this way of practicing prayer, showing that it leads to hypocrisy, superficiality and self-righteousness: *“When you pray, do not be like the hypocrites, who love to pray standing in the synagogues and on the street corners, to be seen by men”* (Matthew 6:5)."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "A way of informing God"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Others consider prayer to be a briefing session to keep God up to date on the affairs and needs of life. But in Matthew 6:8, Jesus tells us: *“Do not be like them; for your Father knows what you need before you ask him.”* God is not bound by the content of our prayers. Fortunately, his provision and his answer do not depend on a perfect wording. Sometimes, in fact, *“we do not know what we ought to ask for in our prayers”* (Romans 8:26); in that case, we can trust in God, who knows better than we do and who has promised to provide for all our needs. He loves to do *“infinitely more than all we ask or think”* (Ephesians 3:20)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Of course, the other extreme would be to say, “Why pray if God already knows?” If God does not need to be informed, it is we who need to talk to him. It is for our good that God invites us to pray: *“Do not be anxious about anything; but in everything make your needs known to God by prayer and supplication, with thanksgiving. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Jesus Christ.”* (Philippians 4:6-7). This verse says that prayer is the antidote to anxiety, allowing it to be replaced by a supernatural peace."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "An ATM"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nor is prayer an “automatic blessing dispenser”. Many turn to prayer simply to get a situation sorted out to their liking. James exposes the tendency of the human heart: *“You ask, and you do not receive, because you ask wrongly, in order to satisfy your passions”* (James 4:3). In this scenario, God is of interest only as a repairman, like the genie in the lamp. But by praying this way, you run the risk of falling into idolatry, by preferring God’s gifts to God himself. It can also lead to disappointment, if God does not sort out the situation as hoped. (Could it be that he has something better in store for us?)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "To avoid falling into this wrong conception of prayer, Jesus gave us several principles for knowing what it is right to ask for:"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Ask in his name (John 14:13-14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Our prayers are presented to God “in the name of Jesus”. Praying in the name of Christ is not a magic formula like *“Open sesame!”*, but a way of recalling that we come to God through Jesus Christ (through his merits, through his victory). We want to ask for things that Jesus himself could ask for, things that will glorify him."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Ask according to his will (1 John 5:14)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "What makes our prayers pleasing to God is when we ask for things in keeping with his will and his promises. Where do we find God’s will? In his Word! *“If you abide in me, and my words abide in you, ask whatever you wish, and it will be granted to you”* (John 15:7). By studying the prayers of the Bible (those of the apostle Paul, for example, or the Psalms), we can adopt the same priorities and bring our requests into line with those that are inspired by God."
+        }
+      ]
+    },
+    {
+      "titre": "Prayer in the Bible",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "One day, the disciples asked Jesus: *“Lord, teach us to pray.”* That is our desire too. For this, we find in the Bible teachings about prayer, as well as examples of prayers."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "What should we pray for? A model prayer"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Jesus gave us a model prayer, commonly called the “Our Father”. This prayer was not meant to become a mechanical, ritual prayer, but to show us the things we should pray for."
+        },
+        {
+          "type": "verset",
+          "texte": "This is how you should pray: Our Father in heaven! May your name be hallowed; may your kingdom come; may your will be done on earth as in heaven. Give us today our daily bread; forgive us our offenses, as we also forgive those who have offended us; Do not lead us into temptation, but deliver us from the evil one. For yours is the kingdom, the power and the glory, for all ages. Amen!",
+          "reference": "Matthew 6:9-13"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Our Father in heaven*: When we have understood that God is our Father, this opens a new dimension to prayer. Prayer is not a mystical, mysterious or meritorious rite, but essentially a conversation between a child and a father who loves them."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*May your name be hallowed...*: These first sentences show the priorities we should adopt: God’s glory, his reign in our lives and his will."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Give us today our daily bread*: God invites us to make our needs known, including for simple, material things."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Forgive us our offenses*: This reminds us of our constant need for forgiveness. Having to forgive others forces us to apply the Gospel to our heart-- if I find it hard to forgive others, could it be that I have not really understood what Christ did for me on the cross?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Do not lead us into temptation...*: The Christian prays that God will keep him or her from sin and temptations. This reminds us of our weakness and of the reality of “the evil one” and of spiritual warfare (cf. Ephesians 6:11-18)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*For yours is the kingdom, the power and the glory, for all ages*: prayer always seeks to glorify God and to hope in him. Our requests are not in vain, since he is all-powerful and will find a way to glorify himself, whatever the situation."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "How should we pray?"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "As a general rule, when it comes to the way we pray, the Bible attaches much more importance to substance than to form. Even if we find people in the Bible kneeling, or with their hands raised toward heaven, it is above all the attitude of the heart that God looks at."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Individual prayer**: *“When you pray, go into your room, shut your door, and pray to your Father who is there in the secret place.”* (Matthew 6:6). Our prayer life will be richer if we give ourselves the means to have a quiet, regular time of prayer, without distraction."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "One day, Martin Luther’s barber took the liberty of asking him the following question: “Doctor Luther, how do you pray?” Martin Luther answered him with a letter that was published in 1535 under the title *A Simple Way to Pray, for a Good Friend*, which has become a classic text on prayer. According to Martin Luther, the secret of prayer is managing to turn our reading of and meditation on the Word into prayer. Drawing on the 10 commandments or the “Our Father”, he recommends to his barber his personal way of putting together a free prayer: I meditate on a verse, then I make it a subject of praise, then a subject of confession, then a subject of request. (Try his method with the following sentences: “Our Father in heaven” or “You shall not bear false witness against your neighbor.”)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Prayer in the assembly**: Prayer in the “secret place” is not the only way to pray. The New Testament also shows us Christians gathered together to pray. Observing the prayer life of a church is a good way to take the spiritual temperature of a church. When we gather to pray, it is not to impress others, but to encourage and build one another up."
+        },
+        {
+          "type": "encadre",
+          "texte": "Amen: a universal word (the same in all languages) that means “so be it, may this come to pass.”"
+        }
+      ]
+    },
+    {
+      "titre": "The prayers of Jesus",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "In the Gospels, we find Jesus himself, the Son of God, often in prayer. In the garden of Gethsemane in particular, he knew how to “watch and pray” to face the ordeal, while the other disciples slept. Instead of seeking only his own comfort, he prayed like this: *“Father, all things are possible for you; take this cup away from me! Yet not what I will, but what you will”* (Mark 14:36)."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "But Jesus gives us more than a perfect example; he gives us salvation. In the epistle to the Hebrews, he is compared to the high priest who prays for the salvation of his people: *“In the days of his flesh, he offered up prayers and supplications with loud cries and tears..., and he was heard because of his reverence”* (Hebrews 5:7), and now that he is risen, *“he is able to save completely those who draw near to God through him, since he always lives to intercede for them”* (Hebrews 7:25). In the end, it is not the quality of our prayers and our works that saves us, but the quality of his, always perfect and always effective."
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [
+    {
+      "reference": "Philippians 4:6",
+      "texte": "Do not be anxious about anything; but in everything make your needs known to God by prayer and supplication, with thanksgiving.",
+      "source": "livret"
+    },
+    {
+      "reference": "John 15:7",
+      "texte": "If you abide in me, and my words abide in you, ask whatever you wish, and it will be granted to you.",
+      "source": "livret"
+    }
+  ],
+  "questions": [
+    {
+      "numero": 1,
+      "texte": "Recite the verses: Philippians 4:6 & John 15:7",
+      "recitation": true
+    },
+    {
+      "numero": 2,
+      "texte": "In most religions, what is prayer for?"
+    },
+    {
+      "numero": 3,
+      "texte": "According to Philippians 4:6-7, what is the antidote to anxiety?"
+    },
+    {
+      "numero": 4,
+      "texte": "According to James, for what purpose do many people pray?"
+    },
+    {
+      "numero": 5,
+      "texte": "What priorities should we have in our prayer requests?"
+    },
+    {
+      "numero": 6,
+      "texte": "If we do not seem to get an answer to our prayers, what does that mean?"
+    },
+    {
+      "numero": 7,
+      "texte": "If prayer is addressed mainly to God, what is the point of praying in the assembly with others?"
+    },
+    {
+      "numero": 8,
+      "texte": "What is the point of combining prayer and the Word of God?"
+    },
+    {
+      "numero": 9,
+      "texte": "In the Old Testament, the high priest offered sacrifices and prayers for the people in order to intercede for them. Explain how Jesus perfectly fulfills this role before God for us."
+    }
+  ]
+}

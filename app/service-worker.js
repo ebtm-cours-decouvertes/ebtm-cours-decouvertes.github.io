@@ -1,4 +1,4 @@
-const VERSION = "2026-12-04-6";
+const VERSION = "2026-12-04-7";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -78,9 +78,13 @@ self.addEventListener("install", (evenement) => {
         const ajouter = (adresse) => cache.add(depuisServeur(adresse));
         const langues = await (await cache.match("./contenu/langues.json")).json();
         const suite = [];
-        for (const { code } of langues) {
+        for (const langue of langues) {
+          const { code } = langue;
           const dossier = `./contenu/${code}`;
-          if (code !== "fr") await Promise.allSettled(FICHIERS_D_UNE_LANGUE.map((f) => ajouter(`${dossier}/${f}`)));
+
+          suite.push(...(langue.figures || []).map((f) => ajouter(`${dossier}/figures/${f}`)));
+          const fichiers = FICHIERS_D_UNE_LANGUE.filter((f) => langue.versets || !f.startsWith("versets"));
+          if (code !== "fr") await Promise.allSettled(fichiers.map((f) => ajouter(`${dossier}/${f}`)));
           const reponse = await cache.match(`${dossier}/index.json`);
           if (!reponse) continue;
           const index = await reponse.json();

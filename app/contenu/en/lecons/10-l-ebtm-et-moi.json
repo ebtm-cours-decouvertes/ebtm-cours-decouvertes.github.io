@@ -1,0 +1,163 @@
+{
+  "numero": 10,
+  "slug": "l-ebtm-et-moi",
+  "titre": "The EBTM and Me",
+  "pages": "39-42",
+  "introduction": [
+    "In the previous lesson, we saw how important it is for a Christian to live out their faith within a local assembly. This study seeks to present a few characteristics of the EBTM as a church, so that each person can live out their role as a member of the church well, with its privileges and its responsibilities."
+  ],
+  "sections": [
+    {
+      "titre": "Our vision and our values",
+      "blocs": [
+        {
+          "type": "figure",
+          "fichier": "logo-ebtm.png",
+          "texte": "Church logo: the word “ebtm” in rounded purple letters, in which the t is replaced by a brush-painted cross, in a gradient from red to pink, that extends below the word. Underneath, a curved brown line, then the words “EGLISE BAPTISTE TOULOUSE MÉTROPOLE”.",
+          "largeur": 500,
+          "hauteur": 316
+        },
+        {
+          "type": "paragraphe",
+          "texte": "To help us move forward together, we have summed up the vision we have for our church in these words: **To make, through the Gospel, in greater Toulouse and in the world, disciples of Jesus Christ who celebrate the glory of God through their transformed lives and the joy of serving him as a church.**"
+        },
+        {
+          "type": "encadre",
+          "titre": "Our history",
+          "texte": "**1958**\nEglise Baptiste Toulouse **Centre**\n\n**1962** Place Wilson\n**1989** rue de la Concorde\n\n**2000**\nEglise Baptiste Toulouse **Minimes**\nave des Minimes\n\n**2015**\nEglise Baptiste Toulouse **Métropole**\nave des Etats-Unis"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "To fulfill this vision, we seek, with God’s help, to build together:"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "a church that proclaims and lives the Gospel passionately",
+            "a church that lives out authentic brotherly relationships",
+            "a church that celebrates God in enthusiastic praise",
+            "a church that is connected with its neighborhood and its city in order to do them good",
+            "a church that loves and studies the Bible in order to put it into practice",
+            "a church that is committed to missionary work near and far, sharing the love of God",
+            "a church that celebrates the biblical vision of marriage, family and singleness",
+            "a church that trains disciples who train disciples",
+            "a church that prays, that seeks God and that listens to him",
+            "a church that pursues holiness and conformity to Jesus Christ",
+            "a church that grows and plants other churches",
+            "a welcoming church that pursues excellence"
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "This vision and these values help us to define our identity, to set our goals and to measure our health. By taking these values to heart, each member contributes to the health and unity of the EBTM."
+        }
+      ]
+    },
+    {
+      "titre": "Our organization and how we function",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Congregationalist"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The EBTM aims to be a *congregationalist* church, since we believe that the final decision rests with the congregation (all the members), and not with a pope in Rome, a synod in Paris, an office in New York, or even a pastor in Toulouse. In the New Testament, we see that each church is run by its own members. We find several cases where important decisions (the choice of leaders, cases of discipline, the need to judge sound doctrine, etc.¹) were brought before all the members of the church, who, enlightened by the principles of the Word of God and led by the Holy Spirit, were to make a ruling."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "To function this way, it is obviously necessary to know who is part of the church and who is not (beyond those who may be present on Sunday morning). It would be unwise to ask a passing visitor or an unconverted person to take part in the leadership and ministries of the church. Hence the importance of the members of a church being truly born again, in agreement with the fundamental truths of the faith (see the **EBTM Confession of Faith**), and active in their participation."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "It is true that in France, churches are governed by association laws (with statutes, a board, general meetings, associations under the laws of 1901 and 1905, etc.) that are not found in the Bible. Grateful for the freedom of worship that exists, we try to do our best to *“render to Caesar what is Caesar’s and to God what is God’s”*, by submitting to the legal framework insofar as it allows us to function as God asks us to."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Meeting the council"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "The Lord has willed that churches should have leaders to lead and watch over the flock. Several passages (1 Timothy 3, Titus 1) describe the moral qualities required of leaders, in order to help the church choose them and appoint them. Our church functions with pastors, elders and deacons. Without being able to make an absolute distinction, it seems that pastors and elders have above all a role of teaching and spiritual leadership, while deacons deal more with practical and material matters."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "At the EBTM, we function with a council made up of pastors and elders. We have also appointed leaders, including deacons, for the various ministries of the church. This makes it possible to share responsibilities and to practice the wisdom of Proverbs 15:22: *“Plans fail for lack of an assembly that deliberates; but they succeed when there are many counselors.”*"
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Affiliated"
+        },
+        {
+          "type": "figure",
+          "fichier": "logo-association-baptiste.png",
+          "texte": "Logo of the Association Baptiste: a stylized B merged with a cross, the cross and the upper bowl in light blue, the lower bowl in red. To the right, on two lines in gray, “Association” then “baptiste”.",
+          "largeur": 537,
+          "hauteur": 232
+        },
+        {
+          "type": "paragraphe",
+          "texte": "So as not to isolate ourselves and turn in on ourselves, and to take to heart what God is doing elsewhere, our church is part of a union of churches, the Association Évangélique d’Églises Baptistes de Langue Française (www.associationbaptiste.org). The Association Baptiste itself is part of a network of evangelical churches and ministries called the Réseau FEF (Réseau Fraternel des Évangéliques de France, *www.reseaufef.com*). Brotherly fellowship with other Christians and other churches is important and biblical, so that we can encourage one another, help one another, pray for one another, and advance the Gospel in our country and in our world."
+        },
+        {
+          "type": "note",
+          "texte": "¹ Acts 6:1-6; Matthew 18:17; Acts 15:22"
+        }
+      ]
+    },
+    {
+      "titre": "Our moral commitment",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "By identifying with a local church, we make it clear to the members and the leaders that we intend to commit ourselves genuinely through our presence, through our offerings, through prayer and through service. Here is the moral commitment of the members of the EBTM, which reminds us of the kind of church life that pleases God:"
+        },
+        {
+          "type": "encadre",
+          "titre": "Moral commitment of the members of the EBTM",
+          "texte": "Having been brought by divine grace to repentance and to faith in Jesus Christ, to give ourselves to him, having been baptized on our profession of faith, in the name of the Father, of the Son and of the Holy Spirit, relying on the grace of the Lord, we renew our solemn and joyful commitment to one another:\n\n• We will work and pray to keep the unity of the Spirit in the bond of peace.\n\n• We will walk together in brotherly love, as befits the members of a Christian church; we will care for one another with tenderness, and we will watch over one another, faithfully exhorting one another and earnestly entreating one another when the occasion requires.\n\n• We will not abandon our assembly, and we will not neglect to pray for ourselves and for others.\n\n• We will seek to build up all those who are under our direction, correcting them and instructing them in the Lord, and setting an example of purity and love in order to bring to the Lord as many as possible of our relatives and friends.\n\n• We will rejoice in one another’s joys, and will try to bear one another’s burdens with tenderness and compassion.\n\n• We will seek, with God’s help, to live prudently in this world, remembering that we have been buried by baptism in order to come out of it “risen”. We are thus under obligation to live a new and holy life.\n\n• We will work together to ensure the continuity of the ministry of evangelism in this church, supporting its praise, its ordinances, its discipline and its sound doctrine. We will contribute joyfully and regularly to the support of the ministry, to the financial needs of the church, to the relief of the poor and to the spread of the Gospel among all nations.\n\n• We promise, if we should leave this church, to join as soon as possible another church where we can continue in the spirit of this commitment and in the principles of the Word of God.\n\nMay the grace of the Lord Jesus Christ, the love of God and the fellowship of the Holy Spirit be with us all. Amen."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Our participation in the life of the church"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Let us look more closely at some of the privileges and responsibilities of the member that are mentioned in this commitment."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "**Through our presence**: As a church, we have several opportunities to come together and to grow in our life with Christ. These meetings are prepared with the aim of giving us a complete “spiritual diet”: Sunday morning worship, fellowship and conversation during times together, neighborhood cell groups, regular evangelism, as well as training courses, special occasions, and even general meetings.",
+            "**Through our service**: God has given every Christian spiritual gifts through his Holy Spirit. He wants them to be developed and put into practice. We encourage every member to take part in a ministry or a service of the church, in order to be a blessing to others and to receive a blessing from others.",
+            "**Through prayer**: We must pray a great deal for our brothers in Christ, for our church, for our pastors and our deacons (Ephesians 6:18-20). This is what unites us and reminds us that we are on the same team.",
+            "**Through a pure life**: Once we become members of the local church, we represent it wherever we go. Because of this, the world judges Christ by looking at his body. What message do our life and our participation in the church send to the world?",
+            "**Through our financial support**: In 2 Corinthians 9:6-15, the Lord tells us that he wants only offerings that come from joyful and grateful hearts. God would not have needed us to pass on the Gospel; but he wanted to work with us in an eternal work. He gives us the power, the message, the Holy Spirit, the joy and everything we need, but he asks us to take part. As a church, we take care not to make constant appeals for money or to manipulate people into giving it, but we recognize that if Jesus spoke a lot about money, it is because the way we handle money often reflects the state of our heart and our faith. *“For where your treasure is, there your heart will be also.”*",
+            "**Through our obedience to and support of our leaders.** In today’s world, where rebellion and anarchy are real scourges, we often react against any thought of authority, whatever it may be. But in the church of God, authority has its place and is willed by God."
+          ]
+        },
+        {
+          "type": "verset",
+          "texte": "As for the collection for the saints... On the first day of the week, let each of you set aside at home whatever he can, according to his prosperity...",
+          "reference": "1 Corinthians 16:1-2"
+        },
+        {
+          "type": "encadre",
+          "titre": "The Christian and the tithe",
+          "texte": "Sometimes people come to see me as a pastor to talk about the “tithe”, that is, giving 10% of their annual income. They have noticed that the Old Testament commands believers several times to give the tithe. But the New Testament speaks much less of a precise amount. These people often ask me: “You don’t believe, do you, that we are absolutely obliged to give 10% today?” I shake my head to say no, and they sigh with relief. And then I continue: “I am going to tell you why I don’t believe the tithe is required in the New Testament era. Think about it. Have we received more, or less, of God’s revelation, of his truth and of his grace than the believers of the Old Testament?” Often, an awkward silence follows. “Are we more, or less, indebted to his grace than they were? Did Jesus give a tithe of his life and his blood to save us, or did he give everything?” The tithe is a minimum for a believer.\n*To go further:*\n*Counterfeit Gods, Tim Keller*\n*The Treasure Principle, by Randy Alcorn*"
+        }
+      ]
+    },
+    {
+      "titre": "The bond of perfection",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Paul says to the church in Colossae: *“But above all these things put on love, which is the bond of perfection.”* Indeed, the church life we have described in this lesson can be summed up in one word: love. As in marriage, love and fulfillment are greater because of the commitment of faithfulness promised by the spouses. Our commitment in the church is a way of loving others. This commitment will sometimes require sacrifice, but when we think of Jesus and what he has done for us, how could we not commit ourselves? *“This is my commandment: Love one another as I have loved you.”* (John 15:12)"
+        }
+      ]
+    }
+  ],
+  "versets_a_apprendre": [],
+  "questions": []
+}
