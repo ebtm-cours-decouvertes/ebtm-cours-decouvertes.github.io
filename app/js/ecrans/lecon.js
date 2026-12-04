@@ -1,4 +1,4 @@
-import { chargerIndex, chargerLecon, sourceFigure } from "../donnees/contenu.js";
+import { chargerIndex, chargerLecon } from "../donnees/contenu.js";
 import {
   definirReponse,
   enregistrerEtat,
@@ -217,7 +217,7 @@ export function rendreBloc(bloc, adresse) {
     case "figure":
       return html`<figure class="figure">
           <button type="button" class="figure__bouton" aria-label="Agrandir l’image">
-            <img src="${echapper(sourceFigure(bloc.fichier))}" alt="${echapper(bloc.texte)}" loading="lazy"
+            <img src="contenu/figures/${echapper(bloc.fichier)}" alt="${echapper(bloc.texte)}" loading="lazy"
               ${bloc.largeur ? `width="${bloc.largeur}" height="${bloc.hauteur}"` : ""} />
             <span class="figure__loupe">${LOUPE}</span>
           </button>

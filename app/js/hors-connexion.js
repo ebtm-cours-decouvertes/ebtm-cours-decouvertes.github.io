@@ -1,5 +1,3 @@
-import { contenuEmbarque } from "./donnees/contenu.js";
-
 const surLeMac = ["localhost", "127.0.0.1"].includes(location.hostname);
 
 export function installerHorsConnexion() {
@@ -28,7 +26,7 @@ export function installerHorsConnexion() {
 
       }
     }, 1000);
-  } else if ("serviceWorker" in navigator && !contenuEmbarque) {
+  } else if ("serviceWorker" in navigator) {
     window.addEventListener("load", () => {
       navigator.serviceWorker.register("./service-worker.js").catch((erreur) => {
         console.warn("Mode hors connexion indisponible :", erreur);

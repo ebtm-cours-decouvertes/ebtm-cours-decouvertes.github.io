@@ -1,4 +1,3 @@
-import { sourceLogoSilhouette } from "./donnees/contenu.js";
 import { allerVersOnglet } from "./navigation/historique.js";
 import { afficherChemin } from "./navigation/routeur.js";
 import { auDoigt, dejaInstallee, surIPhone, versionSafari } from "./outils/appareil.js";
@@ -90,7 +89,7 @@ export function arriveeParQrCode() {
 export function teteAccueil() {
   return html`<div class="accueil-tete">
           <span class="accueil-tete__filigrane" aria-hidden="true"
-            style="-webkit-mask-image: url('${sourceLogoSilhouette()}'); mask-image: url('${sourceLogoSilhouette()}')"></span>
+            style="-webkit-mask-image: url('icones/logo-ebtm-silhouette.png'); mask-image: url('icones/logo-ebtm-silhouette.png')"></span>
           <h1 class="titre-accueil"><span class="titre-accueil__contour">Cours</span> <span class="titre-accueil__plein">Découvertes</span></h1>
         </div>`;
 }

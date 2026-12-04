@@ -4,13 +4,7 @@ export let index = null;
 
 const leconsChargees = new Map();
 
-export const contenuEmbarque = window.CONTENU_EMBARQUE || null;
-
 export async function chargerJson(chemin) {
-  if (contenuEmbarque) {
-    if (!contenuEmbarque[chemin]) throw new Error(`Contenu absent de l’aperçu : ${chemin}`);
-    return contenuEmbarque[chemin];
-  }
   const reponseHttp = await fetch(chemin);
   if (!reponseHttp.ok) throw new Error(`Chargement impossible : ${chemin} (${reponseHttp.status})`);
   return reponseHttp.json();
@@ -79,17 +73,4 @@ export async function chargerVersetsDocuments() {
     versetsDocuments = { traduction: "", reperes: {}, passages: {} };
   }
   return versetsDocuments;
-}
-
-export function sourceQrCode() {
-  return (window.FIGURES_EMBARQUEES || {})["qr-cours-decouvertes.png"] || "qr-cours-decouvertes.png";
-}
-
-export function sourceLogoSilhouette() {
-  return (window.FIGURES_EMBARQUEES || {})["icones/logo-ebtm-silhouette.png"] || "icones/logo-ebtm-silhouette.png";
-}
-
-export function sourceFigure(fichier) {
-  const chemin = `contenu/figures/${fichier}`;
-  return (window.FIGURES_EMBARQUEES || {})[chemin] || chemin;
 }

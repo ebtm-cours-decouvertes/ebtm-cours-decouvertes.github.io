@@ -1,4 +1,3 @@
-import { sourceQrCode } from "./donnees/contenu.js";
 import { enregistrerEtat, etat, repartirDeZero } from "./donnees/enregistrement.js";
 import {
   boutonEnDeuxTemps,
@@ -90,7 +89,7 @@ export function htmlReglages({ complet }) {
           ? html`<h2 class="titre-section">Partager le cours</h2>
               <div class="reglage partage">
                 <button type="button" class="partage__agrandir" data-reglage="agrandir-qr" aria-label="Agrandir le code QR">
-                  <img class="partage__qr" src="${sourceQrCode()}" alt="Code QR du cours découvertes" width="120" height="120" />
+                  <img class="partage__qr" src="qr-cours-decouvertes.png" alt="Code QR du cours découvertes" width="120" height="120" />
                   <span class="partage__indice" aria-hidden="true">Toucher pour agrandir</span>
                 </button>
                 <div class="partage__texte">
