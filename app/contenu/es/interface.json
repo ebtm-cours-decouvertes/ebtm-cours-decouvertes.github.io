@@ -42,7 +42,7 @@
   "notes": {
     "sortes": {
       "comprends": {
-        "nom": "No entendido",
+        "nom": "No lo entendí",
         "invite": "Lo que no he entendido…"
       },
       "question": {
@@ -184,9 +184,9 @@
       "boutonMenu": "el botón de menú",
       "etape1": "Toque {menu} en la barra de direcciones y luego «Compartir».",
       "etape1Ancien": "Toque {partager} en la parte inferior de la pantalla. Si no lo ve, toque {points} y luego «Compartir».",
-      "etape2": "Toque «Ver más» y luego «Añadir a pantalla de inicio».",
-      "etape2Ancien": "Desplácese y luego toque «Añadir a pantalla de inicio».",
-      "etape3": "Toque «Añadir»."
+      "etape2": "Toque «Ver más» y luego «Añadir a pantalla de inicio» (en América Latina, «Agregar a Inicio»).",
+      "etape2Ancien": "Desplácese y luego toque «Añadir a pantalla de inicio» (en América Latina, «Agregar a Inicio»).",
+      "etape3": "Toque «Añadir» (en América Latina, «Agregar»)."
     },
     "faite": "La aplicación está instalada. Se encuentra en la pantalla de inicio de su teléfono, con el nombre «{nom}».",
     "icone": "Icono de la aplicación: una cruz blanca sobre un círculo violeta y rosa",
@@ -194,7 +194,7 @@
     "installer": "Instalar",
     "autres": {
       "etape1": "Abra el menú de su navegador.",
-      "etape2": "Toque «Instalar» o «Añadir a pantalla de inicio»."
+      "etape2": "Toque «Instalar» o «Añadir a pantalla de inicio» (en América Latina, «Agregar a la pantalla principal»)."
     }
   },
   "donnees": {

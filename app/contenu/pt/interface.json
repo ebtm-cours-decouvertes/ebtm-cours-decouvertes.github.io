@@ -182,10 +182,10 @@
     "iphone": {
       "partager": "Partilhar",
       "boutonMenu": "botão de menu",
-      "etape1": "Toque no {menu} na barra de endereço e depois em «Partilhar».",
-      "etape1Ancien": "Toque em {partager} no fundo do ecrã. Se não o vir, toque em {points} e depois em «Partilhar».",
-      "etape2": "Toque em «Ver mais» e depois em «Adicionar ao ecrã principal».",
-      "etape2Ancien": "Faça deslizar e depois toque em «Adicionar ao ecrã principal».",
+      "etape1": "Toque no {menu} na barra de endereço e depois em «Partilhar» (no Brasil, «Compartilhar»).",
+      "etape1Ancien": "Toque em {partager} no fundo do ecrã. Se não o vir, toque em {points} e depois em «Partilhar» (no Brasil, «Compartilhar»).",
+      "etape2": "Toque em «Ver mais» e depois em «Adicionar ao ecrã principal» (no Brasil, «Adicionar à Tela de Início»).",
+      "etape2Ancien": "Faça deslizar e depois toque em «Adicionar ao ecrã principal» (no Brasil, «Adicionar à Tela de Início»).",
       "etape3": "Toque em «Adicionar»."
     },
     "faite": "A aplicação está instalada. Encontra-se no ecrã principal do seu telefone, com o nome «{nom}».",
@@ -194,7 +194,7 @@
     "installer": "Instalar",
     "autres": {
       "etape1": "Abra o menu do seu navegador.",
-      "etape2": "Toque em «Instalar» ou «Adicionar ao ecrã principal»."
+      "etape2": "Toque em «Instalar» ou «Adicionar ao ecrã principal» (no Brasil, «Adicionar à tela inicial»)."
     }
   },
   "donnees": {
@@ -215,7 +215,7 @@
     "donnees": {
       "titre": "Os seus dados",
       "ou": "As suas respostas, as suas notas, os versículos assinalados e as lições concluídas ficam neste dispositivo. Nem a igreja nem o professor têm acesso a eles. Se apagar os dados do seu navegador ou mudar de telefone, serão perdidos.",
-      "installer": "Instalar o curso no ecrã principal põe-nos a salvo: sem instalação, o navegador pode fazer limpeza por si mesmo ao fim de alguns dias sem visitas."
+      "installer": "Instalar o curso no ecrã principal protege-os: sem instalação, o navegador pode fazer limpeza por si mesmo ao fim de alguns dias sem visitas."
     },
     "version": "Versão {version}",
     "titreOnglet": "Sobre"

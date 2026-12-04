@@ -17,7 +17,7 @@
         {
           "type": "texte",
           "debut": "Crianças",
-          "texte": "Creche para os 0-3 anos; os de 4-11 anos juntam-se ao Envol durante a pregação."
+          "texte": "Creche para os de 0-3 anos; os de 4-11 anos juntam-se ao Envol durante a pregação."
         },
         {
           "type": "texte",
@@ -94,7 +94,7 @@
         },
         {
           "type": "lien",
-          "titre": "Canal de YouTube",
+          "titre": "Canal do YouTube",
           "detail": "Cultos em direto e em vídeo",
           "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
         },

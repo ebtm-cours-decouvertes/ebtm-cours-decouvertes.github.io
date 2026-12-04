@@ -276,7 +276,7 @@
     "refus": "Achtung: Dieses Gerät verweigert das Speichern. Ihre Antwort geht verloren."
   },
   "ordinateur": {
-    "texte": "Dieser Kurs wird auf dem Telefon oder dem Tablet genutzt. Scannen Sie diesen Code mit der Kamera des einen oder des anderen.",
+    "texte": "Dieser Kurs wird auf dem Telefon oder dem Tablet genutzt. Scannen Sie diesen Code mit der Kamera eines dieser Geräte.",
     "qr": "Code zum Scannen, der zu {adresse} führt",
     "continuer": "Auf diesem Bildschirm fortfahren"
   },
