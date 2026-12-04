@@ -55,12 +55,12 @@ if (existsSync(dossierFigures)) {
     figures[`contenu/figures/${fichier}`] = enBase64(join("contenu", "figures", fichier));
 }
 
-// --- Corps de la page, sans la balise qui chargeait app.js ---
+// --- Corps de la page, sans la balise qui chargeait le point d'entrée js/main.js ---
 
 const html = lire("index.html");
 const corps = html
   .slice(html.indexOf("<body>") + "<body>".length, html.indexOf("</body>"))
-  .replace(/\s*<script src="app\.js"><\/script>/, "")
+  .replace(/\s*<script type="module" src="js\/main\.js"><\/script>/, "")
   // Les images de la page elle-même (le logo de l'en-tête) sont embarquées comme les figures.
   .replace(/src="((?:icones|contenu)\/[^"]+)"/g, (entier, chemin) => {
     const fichier = join(app, chemin);
@@ -94,8 +94,8 @@ ${corps}
 window.CONTENU_EMBARQUE = ${JSON.stringify(contenu)};
 window.FIGURES_EMBARQUEES = ${JSON.stringify(figures)};
 </script>
-<script>
-${lire("app.js")}
+<script type="module">
+${lire("js/main.js")}
 </script>
 `;
 

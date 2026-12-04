@@ -105,7 +105,7 @@ const tests = [];
 const requetes = []; // toutes les requêtes de tous les tests (famille Sécurité)
 const selecteursTous = new Set(); // tous les sélecteurs de la feuille de style
 const selecteursVus = new Set(); // ceux qui ont désigné au moins un élément pendant les tests
-const fonctionsVues = new Map(); // « nom@place » → nombre d'exécutions, pour app.js
+const fonctionsVues = new Map(); // « fichier:nom@place » → nombre d'exécutions, pour les modules de js/
 let navigateur = null;
 let BASE = ""; // http://127.0.0.1:port/ — l'application s'y comporte comme sur le Mac (pas de copie hors connexion)
 let BASE_HORS_LIGNE = ""; // http://essai.localhost:port/ — comme en ligne, avec la copie hors connexion
@@ -272,13 +272,14 @@ const etatEnregistre = (page) =>
     }
   }, CLE);
 
-// Note quelles fonctions d'app.js ont été exécutées dans cette page depuis son chargement.
+// Note quelles fonctions des modules (js/) ont été exécutées dans cette page depuis son chargement.
 async function recolterFonctions(page) {
   const couverture = await page.coverage.stopJSCoverage().catch(() => []);
   for (const fichier of couverture) {
-    if (!/\/app\.js$/.test(new URL(fichier.url).pathname)) continue;
+    const chemin = new URL(fichier.url).pathname.match(/\/js\/(.+\.js)$/);
+    if (!chemin) continue;
     for (const f of fichier.functions || []) {
-      const cle = `${f.functionName}@${f.ranges[0].startOffset}`;
+      const cle = `${chemin[1]}:${f.functionName}@${f.ranges[0].startOffset}`;
       fonctionsVues.set(cle, (fonctionsVues.get(cle) || 0) + (f.ranges[0].count > 0 ? 1 : 0));
     }
   }
@@ -551,6 +552,7 @@ test("T · Témoins de l'outil", "chaque défaut posé exprès est repéré", as
 for (const [script, attendu] of [
   ["verifier-contrastes.mjs", /Tous les contrastes atteignent le seuil/],
   ["verifier-contenu.mjs", /^OK/m],
+  ["verifier-modules.mjs", /^Modules : OK/m],
   ["verifier-versets.mjs", /^OK/m],
   ["comparer-documents-au-pdf.mjs", /^OK/m],
 ])
@@ -1875,7 +1877,14 @@ test("6 · Sécurité", "liens vers l'extérieur protégés, pas de cookie, stoc
 
 test("6 · Sécurité", "fichiers : pas d'envoi réseau, pas de code dangereux, copie hors connexion complète", async (t) => {
   const lire = (f) => fs.readFileSync(path.join(APP, f), "utf8");
-  const sources = { "app.js": lire("app.js"), "index.html": lire("index.html"), "service-worker.js": lire("service-worker.js") };
+  const modules = [];
+  (function parcourirJs(dossier) {
+    for (const e of fs.readdirSync(path.join(APP, dossier), { withFileTypes: true })) {
+      if (e.isDirectory()) parcourirJs(path.join(dossier, e.name));
+      else if (e.name.endsWith(".js")) modules.push(path.join(dossier, e.name));
+    }
+  })("js");
+  const sources = { ...Object.fromEntries(modules.map((m) => [m, lire(m)])), "index.html": lire("index.html"), "service-worker.js": lire("service-worker.js") };
   for (const [fichier, code] of Object.entries(sources)) {
     const sansCommentaires = code.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:])\/\/.*$/gm, "$1");
     for (const [motif, nom] of [[/\bXMLHttpRequest\b/, "XMLHttpRequest"], [/\bsendBeacon\b/, "sendBeacon"], [/\bWebSocket\b/, "WebSocket"], [/\bEventSource\b/, "EventSource"], [/\beval\s*\(/, "eval("], [/\bnew Function\b/, "new Function"], [/document\.write\b/, "document.write"], [/method\s*:\s*["'](POST|PUT|PATCH|DELETE)/i, "requête d'envoi (POST…)"]])
@@ -1888,7 +1897,7 @@ test("6 · Sécurité", "fichiers : pas d'envoi réseau, pas de code dangereux, 
   t.verifier(!/\son[a-z]+\s*=\s*["']/i.test(sources["index.html"]), "index.html contient un gestionnaire d'événement en ligne (onclick…)");
   const csp = /http-equiv=["']Content-Security-Policy["']/i.test(sources["index.html"]);
   t.note(csp ? "une politique de sécurité du contenu (CSP) est déclarée" : "pas de politique de sécurité du contenu (CSP) déclarée dans index.html : une protection de plus possible contre l'injection");
-  const appels = [...sources["app.js"].replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/\bfetch\(([^)]*)\)/g)].map((m) => m[1].trim().slice(0, 60));
+  const appels = modules.flatMap((m) => [...sources[m].replace(/\/\*[\s\S]*?\*\//g, "").matchAll(/\bfetch\(([^)]*)\)/g)].map((x) => x[1].trim().slice(0, 60)));
   t.note(`appels réseau du code : ${appels.length} « fetch » (${[...new Set(appels)].join(" ; ")})`);
 
   // La copie hors connexion : tout fichier listé existe, tout fichier servi est listé.
@@ -2008,12 +2017,12 @@ test("8 · Code jamais rencontré", "styles et fonctions que les tests n'ont pas
   for (const s of jamais) t.note(`style jamais rencontré : \`${s}\``);
   const parNom = new Map();
   for (const [cle, n] of fonctionsVues) {
-    const nom = cle.split("@")[0];
+    const nom = cle.split("@")[0].replace(/^[^:]*:/, "");
     if (!nom) continue;
     parNom.set(nom, (parNom.get(nom) || 0) + n);
   }
   const muettes = [...parNom].filter(([, n]) => n === 0).map(([nom]) => nom).sort();
-  t.note(`${parNom.size} fonctions nommées dans app.js, ${muettes.length} jamais exécutées pendant les tests : ${muettes.join(", ")}`);
+  t.note(`${parNom.size} fonctions nommées dans les modules, ${muettes.length} jamais exécutées pendant les tests : ${muettes.join(", ")}`);
 });
 
 // ---------------------------------------------------------------------------
