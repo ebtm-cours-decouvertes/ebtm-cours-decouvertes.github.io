@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Construit app/contenu/versets-documents.json : pour chaque référence biblique des documents
+// Construit app/contenu/fr/versets-documents.json : pour chaque référence biblique des documents
 // de l'église, où elle se trouve dans le texte et le passage qu'elle désigne, en Louis Segond
 // 1910. C'est ce fichier qui rend ces références cliquables, sans toucher au texte des documents.
 //
@@ -21,7 +21,7 @@ import { fileURLToPath } from "node:url";
 import { reperer, textesDuDocument } from "./references-documents.mjs";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dossier = join(racine, "app", "contenu", "documents");
+const dossier = join(racine, "app", "contenu", "fr", "documents");
 const cache = process.env.BIBLE_FR_CACHE || join(homedir(), ".bible_fr_cache");
 const bavard = process.argv.includes("--details");
 
@@ -192,13 +192,13 @@ if (erreurs.length) {
 const ordonnes = {};
 for (const cle of Object.keys(passages).sort((a, b) => a.localeCompare(b, "fr", { numeric: true }))) ordonnes[cle] = passages[cle];
 
-const sortie = join(racine, "app", "contenu", "versets-documents.json");
+const sortie = join(racine, "app", "contenu", "fr", "versets-documents.json");
 const contenu = JSON.stringify({ traduction: "Bible Louis Segond 1910", reperes, passages: ordonnes });
 writeFileSync(sortie, contenu + "\n");
 
 const nbVersets = Object.values(ordonnes).reduce((n, p) => n + p.length, 0);
 console.log(
-  `app/contenu/versets-documents.json : ${nbReferences} référence(s) cliquable(s), ${Object.keys(ordonnes).length} passage(s), ` +
+  `app/contenu/fr/versets-documents.json : ${nbReferences} référence(s) cliquable(s), ${Object.keys(ordonnes).length} passage(s), ` +
     `${nbVersets} verset(s), ${Math.round(contenu.length / 1024)} Ko.`
 );
 console.log(

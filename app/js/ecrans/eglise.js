@@ -1,7 +1,7 @@
 import {
+  chargerContenu,
   chargerDocument,
   chargerIndex,
-  chargerJson,
   chargerVersetsDocuments,
 } from "../donnees/contenu.js";
 import { reprendreLecture } from "../interface/lecture.js";
@@ -14,7 +14,7 @@ import { t } from "../outils/textes.js";
 
 export async function afficherEglise() {
   const liste = await chargerIndex();
-  const eglise = await chargerJson("contenu/eglise.json");
+  const eglise = await chargerContenu("eglise.json");
   const ligne = (adresse, trace, titre) => html`
       <li>
         <a class="ligne-lecon ligne-lecon--icone" href="#${adresse}">

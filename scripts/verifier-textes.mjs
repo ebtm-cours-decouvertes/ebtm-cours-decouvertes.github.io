@@ -1,4 +1,4 @@
-// Garde les textes de l'interface (app/contenu/interface.json, voir app/js/outils/textes.js) :
+// Garde les textes de l'interface (app/contenu/<langue>/interface.json, voir app/js/outils/textes.js) :
 // - chaque nom de texte appelé dans le code (t("…"), data-texte dans index.html) existe ;
 // - chaque texte est utilisé quelque part (un nom construit, t(`notes.sortes.${cle}.nom`), couvre
 //   tous les textes qui commencent par sa partie fixe) ;
@@ -39,13 +39,10 @@ const CATEGORIES = new Set(["zero", "one", "two", "few", "many", "other"]);
 
 const marques = (texte) => [...String(texte).matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort().join(",");
 
-// Les fichiers de textes : le français (contenu/interface.json, ou contenu/fr/interface.json),
-// puis chaque autre langue (contenu/<langue>/interface.json).
+// Les fichiers de textes, un par langue : contenu/<langue>/interface.json (le français d'abord).
 function fichiersDeTextes(dossierApp) {
   const contenu = path.join(dossierApp, "contenu");
   const langues = {};
-  const racineFr = path.join(contenu, "interface.json");
-  if (fs.existsSync(racineFr)) langues.fr = racineFr;
   if (fs.existsSync(contenu)) {
     for (const e of fs.readdirSync(contenu, { withFileTypes: true })) {
       const f = path.join(contenu, e.name, "interface.json");
@@ -58,7 +55,7 @@ function fichiersDeTextes(dossierApp) {
 export function controler(dossierApp) {
   const erreurs = [];
   const fichiers = fichiersDeTextes(dossierApp);
-  if (!fichiers.fr) return ["contenu/interface.json (français) introuvable"];
+  if (!fichiers.fr) return ["contenu/fr/interface.json (français) introuvable"];
   const textes = {};
   for (const [langue, fichier] of Object.entries(fichiers)) {
     try {
@@ -157,7 +154,7 @@ function saine() {
   return {
     "index.html": '<a data-texte="a.titre">Titre</a>',
     "js/main.js": '// t("absent.dans.un.commentaire")\nt("n", { n: 2 }); t(`sortes.${cle}`);\n',
-    "contenu/interface.json": FR,
+    "contenu/fr/interface.json": FR,
     "contenu/uk/interface.json": { a: { titre: "Назва" }, n: { one: "{n} нотатка", few: "{n} нотатки", many: "{n} нотаток", other: "{n} нотатки" }, sortes: { x: "Х" } },
   };
 }
@@ -167,8 +164,8 @@ function temoins() {
   const cas = [
     ["application saine : aucun défaut", (f) => f, (e) => e.length === 0],
     ["témoin : texte appelé mais absent repéré", (f) => avec(f, "js/main.js", f["js/main.js"] + 't("a.manque");\n'), (e) => e.some((x) => x.includes("« a.manque » est appelé"))],
-    ["témoin : texte jamais utilisé repéré", (f) => avec(f, "contenu/interface.json", { ...FR, inutile: "?" }), (e) => e.some((x) => x.includes("« inutile » n'est utilisé nulle part"))],
-    ["témoin : caractère interdit repéré", (f) => avec(f, "contenu/interface.json", { ...FR, a: { titre: "<b>Titre</b>" } }), (e) => e.some((x) => x.includes("caractère interdit"))],
+    ["témoin : texte jamais utilisé repéré", (f) => avec(f, "contenu/fr/interface.json", { ...FR, inutile: "?" }), (e) => e.some((x) => x.includes("« inutile » n'est utilisé nulle part"))],
+    ["témoin : caractère interdit repéré", (f) => avec(f, "contenu/fr/interface.json", { ...FR, a: { titre: "<b>Titre</b>" } }), (e) => e.some((x) => x.includes("caractère interdit"))],
     ["témoin : forme de pluriel manquante repérée (ukrainien sans « few »)", (f) => avec(f, "contenu/uk/interface.json", { ...JSON.parse(JSON.stringify(saine()["contenu/uk/interface.json"])), n: { one: "{n} нотатка", many: "{n} нотаток", other: "{n} нотатки" } }), (e) => e.some((x) => x.startsWith("uk :") && x.includes("n'a pas la forme few"))],
     ["témoin : texte manquant dans une langue repéré", (f) => avec(f, "contenu/uk/interface.json", { n: saine()["contenu/uk/interface.json"].n, sortes: { x: "Х" } }), (e) => e.some((x) => x.includes("uk : le texte « a.titre » manque"))],
     ["témoin : {marque} perdue en traduction repérée", (f) => avec(f, "contenu/uk/interface.json", { ...saine()["contenu/uk/interface.json"], a: { titre: "Назва {x}" } }), (e) => e.some((x) => x.includes("mêmes {marques} que le français"))],

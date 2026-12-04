@@ -23,7 +23,7 @@ import { glisserPourFermer } from "../interface/glisser.js";
 import { figerPage, libererPage } from "../interface/lecture.js";
 import { principal } from "../interface/page.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "../navigation/fenetres.js";
-import { t } from "../outils/textes.js";
+import { langueCourante, t } from "../outils/textes.js";
 import { estRetiree, etiquetteDe, ETIQUETTES } from "./donnees.js";
 import { rafraichirNotes } from "./liste.js";
 import { espacesSimples, peindreNotes, rendreFocusAuPassage } from "./passages.js";
@@ -200,7 +200,7 @@ export function installerFenetreNote() {
     fermer: (options, { memeEcran }) => fermerNote({ ...options, rendreFocus: memeEcran }),
     rouvrir: (fenetre, options) => {
       const note = etat.notes[fenetre.id];
-      if (!note || !note.texte || estRetiree(note)) return false;
+      if (!note || !note.texte || estRetiree(note) || (note.langue || "fr") !== langueCourante()) return false;
       ouvrirNote(fenetre.id, { ...options, depuisListe: Boolean(fenetre.depuisListe) });
       return true;
     },

@@ -1,4 +1,4 @@
-const VERSION = "2026-12-04-4";
+const VERSION = "2026-12-04-5";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -8,6 +8,7 @@ const FICHIERS = [
   "./js/main.js",
   "./js/donnees/contenu.js",
   "./js/donnees/enregistrement.js",
+  "./js/donnees/langue.js",
   "./js/ecrans/a-propos.js",
   "./js/ecrans/accueil.js",
   "./js/ecrans/eglise.js",
@@ -53,13 +54,16 @@ const FICHIERS = [
   "./icones/icone-180.png",
   "./icones/logo-ebtm-silhouette.png",
   "./qr-cours-decouvertes.png",
-  "./contenu/index.json",
-  "./contenu/interface.json",
-  "./contenu/a-propos.json",
-  "./contenu/eglise.json",
-  "./contenu/versets.json",
-  "./contenu/versets-documents.json",
+  "./contenu/langues.json",
+  "./contenu/fr/index.json",
+  "./contenu/fr/interface.json",
+  "./contenu/fr/a-propos.json",
+  "./contenu/fr/eglise.json",
+  "./contenu/fr/versets.json",
+  "./contenu/fr/versets-documents.json",
 ];
+
+const FICHIERS_D_UNE_LANGUE = ["index.json", "interface.json", "a-propos.json", "eglise.json", "versets.json", "versets-documents.json"];
 
 const depuisServeur = (adresse) => new Request(adresse, { cache: "reload" });
 
@@ -70,15 +74,23 @@ self.addEventListener("install", (evenement) => {
       await cache.addAll(FICHIERS.map(depuisServeur));
 
       try {
-        const reponse = await cache.match("./contenu/index.json");
-        const index = await reponse.json();
 
         const ajouter = (adresse) => cache.add(depuisServeur(adresse));
-        await Promise.allSettled([
-          ...index.lecons.map((l) => ajouter(`./contenu/lecons/${l.fichier}`)),
-          ...(index.figures || []).map((f) => ajouter(`./contenu/figures/${f}`)),
-          ...(index.documents || []).map((d) => ajouter(`./contenu/documents/${d.fichier}`)),
-        ]);
+        const langues = await (await cache.match("./contenu/langues.json")).json();
+        const suite = [];
+        for (const { code } of langues) {
+          const dossier = `./contenu/${code}`;
+          if (code !== "fr") await Promise.allSettled(FICHIERS_D_UNE_LANGUE.map((f) => ajouter(`${dossier}/${f}`)));
+          const reponse = await cache.match(`${dossier}/index.json`);
+          if (!reponse) continue;
+          const index = await reponse.json();
+          suite.push(
+            ...index.lecons.map((l) => ajouter(`${dossier}/lecons/${l.fichier}`)),
+            ...(index.documents || []).map((d) => ajouter(`${dossier}/documents/${d.fichier}`))
+          );
+          if (code === "fr") suite.push(...(index.figures || []).map((f) => ajouter(`./contenu/figures/${f}`)));
+        }
+        await Promise.allSettled(suite);
       } catch (erreur) {
         console.warn("Leçons non mises en cache à l'installation :", erreur);
       }

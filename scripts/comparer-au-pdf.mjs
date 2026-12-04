@@ -9,7 +9,7 @@ import { spawnSync } from "node:child_process";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pdf = join(racine, "source", "cours-decouvertes-2025.pdf");
-const dossier = join(racine, "app", "contenu", "lecons");
+const dossier = join(racine, "app", "contenu", "fr", "lecons");
 const filtre = process.argv[2] ? Number(process.argv[2]) : null;
 
 if (spawnSync("pdftotext", ["-v"]).error) {

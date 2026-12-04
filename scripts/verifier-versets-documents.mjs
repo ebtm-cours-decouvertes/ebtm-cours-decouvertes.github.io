@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Vérifie app/contenu/versets-documents.json, le fichier qui rend cliquables les références
+// Vérifie app/contenu/fr/versets-documents.json, le fichier qui rend cliquables les références
 // bibliques des documents de l'église. Sans dépendance, et sans le texte biblique d'origine :
 // ce contrôle peut tourner partout. Il s'assure que
 //   - les références repérées dans le fichier sont exactement celles que le texte actuel des
@@ -21,12 +21,12 @@ const NUMEROTATIONS_CONNUES = { "2 Corinthiens 13.14": ["13"] };
 
 export function verifierVersetsDocuments() {
   const erreurs = [];
-  const fichier = join(racine, "app", "contenu", "versets-documents.json");
+  const fichier = join(racine, "app", "contenu", "fr", "versets-documents.json");
   if (!existsSync(fichier)) return { erreurs: ["versets-documents.json : fichier absent"], references: 0, passages: 0 };
   const { traduction, reperes, passages } = JSON.parse(readFileSync(fichier, "utf8"));
   if (!traduction) erreurs.push("versets-documents.json : traduction non indiquée");
 
-  const dossier = join(racine, "app", "contenu", "documents");
+  const dossier = join(racine, "app", "contenu", "fr", "documents");
   const attendus = {};
   const parties = new Map();
   let references = 0;

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Compare, caractère par caractère, les documents de app/contenu/documents/*.json au PDF
+// Compare, caractère par caractère, les documents de app/contenu/fr/documents/*.json au PDF
 // d'origine (source/foi-et-pratiques-ebtm.pdf). Ces textes doivent rester tels qu'imprimés :
 // une lettre, un chiffre ou un signe de ponctuation qui diffère arrête le contrôle.
 //
@@ -24,7 +24,7 @@ import { CORRECTIONS, retablir } from "./corrections-documents.mjs";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pdf = join(racine, "source", "foi-et-pratiques-ebtm.pdf");
-const dossier = join(racine, "app", "contenu", "documents");
+const dossier = join(racine, "app", "contenu", "fr", "documents");
 const COUPURE = "\u0001"; // trait d'union de fin de ligne : peut-être un vrai, peut-être pas
 
 if (!existsSync(pdf)) {

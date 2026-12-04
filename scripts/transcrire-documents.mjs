@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Transcrit les quatre documents de « La foi et les pratiques » (source/foi-et-pratiques-ebtm.pdf)
-// vers app/contenu/documents/*.json, sans retaper un mot à la main.
+// vers app/contenu/fr/documents/*.json, sans retaper un mot à la main.
 //
 // Le texte est repris tel qu'imprimé : c'est une demande de Sébastien (21 novembre 2026,
 // « ne rien modifier surtout »), précisée le même jour : « il faut qu'il soit identique, juste
@@ -21,7 +21,7 @@ import { CORRECTIONS, corriger } from "./corrections-documents.mjs";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pdf = join(racine, "source", "foi-et-pratiques-ebtm.pdf");
-const sortie = join(racine, "app", "contenu", "documents");
+const sortie = join(racine, "app", "contenu", "fr", "documents");
 const bavard = process.argv.includes("--details");
 
 // Titres repris de la couverture (page 1) et de la tête de chaque document. La couverture les

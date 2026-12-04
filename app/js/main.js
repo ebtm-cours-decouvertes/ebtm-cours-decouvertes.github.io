@@ -1,5 +1,6 @@
 import { chargerTextes } from "./donnees/contenu.js";
 import { installerEnregistrementAuDepart } from "./donnees/enregistrement.js";
+import { chargerLangues, langueDeDepart } from "./donnees/langue.js";
 import { afficherAPropos } from "./ecrans/a-propos.js";
 import { afficherAccueil } from "./ecrans/accueil.js";
 import { afficherDocument, afficherEglise } from "./ecrans/eglise.js";
@@ -31,7 +32,8 @@ import { barreNotesVisible, cacherBarreNotes, installerSelection } from "./notes
 import { fermerReglages, installerReglages, reglages } from "./reglages.js";
 
 try {
-  await chargerTextes();
+  await chargerLangues();
+  await chargerTextes(langueDeDepart());
 } catch (erreur) {
   console.error(erreur);
   document.getElementById("principal").textContent =

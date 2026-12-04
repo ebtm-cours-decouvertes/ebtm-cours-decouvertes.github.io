@@ -3,7 +3,7 @@ import { annonceGardee, annoncer, cacherAnnonce } from "../interface/annonce.js"
 import { brancherAutourDesFeuilles, dureeFermetureFeuille } from "../interface/feuilles.js";
 import { avantChaqueEcran } from "../navigation/routeur.js";
 import { auDoigt } from "../outils/appareil.js";
-import { t } from "../outils/textes.js";
+import { langueCourante, t } from "../outils/textes.js";
 import { etiquetteDe, ETIQUETTES } from "./donnees.js";
 import { fenetreNote, ouvrirNote } from "./fenetre.js";
 import {
@@ -141,6 +141,7 @@ function noter(cle) {
     etiquette: cle,
     ecrit: "",
     cree: Date.now(),
+    langue: langueCourante(),
   };
   const ok = enregistrerEtat();
   const auClavier = barreNotes.contains(document.activeElement);

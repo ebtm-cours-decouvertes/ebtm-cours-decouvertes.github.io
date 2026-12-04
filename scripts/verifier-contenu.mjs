@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Vérifie la structure des leçons dans app/contenu/lecons/*.json (voir contenu/SCHEMA.md).
+// Vérifie la structure des leçons dans app/contenu/fr/lecons/*.json (voir contenu/SCHEMA.md).
 // Sans dépendance. Affiche « OK » ou la liste des erreurs, code de sortie 1 en cas d'erreur.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { verifierVersetsDocuments } from "./verifier-versets-documents.mjs";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dossier = join(racine, "app", "contenu", "lecons");
+const dossier = join(racine, "app", "contenu", "fr", "lecons");
 const TYPES = {
   "sous-titre": ["texte"],
   paragraphe: ["texte"],
@@ -68,7 +68,7 @@ function verifierBloc(fichier, ouB, b) {
 }
 
 const fichiers = readdirSync(dossier).filter((f) => f.endsWith(".json")).sort();
-if (fichiers.length === 0) err("app/contenu/lecons", "aucun fichier de leçon");
+if (fichiers.length === 0) err("app/contenu/fr/lecons", "aucun fichier de leçon");
 const numeros = new Set();
 
 for (const fichier of fichiers) {
@@ -126,12 +126,12 @@ for (const fichier of fichiers) {
   }
 }
 
-// Les documents de l'église (app/contenu/documents/*.json) : confession de foi, statuts,
+// Les documents de l'église (app/contenu/fr/documents/*.json) : confession de foi, statuts,
 // règlement intérieur, principes ecclésiastiques. Leur texte est repris du PDF tel qu'imprimé,
 // apostrophes comprises, aux seules fautes d'orthographe près (scripts/corrections-documents.mjs) :
 // on ne contrôle ici que la structure. La fidélité au PDF
 // se contrôle à part, avec scripts/comparer-documents-au-pdf.mjs.
-const dossierDocuments = join(racine, "app", "contenu", "documents");
+const dossierDocuments = join(racine, "app", "contenu", "fr", "documents");
 const fichiersDocuments = existsSync(dossierDocuments)
   ? readdirSync(dossierDocuments).filter((f) => f.endsWith(".json")).sort()
   : [];
@@ -178,12 +178,12 @@ for (const fichier of fichiersDocuments) {
   });
 }
 if (new Set(documentsAttendus.map((d) => d.slug)).size !== documentsAttendus.length)
-  err("app/contenu/documents", "deux documents portent le même slug");
+  err("app/contenu/fr/documents", "deux documents portent le même slug");
 
 // L'index doit correspondre exactement aux fichiers de leçons et de documents
 // (voir scripts/generer-index.mjs).
 try {
-  const index = JSON.parse(readFileSync(join(racine, "app", "contenu", "index.json"), "utf8"));
+  const index = JSON.parse(readFileSync(join(racine, "app", "contenu", "fr", "index.json"), "utf8"));
   const attendu = fichiers.map((fichier) => {
     const l = JSON.parse(readFileSync(join(dossier, fichier), "utf8"));
     return { numero: l.numero, titre: l.titre, fichier, nbQuestions: (l.questions || []).length };
@@ -202,23 +202,23 @@ try {
       JSON.stringify(documentsAttendus.sort((a, b) => a.numero - b.numero))
   )
     err(
-      "app/contenu/index.json",
+      "app/contenu/fr/index.json",
       "ne correspond pas aux leçons et aux documents : lancer node scripts/generer-index.mjs"
     );
 } catch (e) {
-  err("app/contenu/index.json", `illisible : ${e.message}`);
+  err("app/contenu/fr/index.json", `illisible : ${e.message}`);
 }
 
 // Chaque référence biblique citée dans une leçon doit avoir son texte dans versets.json,
 // sinon elle serait cliquable pour rien.
 try {
-  const table = JSON.parse(readFileSync(join(racine, "app", "contenu", "versets.json"), "utf8"));
+  const table = JSON.parse(readFileSync(join(racine, "app", "contenu", "fr", "versets.json"), "utf8"));
   const attendues = JSON.parse(readFileSync(join(racine, "scripts", "references-a-resoudre.json"), "utf8"));
   const absentes = attendues.filter((r) => !(table.versets || {})[r.reference]).map((r) => r.reference);
   if (absentes.length)
-    err("app/contenu/versets.json", `${absentes.length} référence(s) sans texte : ${absentes.slice(0, 5).join(", ")}${absentes.length > 5 ? "…" : ""}`);
+    err("app/contenu/fr/versets.json", `${absentes.length} référence(s) sans texte : ${absentes.slice(0, 5).join(", ")}${absentes.length > 5 ? "…" : ""}`);
 } catch (e) {
-  err("app/contenu/versets.json", `illisible : ${e.message}`);
+  err("app/contenu/fr/versets.json", `illisible : ${e.message}`);
 }
 
 // Les références bibliques des documents de l'église : repérées au bon endroit, chacune avec

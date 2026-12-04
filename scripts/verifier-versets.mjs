@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Vérifie la cohérence de app/contenu/versets.json : pour chaque référence citée dans les
+// Vérifie la cohérence de app/contenu/fr/versets.json : pour chaque référence citée dans les
 // leçons, le texte embarqué doit couvrir exactement les versets annoncés, dans l'ordre et
 // sans trou. Un texte peut être juste et pourtant mal découpé : c'est ce que ce contrôle
 // attrape, là où verifier-contenu.mjs se contente de vérifier qu'un texte existe.
@@ -8,7 +8,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const fichier = join(racine, "app", "contenu", "versets.json");
+const fichier = join(racine, "app", "contenu", "fr", "versets.json");
 const { traduction, versets } = JSON.parse(readFileSync(fichier, "utf8"));
 
 const erreurs = [];

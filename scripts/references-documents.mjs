@@ -1,4 +1,4 @@
-// Lit les références bibliques des documents de l'église (app/contenu/documents/*.json).
+// Lit les références bibliques des documents de l'église (app/contenu/fr/documents/*.json).
 //
 // Elles ne s'écrivent pas comme dans les leçons : le livre est abrégé (« 1Cor », « Jn »,
 // « Ap »), et il n'est donné qu'une fois pour toute une suite :

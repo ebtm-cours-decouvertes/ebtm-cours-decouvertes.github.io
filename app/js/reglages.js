@@ -1,4 +1,5 @@
 import { enregistrerEtat, etat, repartirDeZero } from "./donnees/enregistrement.js";
+import { choisirLangue, langues } from "./donnees/langue.js";
 import {
   boutonEnDeuxTemps,
   demanderConfirmation,
@@ -14,7 +15,7 @@ import { entrerFenetre, inscrireFenetre, sortirFenetre } from "./navigation/fene
 import { dejaInstallee } from "./outils/appareil.js";
 import { echapper, html } from "./outils/html.js";
 import { CROIX } from "./outils/icones.js";
-import { t } from "./outils/textes.js";
+import { langueCourante, t } from "./outils/textes.js";
 
 const ECHELLES = { "-1": 0.9, 0: 1, 1: 1.15, 2: 1.3 };
 
@@ -66,8 +67,25 @@ const NOMS_TAILLES = { "-1": "petit", 0: "normal", 1: "grand", 2: "tresGrand" };
 
 const adresseDuCours = () => location.origin + location.pathname + "?installer";
 
+function htmlLangues() {
+  if (langues.length < 2) return "";
+  return html`<h2 class="titre-section">${t("reglages.langue")}</h2>
+      <div class="reglage">
+        <div class="groupe-boutons" role="group" aria-label="${t("reglages.langue")}">
+          ${langues
+            .map(
+              (l) =>
+                html`<button type="button" class="bouton-choix" data-langue="${echapper(l.code)}" lang="${echapper(l.code)}"
+                  aria-pressed="${l.code === langueCourante()}">${echapper(l.nom)}</button>`
+            )
+            .join("")}
+        </div>
+      </div>`;
+}
+
 export function htmlReglages({ complet }) {
   return html`
+      ${complet ? htmlLangues() : ""}
       ${complet ? html`<h2 class="titre-section">${t("reglages.affichage")}</h2>` : ""}
       <div class="reglage">
         <p class="reglage__libelle">${t("reglages.taille.titre")}</p>
@@ -139,6 +157,11 @@ export function rafraichirReglages(racine) {
 }
 
 export async function reglageTouche(racine, evenement) {
+  const langue = evenement.target.closest("[data-langue]");
+  if (langue) {
+    if (langue.dataset.langue !== langueCourante()) choisirLangue(langue.dataset.langue);
+    return true;
+  }
   const qr = evenement.target.closest('[data-reglage="agrandir-qr"]');
   if (qr) {
     ouvrirLoupe(qr.querySelector("img"), { depuis: qr });

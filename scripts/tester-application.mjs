@@ -461,10 +461,10 @@ function inspecter(page) {
 // Contenu connu (lu dans les fichiers, pas deviné)
 // ---------------------------------------------------------------------------
 
-const INDEX = JSON.parse(fs.readFileSync(path.join(APP, "contenu/index.json"), "utf8"));
+const INDEX = JSON.parse(fs.readFileSync(path.join(APP, "contenu/fr/index.json"), "utf8"));
 const LECONS = INDEX.lecons.map((l) => l.numero);
 const DOCUMENTS = (INDEX.documents || []).map((d) => d.slug);
-const LECON_AVEC_FIGURE = INDEX.lecons.find((l) => fs.readFileSync(path.join(APP, "contenu/lecons", l.fichier), "utf8").includes('"type": "figure"'));
+const LECON_AVEC_FIGURE = INDEX.lecons.find((l) => fs.readFileSync(path.join(APP, "contenu/fr/lecons", l.fichier), "utf8").includes('"type": "figure"'));
 
 function tousLesEcrans() {
   const ecrans = ["/"];
@@ -554,6 +554,7 @@ for (const [script, attendu] of [
   ["verifier-contenu.mjs", /^OK/m],
   ["verifier-modules.mjs", /^Modules : OK/m],
   ["verifier-textes.mjs", /^Textes de l'interface : OK/m],
+  ["verifier-langues.mjs", /^Langues du cours : OK/m],
   ["verifier-versets.mjs", /^OK/m],
   ["comparer-documents-au-pdf.mjs", /^OK/m],
 ])
@@ -1913,7 +1914,7 @@ test("6 · Sécurité", "fichiers : pas d'envoi réseau, pas de code dangereux, 
       else presents.push(path.relative(APP, chemin));
     }
   })(APP);
-  const dynamique = /contenu\/(lecons|documents|figures)\//;
+  const dynamique = /contenu\/([a-z]{2}\/)?(lecons|documents|figures)\//;
   const horsListe = presents.filter((f) => !liste.includes(f) && !["service-worker.js", "contenu/SCHEMA.md"].includes(f) && !/^(polices|icones)\/LICENCE/.test(f) && !f.startsWith("essai/"));
   const aSignaler = horsListe.filter((f) => !dynamique.test(f) || !/index\.json|lecons|documents|figures/.test(sources["service-worker.js"]));
   t.note(`copie hors connexion : ${liste.length} fichiers listés, ${presents.length} fichiers dans app/`);

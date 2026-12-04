@@ -1,6 +1,6 @@
 import { index } from "../donnees/contenu.js";
 import { enregistrerEtat, etat } from "../donnees/enregistrement.js";
-import { t } from "../outils/textes.js";
+import { langueCourante, t } from "../outils/textes.js";
 
 const sorte = (cle, ecrire) => ({
   cle,
@@ -24,9 +24,12 @@ export const ETIQUETTES = [
 
 export const etiquetteDe = (cle) => ETIQUETTES.find((e) => e.cle === cle) || ETIQUETTES[1];
 
+const dansLaLangue = (n) => (n.langue || "fr") === langueCourante();
+
 function toutesLesNotes() {
   return Object.entries(etat.notes || {})
     .filter(([, n]) => n && typeof n.texte === "string" && n.texte && Number.isInteger(Number(n.lecon)))
+    .filter(([, n]) => dansLaLangue(n))
     .map(([id, n]) => ({ ...n, id, lecon: Number(n.lecon), etiquette: etiquetteDe(n.etiquette).cle }))
     .filter((n) => !index || index.lecons.some((l) => l.numero === n.lecon));
 }

@@ -7,6 +7,7 @@ const ETAT_PAR_DEFAUT = () => ({
   terminees: {},
   taillePolice: 0,
   apparence: "clair",
+  langue: null,
   lectures: {},
 
   notes: {},
@@ -51,6 +52,7 @@ function assainir(lu) {
   for (const [cle, rang] of Object.entries(sain.lectures)) if (typeof rang !== "number") delete sain.lectures[cle];
   if (![-1, 0, 1, 2].includes(sain.taillePolice)) sain.taillePolice = 0;
   if (!["clair", "sombre", "systeme"].includes(sain.apparence)) sain.apparence = "clair";
+  if (typeof sain.langue !== "string" || !/^[a-z]{2}$/.test(sain.langue)) sain.langue = null;
   return sain;
 }
 

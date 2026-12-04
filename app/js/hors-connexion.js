@@ -10,7 +10,7 @@ export function installerHorsConnexion() {
       "style.css",
       "js/main.js",
       ...[...document.querySelectorAll('link[rel="modulepreload"]')].map((l) => l.getAttribute("href")),
-      "contenu/eglise.json",
+      "contenu/fr/eglise.json",
     ];
     let empreinte = null;
     setInterval(async () => {

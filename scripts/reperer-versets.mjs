@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 import { LIVRES, expressionReference } from "./livres-bibliques.mjs";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dossier = join(racine, "app", "contenu", "lecons");
+const dossier = join(racine, "app", "contenu", "fr", "lecons");
 
 function textes(lecon) {
   const out = [];

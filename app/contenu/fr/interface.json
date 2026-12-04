@@ -160,7 +160,8 @@
       "systeme": "Système",
       "clair": "Clair",
       "sombre": "Sombre"
-    }
+    },
+    "langue": "Langue"
   },
   "partage": {
     "titre": "Partager le cours",

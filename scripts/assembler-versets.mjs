@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Assemble les lots de textes bibliques rapportés par les recherches en un seul fichier
-// app/contenu/versets.json, et vérifie que toutes les références citées y figurent.
+// app/contenu/fr/versets.json, et vérifie que toutes les références citées y figurent.
 // Usage : node scripts/assembler-versets.mjs <dossier des lots>
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
@@ -46,14 +46,14 @@ const ordonnees = {};
 for (const r of attendues.map((a) => a.reference).sort((a, b) => a.localeCompare(b, "fr")))
   if (versets[r]) ordonnees[r] = versets[r];
 
-const sortie = join(racine, "app", "contenu", "versets.json");
+const sortie = join(racine, "app", "contenu", "fr", "versets.json");
 writeFileSync(
   sortie,
   JSON.stringify({ traduction: "Bible Louis Segond 1910", versets: ordonnees }, null, 2) + "\n"
 );
 
 const total = Object.values(ordonnees).reduce((n, p) => n + p.length, 0);
-console.log(`app/contenu/versets.json : ${Object.keys(ordonnees).length} référence(s), ${total} verset(s).`);
+console.log(`app/contenu/fr/versets.json : ${Object.keys(ordonnees).length} référence(s), ${total} verset(s).`);
 if (doublons.length) console.log(`  doublons entre lots : ${doublons.join(", ")}`);
 if (enTrop.length) console.log(`  ignorées (hors liste) : ${enTrop.join(", ")}`);
 if (vides.length) console.error(`  SANS TEXTE : ${vides.join(", ")}`);

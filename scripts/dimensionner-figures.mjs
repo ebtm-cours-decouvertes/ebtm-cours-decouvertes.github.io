@@ -8,7 +8,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const dossierLecons = join(racine, "app", "contenu", "lecons");
+const dossierLecons = join(racine, "app", "contenu", "fr", "lecons");
 const dossierFigures = join(racine, "app", "contenu", "figures");
 
 // En-tête PNG : signature (8 octets), longueur (4), type « IHDR » (4), largeur (4), hauteur (4).

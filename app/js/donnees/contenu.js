@@ -1,6 +1,9 @@
 import { echapper } from "../outils/html.js";
 import { definirTextes, t } from "../outils/textes.js";
 
+let dossierLangue = "contenu/fr";
+const dansLaLangue = (fichier) => `${dossierLangue}/${fichier}`;
+
 export let index = null;
 
 const leconsChargees = new Map();
@@ -12,11 +15,12 @@ export async function chargerJson(chemin) {
 }
 
 export async function chargerTextes(langue = "fr") {
-  definirTextes(langue, await chargerJson("contenu/interface.json"));
+  dossierLangue = `contenu/${langue}`;
+  definirTextes(langue, await chargerJson(dansLaLangue("interface.json")));
 }
 
 export async function chargerIndex() {
-  if (!index) index = await chargerJson("contenu/index.json");
+  if (!index) index = await chargerJson(dansLaLangue("index.json"));
   return index;
 }
 
@@ -27,7 +31,7 @@ export let motifReferences = null;
 export async function chargerVersets() {
   if (versets) return versets;
   try {
-    versets = await chargerJson("contenu/versets.json");
+    versets = await chargerJson(dansLaLangue("versets.json"));
   } catch (erreur) {
     console.warn("Versets indisponibles :", erreur);
     versets = { traduction: "", versets: {} };
@@ -50,7 +54,7 @@ export async function chargerLecon(numero) {
   const liste = await chargerIndex();
   const entree = liste.lecons.find((l) => l.numero === numero);
   if (!entree) throw new Error(t("contenu.leconAbsente", { numero }));
-  const lecon = await chargerJson(`contenu/lecons/${entree.fichier}`);
+  const lecon = await chargerJson(dansLaLangue(`lecons/${entree.fichier}`));
   leconsChargees.set(numero, lecon);
   return lecon;
 }
@@ -62,7 +66,7 @@ export async function chargerDocument(slug) {
   const liste = await chargerIndex();
   const entree = (liste.documents || []).find((d) => d.slug === slug);
   if (!entree) throw new Error(t("contenu.documentAbsent"));
-  const texte = await chargerJson(`contenu/documents/${entree.fichier}`);
+  const texte = await chargerJson(dansLaLangue(`documents/${entree.fichier}`));
   documentsCharges.set(slug, texte);
   return texte;
 }
@@ -72,10 +76,14 @@ export let versetsDocuments = null;
 export async function chargerVersetsDocuments() {
   if (versetsDocuments) return versetsDocuments;
   try {
-    versetsDocuments = await chargerJson("contenu/versets-documents.json");
+    versetsDocuments = await chargerJson(dansLaLangue("versets-documents.json"));
   } catch (erreur) {
     console.warn("Passages des documents indisponibles :", erreur);
     versetsDocuments = { traduction: "", reperes: {}, passages: {} };
   }
   return versetsDocuments;
+}
+
+export function chargerContenu(fichier) {
+  return chargerJson(dansLaLangue(fichier));
 }

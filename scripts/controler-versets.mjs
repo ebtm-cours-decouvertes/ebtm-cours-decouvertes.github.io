@@ -7,7 +7,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
-const table = JSON.parse(readFileSync(join(racine, "app", "contenu", "versets.json"), "utf8"));
+const table = JSON.parse(readFileSync(join(racine, "app", "contenu", "fr", "versets.json"), "utf8"));
 
 const SUSPECTS = [
   [/\bcf\.|V\.\s*\d+-\d+\s*:|\(\s*(?:Ac|Mt|Mc|Lu|Jn|Ro|1 Co|2 Co|Ga|Ep|Ph|Col|Hé|Ja|1 Pi|2 Pi|Ap)\s+\d+:\d+/, "renvoi d’appareil critique"],

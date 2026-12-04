@@ -1,4 +1,4 @@
-import { chargerJson } from "../donnees/contenu.js";
+import { chargerContenu } from "../donnees/contenu.js";
 import { enrichir } from "../interface/liens.js";
 import { retourLecons, zoneNavigation } from "../interface/page.js";
 import { afficherDans } from "../navigation/ecran.js";
@@ -7,7 +7,7 @@ import { t } from "../outils/textes.js";
 import { rendreBloc } from "./lecon.js";
 
 export async function afficherAPropos() {
-  const apropos = await chargerJson("contenu/a-propos.json");
+  const apropos = await chargerContenu("a-propos.json");
   const paragraphes = apropos.paragraphes
     .map((element) => (typeof element === "string" ? html`<p>${enrichir(element)}</p>` : rendreBloc(element)))
     .join("");
