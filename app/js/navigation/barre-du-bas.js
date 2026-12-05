@@ -2,9 +2,8 @@ import { ICONES_ONGLETS, navigationBas } from "../interface/page.js";
 import { icone, TRACES } from "../outils/icones.js";
 
 export function montrerNavigation(ecran) {
-  const lecture = !ecran || /^\/documents\//.test(ecran.cle);
-  navigationBas.hidden = lecture;
-  document.body.classList.toggle("avec-navigation", !lecture);
+  navigationBas.hidden = !ecran;
+  document.body.classList.toggle("avec-navigation", Boolean(ecran));
   for (const lien of navigationBas.querySelectorAll("[data-onglet]")) {
     if (ecran && lien.dataset.onglet === ecran.onglet) lien.setAttribute("aria-current", "page");
     else lien.removeAttribute("aria-current");

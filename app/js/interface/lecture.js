@@ -22,7 +22,7 @@ const COURSE_MONTRER_EXERCICES = 120;
 
 let seuilMontrer = COURSE_MONTRER;
 
-let ongletsRangeables = false;
+let barresRangeables = false;
 
 let derniereY = 0;
 
@@ -40,17 +40,18 @@ function montrerOnglets() {
 
 export function rendreOngletsRangeables(onglet) {
   const avecRangee = Boolean(zoneOnglets.querySelector(".onglets"));
+  const lecture = onglet === "lecture" || onglet === "document";
   barre.classList.toggle("barre--onglets", avecRangee);
   barre.classList.toggle("barre--rangee-mobile", avecRangee && onglet === "lecture");
-  ongletsRangeables = avecRangee;
-  seuilMontrer = onglet === "lecture" ? COURSE_MONTRER : COURSE_MONTRER_EXERCICES;
+  barresRangeables = avecRangee || onglet === "document";
+  seuilMontrer = lecture ? COURSE_MONTRER : COURSE_MONTRER_EXERCICES;
   derniereY = Math.max(0, window.scrollY);
   course = 0;
 }
 
 export function reposerBarre() {
   barre.classList.remove("barre--flottante", "barre--onglets", "barre--onglets-rangees", "barre--rangee-mobile");
-  ongletsRangeables = false;
+  barresRangeables = false;
   defilementDuLecteur = false;
   derniereY = 0;
   course = 0;
@@ -122,7 +123,7 @@ function surDefilement() {
   clearTimeout(minuterieAlignement);
   minuterieAlignement = setTimeout(auRepos, ALIGNEMENT_MS);
 
-  if (!ongletsRangeables) return;
+  if (!barresRangeables) return;
   const delta = y - derniereY;
   derniereY = y;
   if (delta === 0) return;

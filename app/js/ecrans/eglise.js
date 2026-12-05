@@ -4,7 +4,7 @@ import {
   chargerIndex,
   chargerVersetsDocuments,
 } from "../donnees/contenu.js";
-import { reprendreLecture } from "../interface/lecture.js";
+import { rendreOngletsRangeables, reprendreLecture } from "../interface/lecture.js";
 import { enrichir } from "../interface/liens.js";
 import { boutonAffichage, retourEglise, zoneNavigation } from "../interface/page.js";
 import { afficherDans } from "../navigation/ecran.js";
@@ -128,5 +128,6 @@ export async function afficherDocument(slug) {
   zoneNavigation.innerHTML = retourEglise();
   boutonAffichage.hidden = false;
   reprendreLecture(`document/${slug}`);
+  rendreOngletsRangeables("document");
 }
 
