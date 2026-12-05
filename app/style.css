@@ -850,6 +850,7 @@ a[href^="#/"] {
 }
 
 .choix-langue .ligne-lecon {
+  -webkit-tap-highlight-color: transparent;
   width: 100%;
   margin: 0;
   border: 0;
