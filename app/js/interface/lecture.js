@@ -43,7 +43,7 @@ export function rendreOngletsRangeables(onglet) {
   const lecture = onglet === "lecture" || onglet === "document";
   barre.classList.toggle("barre--onglets", avecRangee);
   barre.classList.toggle("barre--rangee-mobile", avecRangee && onglet === "lecture");
-  barresRangeables = avecRangee || onglet === "document";
+  barresRangeables = avecRangee || lecture;
   seuilMontrer = lecture ? COURSE_MONTRER : COURSE_MONTRER_EXERCICES;
   derniereY = Math.max(0, window.scrollY);
   course = 0;

@@ -1262,8 +1262,8 @@ test("3 · Réponses et réglages", "changer la taille du texte dans Plus : le b
   const page = await t.page({ hauteur: 600 });
   await aller(page, "/plus");
   const position = () => page.locator('#principal [data-reglage="plus"]').evaluate((b) => Math.round(b.getBoundingClientRect().top));
-  // Le bouton d'abord à l'écran, comme le lecteur l'y amène : avec six langues, la liste des
-  // langues le pousse sous le bas d'un écran de 600 px, et le toucher ferait défiler la page.
+  // Le bouton d'abord à l'écran, comme le lecteur l'y amène : s'il était sous le bas d'un écran
+  // de 600 px (ce fut le cas avec la liste des six langues), le toucher ferait défiler la page.
   await page.locator('#principal [data-reglage="plus"]').scrollIntoViewIfNeeded();
   await pause(200);
   const avant = await position();
@@ -1273,6 +1273,51 @@ test("3 · Réponses et réglages", "changer la taille du texte dans Plus : le b
     t.verifier(Math.abs((await position()) - avant) <= 3, `après A+, le bouton a bougé de ${(await position()) - avant} px sous le doigt`);
   }
   await controlerSante(t, page, "taille changée dans Plus");
+});
+
+// Le choix de la langue, dans Plus, est une ligne qui se déplie (modèle « Disclosure » du W3C) :
+// repliée, ses langues sont hors d'atteinte ; un toucher ou Entrée l'ouvre et la referme ; une
+// langue choisie recharge l'application dans cette langue.
+test("3 · Réponses et réglages", "choix de la langue dans Plus : la ligne se déplie, se replie, et change la langue", async (t) => {
+  const page = await t.page();
+  await aller(page, "/plus");
+  const tete = '#principal [data-reglage="langues"]';
+  const lire = () =>
+    page.evaluate(() => {
+      const bouton = document.querySelector('#principal [data-reglage="langues"]');
+      const corps = document.getElementById(bouton.getAttribute("aria-controls"));
+      return {
+        ouverte: bouton.getAttribute("aria-expanded"),
+        inerte: corps.inert,
+        hauteur: Math.round(corps.getBoundingClientRect().height),
+        langues: corps.querySelectorAll("[data-langue]").length,
+      };
+    });
+  const decrire = (e) => `aria-expanded ${e.ouverte}, inert ${e.inerte}, ${e.hauteur} px`;
+  let e = await lire();
+  t.verifier(e.ouverte === "false" && e.inerte && e.hauteur === 0, `au départ, la liste des langues n'est pas repliée (${decrire(e)})`);
+  t.verifier(e.langues === 5, `la liste propose ${e.langues} langue(s) au lieu des cinq autres`);
+  await toucher(page, tete);
+  await pause(700);
+  e = await lire();
+  if (!t.verifier(e.ouverte === "true" && !e.inerte && e.hauteur > 200, `après un toucher, la liste ne se déplie pas (${decrire(e)})`)) return;
+  await page.locator(tete).focus();
+  await page.keyboard.press("Enter");
+  await pause(700);
+  e = await lire();
+  t.verifier(e.ouverte === "false" && e.inerte && e.hauteur === 0, `Entrée ne replie pas la liste (${decrire(e)})`);
+  await toucher(page, tete);
+  await pause(700);
+  await Promise.all([page.waitForEvent("load"), toucher(page, '#principal [data-langue="en"]')]);
+  await page.waitForFunction(() => document.getElementById("principal") && document.getElementById("principal").children.length > 0);
+  await repos(page);
+  const apres = await page.evaluate(() => ({
+    lang: document.documentElement.lang,
+    nom: (document.querySelector("#langue-courante") || {}).textContent,
+  }));
+  t.verifier(apres.lang.startsWith("en") && apres.nom === "English", `après avoir choisi English, la page est en « ${apres.lang} » et la ligne dit « ${apres.nom} »`);
+  t.verifier((await etatEnregistre(page)).langue === "en", "la langue choisie n'est pas enregistrée");
+  await controlerSante(t, page, "langue changée dans Plus");
 });
 
 test("3 · Réponses et réglages", "effacer toutes mes réponses : annuler, puis confirmer", async (t) => {

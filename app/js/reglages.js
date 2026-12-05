@@ -71,19 +71,35 @@ const adresseDuCours = () => location.origin + location.pathname + "?installer";
 
 function htmlLangues() {
   if (langues.length < 2) return "";
-  return html`<h2 class="titre-section">${t("reglages.langue")}</h2>
-      <ul class="liste-lignes liste-langues" aria-label="${t("reglages.langue")}">
-        ${langues
-          .map((l) => {
-            const choisie = l.code === langueCourante();
-            return html`<li>
-                <button type="button" class="ligne-lecon ligne-lecon--fine ligne-langue" data-langue="${echapper(l.code)}"
-                  lang="${echapper(l.code)}" aria-pressed="${choisie}"
-                  ><span class="ligne-lecon__titre">${echapper(l.nom)}</span>${choisie ? `<span class="ligne-langue__coche">${icone(TRACES.coche, 22, 2.2)}</span>` : ""}</button>
-              </li>`;
-          })
-          .join("")}
-      </ul>`;
+  const courante = langues.find((l) => l.code === langueCourante()) || langues[0];
+  return html`<h2 class="titre-section" id="langue-titre">${t("reglages.langue")}</h2>
+      <div class="choix-langue">
+        <button type="button" class="ligne-lecon ligne-lecon--fine choix-langue__tete" data-reglage="langues"
+          aria-expanded="false" aria-controls="langue-autres" aria-labelledby="langue-titre langue-courante">
+          <span class="ligne-lecon__titre" id="langue-courante" lang="${echapper(courante.code)}">${echapper(courante.nom)}</span>
+          <span class="choix-langue__chevron">${icone(TRACES.chevronBas, 20)}</span>
+        </button>
+        <div class="choix-langue__corps" id="langue-autres" inert>
+          <ul class="choix-langue__liste">
+            ${langues
+              .filter((l) => l !== courante)
+              .map(
+                (l) => html`<li>
+                  <button type="button" class="ligne-lecon ligne-lecon--fine" data-langue="${echapper(l.code)}" lang="${echapper(l.code)}"
+                    ><span class="ligne-lecon__titre">${echapper(l.nom)}</span></button>
+                </li>`
+              )
+              .join("")}
+          </ul>
+        </div>
+      </div>`;
+}
+
+function basculerLangues(tete) {
+  const ouverte = tete.getAttribute("aria-expanded") !== "true";
+  tete.setAttribute("aria-expanded", String(ouverte));
+  tete.parentElement.classList.toggle("choix-langue--ouvert", ouverte);
+  document.getElementById(tete.getAttribute("aria-controls")).inert = !ouverte;
 }
 
 export function htmlReglages({ complet }) {
@@ -160,6 +176,11 @@ export function rafraichirReglages(racine) {
 }
 
 export async function reglageTouche(racine, evenement) {
+  const teteLangues = evenement.target.closest('[data-reglage="langues"]');
+  if (teteLangues) {
+    basculerLangues(teteLangues);
+    return true;
+  }
   const langue = evenement.target.closest("[data-langue]");
   if (langue) {
     if (langue.dataset.langue !== langueCourante()) choisirLangue(langue.dataset.langue);
