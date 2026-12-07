@@ -256,12 +256,7 @@
     "entrainer": "Practice the verses",
     "agrandirImage": "Enlarge the image",
     "fin": {
-      "terminee": "Lesson completed.",
-      "toutes": "All lessons",
-      "nonTerminee": "Mark as not completed",
-      "marquer": "Mark the lesson as completed",
-      "invite": "When you have read the lesson, mark it as completed.",
-      "inviteAvecQuestions": "When you have read the lesson and answered the questions, mark it as completed."
+      "case": "I have completed this lesson"
     },
     "versetsAApprendre": "Verses to learn by heart:"
   },

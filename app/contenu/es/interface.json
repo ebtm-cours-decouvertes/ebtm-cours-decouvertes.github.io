@@ -256,12 +256,7 @@
     "entrainer": "Practicar los versículos",
     "agrandirImage": "Ampliar la imagen",
     "fin": {
-      "terminee": "Lección terminada.",
-      "toutes": "Todas las lecciones",
-      "nonTerminee": "Marcar como no terminada",
-      "marquer": "Marcar la lección como terminada",
-      "invite": "Cuando haya leído la lección, márquela como terminada.",
-      "inviteAvecQuestions": "Cuando haya leído la lección y respondido a las preguntas, márquela como terminada."
+      "case": "He terminado esta lección"
     },
     "versetsAApprendre": "Versículos para aprender de memoria:"
   },

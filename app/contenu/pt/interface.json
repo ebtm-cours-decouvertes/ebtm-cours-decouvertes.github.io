@@ -256,12 +256,7 @@
     "entrainer": "Praticar os versículos",
     "agrandirImage": "Ampliar a imagem",
     "fin": {
-      "terminee": "Lição concluída.",
-      "toutes": "Todas as lições",
-      "nonTerminee": "Marcar como não concluída",
-      "marquer": "Marcar a lição como concluída",
-      "invite": "Quando tiver lido a lição, marque-a como concluída.",
-      "inviteAvecQuestions": "Quando tiver lido a lição e respondido às perguntas, marque-a como concluída."
+      "case": "Concluí esta lição"
     },
     "versetsAApprendre": "Versículos para decorar:"
   },

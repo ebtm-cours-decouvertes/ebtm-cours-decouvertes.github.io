@@ -1137,20 +1137,23 @@ test("3 · Réponses et réglages", "case « Je sais les réciter » et leçon t
     await page.keyboard.press("Space");
     t.verifier(!(await page.locator('input[data-recitation="1"]').isChecked()), "la barre d'espace ne décoche pas la case");
   }
-  await toucher(page, '#fin-lecon [data-action="basculer-terminee"]');
+  // La fin de leçon est une case « J'ai terminé cette leçon » (7 décembre 2026).
+  await toucher(page, "#fin-lecon label.case");
   await repos(page);
-  t.verifier((await etatEnregistre(page)).terminees[1] === true, "« Marquer la leçon comme terminée » n'enregistre rien");
-  t.verifier((await page.locator("#fin-lecon").textContent()).includes("Leçon terminée"), "la fin de leçon n'affiche pas « Leçon terminée »");
-  t.verifier(await page.evaluate(() => document.getElementById("fin-lecon").contains(document.activeElement)), "après avoir marqué la leçon, le focus est perdu");
+  t.verifier((await etatEnregistre(page)).terminees[1] === true, "cocher « J'ai terminé cette leçon » n'enregistre rien");
+  t.verifier(await page.locator('#fin-lecon input[data-action="basculer-terminee"]').isChecked(), "la case de fin de leçon ne se coche pas");
+  t.verifier(await page.evaluate(() => document.getElementById("fin-lecon").contains(document.activeElement)), "après avoir coché la fin de leçon, le focus est perdu");
   const r = await inspecter(page);
-  for (const m of [...r.fleches, ...r.soulignes]) t.defaut(`fin de leçon : ${m}`);
-  await toucher(page, '#fin-lecon a.bouton-principal');
+  for (const m of [...r.fleches, ...r.soulignes, ...r.cibles]) t.defaut(`fin de leçon : ${m}`);
+  await recharger(page);
   await repos(page);
-  t.verifier((await page.locator('a.ligne-lecon--terminee[href="#/lecon/1"]').count()) === 1, "« Toutes les leçons » ne ramène pas à l'accueil avec la leçon 1 « Terminée »");
+  t.verifier(await page.locator('#fin-lecon input[data-action="basculer-terminee"]').isChecked(), "la leçon n'est plus cochée terminée après rechargement");
+  await aller(page, "/");
+  t.verifier((await page.locator('a.ligne-lecon--terminee[href="#/lecon/1"]').count()) === 1, "l'accueil ne montre pas la leçon 1 « Terminée »");
   await aller(page, "/lecon/1/questions");
-  await toucher(page, '#fin-lecon [data-action="basculer-terminee"]');
+  await toucher(page, "#fin-lecon label.case");
   await repos(page);
-  t.verifier(!(await etatEnregistre(page)).terminees[1], "« Marquer comme non terminée » ne retire pas la marque");
+  t.verifier(!(await etatEnregistre(page)).terminees[1], "décocher la fin de leçon ne retire pas la marque");
   // La fin de lecture mène aux versets.
   await aller(page, "/lecon/1");
   if (await page.locator(".lecture__fin a.bouton-principal").count()) {

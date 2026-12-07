@@ -37,7 +37,8 @@ import { enumerer, langueCourante, t } from "../outils/textes.js";
 const ONGLETS = ["lecture", "versets", "questions"];
 
 export async function afficherLecon(numero, ongletDemande) {
-  const liste = await chargerIndex();
+
+  await chargerIndex();
   const lecon = await chargerLecon(numero);
 
   const disponibles = ONGLETS.filter(
@@ -49,7 +50,6 @@ export async function afficherLecon(numero, ongletDemande) {
   const onglet = disponibles.includes(ongletDemande) ? ongletDemande : "lecture";
 
   const dernier = disponibles[disponibles.length - 1];
-  const suivante = liste.lecons.find((l) => l.numero === numero + 1);
 
   const NOMS_ONGLETS = { lecture: t("lecon.onglets.lecture"), versets: t("lecon.onglets.versets"), questions: t("lecon.onglets.questions") };
   const enTete =
@@ -67,7 +67,7 @@ export async function afficherLecon(numero, ongletDemande) {
         ${enTete}
 
         <section id="panneau-lecture" class="panneau" role="tabpanel" aria-labelledby="onglet-lecture" data-lecon="${numero}" ${onglet !== "lecture" ? "hidden" : ""}>
-          ${rendreLecture(lecon, numero, dernier === "lecture", suivante)}
+          ${rendreLecture(lecon, numero, dernier === "lecture")}
         </section>
         ${
           disponibles.includes("versets")
@@ -79,7 +79,7 @@ export async function afficherLecon(numero, ongletDemande) {
         ${
           disponibles.includes("questions")
             ? html`<section id="panneau-questions" class="panneau" role="tabpanel" aria-labelledby="onglet-questions" ${onglet !== "questions" ? "hidden" : ""}>
-                ${rendreQuestions(lecon, suivante)}
+                ${rendreQuestions(lecon)}
               </section>`
             : ""
         }
@@ -115,7 +115,7 @@ export async function afficherLecon(numero, ongletDemande) {
   ajusterHauteurBarre();
 
   brancherVersets(principal);
-  brancherQuestions(principal, lecon, suivante);
+  brancherQuestions(principal, lecon);
 
   reprendreLecture(`${numero}/${onglet}`);
   rendreOngletsRangeables(onglet);
@@ -140,7 +140,7 @@ function boutonOnglet(numero, id, libelle, compte, actif) {
     </button>`;
 }
 
-function rendreLecture(lecon, numero, avecFinDeLecon, suivante) {
+function rendreLecture(lecon, numero, avecFinDeLecon) {
 
   const intro = (lecon.introduction || [])
     .map((element, i) =>
@@ -166,7 +166,7 @@ function rendreLecture(lecon, numero, avecFinDeLecon, suivante) {
             : ""
         }
       </article>
-      ${avecFinDeLecon ? blocFinDeLecon(lecon, suivante) : ""}
+      ${avecFinDeLecon ? blocFinDeLecon(lecon) : ""}
     `;
 }
 
@@ -289,7 +289,7 @@ function brancherVersets(racine) {
   });
 }
 
-function rendreQuestions(lecon, suivante) {
+function rendreQuestions(lecon) {
   const numero = lecon.numero;
   const blocs = lecon.questions
     .map((question) => {
@@ -324,33 +324,21 @@ function rendreQuestions(lecon, suivante) {
   return html`
       ${stockageIndisponible ? avertissementStockage() : ""}
       ${blocs}
-      ${blocFinDeLecon(lecon, suivante)}
+      ${blocFinDeLecon(lecon)}
     `;
 }
 
-function blocFinDeLecon(lecon, suivante) {
+function blocFinDeLecon(lecon) {
   const terminee = Boolean(etat.terminees[lecon.numero]);
   return html`<div class="fin-lecon" id="fin-lecon">
-      ${rendreFinLecon(terminee, suivante, lecon.questions.length > 0)}
+      <label class="case case--fin">
+        <input type="checkbox" data-action="basculer-terminee" ${terminee ? "checked" : ""} />
+        <span>${t("lecon.fin.case")}</span>
+      </label>
     </div>`;
 }
 
-function rendreFinLecon(terminee, suivante, avecQuestions) {
-  if (terminee) {
-
-    return html`
-        <p><strong>${t("lecon.fin.terminee")}</strong></p>
-        <a class="bouton-principal" href="#/">${t("lecon.fin.toutes")}</a>
-        <button class="bouton-principal bouton-principal--secondaire" data-action="basculer-terminee">${t("lecon.fin.nonTerminee")}</button>
-      `;
-  }
-  return html`
-      <p>${avecQuestions ? t("lecon.fin.inviteAvecQuestions") : t("lecon.fin.invite")}</p>
-      <button class="bouton-principal" data-action="basculer-terminee">${t("lecon.fin.marquer")}</button>
-    `;
-}
-
-function brancherQuestions(racine, lecon, suivante) {
+function brancherQuestions(racine, lecon) {
   const numero = lecon.numero;
 
   racine.querySelectorAll("textarea[data-question]").forEach((zone) => {
@@ -384,16 +372,11 @@ function brancherQuestions(racine, lecon, suivante) {
     });
   }
 
-  const zoneFin = racine.querySelector("#fin-lecon");
-  zoneFin.addEventListener("click", (evenement) => {
-    const bouton = evenement.target.closest("[data-action='basculer-terminee']");
-    if (!bouton) return;
-    if (etat.terminees[numero]) delete etat.terminees[numero];
-    else etat.terminees[numero] = true;
+  const caseFin = racine.querySelector("#fin-lecon input");
+  caseFin.addEventListener("change", () => {
+    if (caseFin.checked) etat.terminees[numero] = true;
+    else delete etat.terminees[numero];
     enregistrerEtat();
-    const terminee = Boolean(etat.terminees[numero]);
-    zoneFin.innerHTML = rendreFinLecon(terminee, suivante, lecon.questions.length > 0);
-    zoneFin.querySelector("button").focus();
   });
 }
 

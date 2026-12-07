@@ -256,12 +256,7 @@
     "entrainer": "S’entraîner aux versets",
     "agrandirImage": "Agrandir l’image",
     "fin": {
-      "terminee": "Leçon terminée.",
-      "toutes": "Toutes les leçons",
-      "nonTerminee": "Marquer comme non terminée",
-      "marquer": "Marquer la leçon comme terminée",
-      "invite": "Quand vous avez lu la leçon, marquez-la comme terminée.",
-      "inviteAvecQuestions": "Quand vous avez lu la leçon et répondu aux questions, marquez-la comme terminée."
+      "case": "J’ai terminé cette leçon"
     },
     "versetsAApprendre": "Versets à apprendre par cœur :"
   },

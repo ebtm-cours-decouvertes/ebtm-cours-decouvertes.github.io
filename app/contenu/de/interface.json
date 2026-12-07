@@ -256,12 +256,7 @@
     "entrainer": "Verse üben",
     "agrandirImage": "Bild vergrößern",
     "fin": {
-      "terminee": "Lektion abgeschlossen.",
-      "toutes": "Alle Lektionen",
-      "nonTerminee": "Als nicht abgeschlossen markieren",
-      "marquer": "Lektion als abgeschlossen markieren",
-      "invite": "Wenn Sie die Lektion gelesen haben, markieren Sie sie als abgeschlossen.",
-      "inviteAvecQuestions": "Wenn Sie die Lektion gelesen und die Fragen beantwortet haben, markieren Sie sie als abgeschlossen."
+      "case": "Ich habe diese Lektion abgeschlossen"
     },
     "versetsAApprendre": "Verse zum Auswendiglernen:"
   },
