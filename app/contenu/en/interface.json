@@ -278,8 +278,6 @@
   "questions": {
     "numero": "Question {numero}",
     "reciter": "I can recite them by heart",
-    "invite": "Your answer…",
-    "surCetAppareil": "Your answers stay on this device.",
     "refus": "Warning: this device is refusing to save. Your answer will be lost."
   },
   "ordinateur": {

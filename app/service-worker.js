@@ -1,4 +1,4 @@
-const VERSION = "2026-12-07-1";
+const VERSION = "2026-12-07-2";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [

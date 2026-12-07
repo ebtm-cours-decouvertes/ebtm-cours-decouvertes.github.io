@@ -56,5 +56,7 @@ export function installerClavier() {
 
 export function ajusterHauteur(zone) {
   zone.style.height = "auto";
-  zone.style.height = `${Math.max(zone.scrollHeight, 88)}px`;
+
+  const bords = zone.offsetHeight - zone.clientHeight;
+  zone.style.height = `${Math.max(zone.scrollHeight + bords, 88)}px`;
 }

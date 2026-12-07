@@ -313,8 +313,8 @@ function rendreQuestions(lecon, suivante) {
             <label class="question__intitule" for="${id}">
               <span class="etiquette">${t("questions.numero", { numero: question.numero })}</span>${enrichir(question.texte)}
             </label>
-            <textarea id="${id}" data-lecon="${numero}" data-question="${question.numero}" rows="3"
-              placeholder="${t("questions.invite")}" autocomplete="off" autocapitalize="sentences">${echapper(reponse(numero, question.numero))}</textarea>
+            <textarea id="${id}" data-lecon="${numero}" data-question="${question.numero}" rows="5"
+              autocomplete="off" autocapitalize="sentences">${echapper(reponse(numero, question.numero))}</textarea>
             <p class="question__etat" aria-live="polite"></p>
           </div>
         `;
@@ -325,7 +325,6 @@ function rendreQuestions(lecon, suivante) {
       ${stockageIndisponible ? avertissementStockage() : ""}
       ${blocs}
       ${blocFinDeLecon(lecon, suivante)}
-      <p class="pied">${t("questions.surCetAppareil")}</p>
     `;
 }
 

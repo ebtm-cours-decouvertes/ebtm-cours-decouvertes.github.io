@@ -278,8 +278,6 @@
   "questions": {
     "numero": "Pregunta {numero}",
     "reciter": "Sé recitarlos de memoria",
-    "invite": "Su respuesta…",
-    "surCetAppareil": "Sus respuestas permanecen en este dispositivo.",
     "refus": "Atención: este dispositivo se niega a guardar. Su respuesta se perderá."
   },
   "ordinateur": {

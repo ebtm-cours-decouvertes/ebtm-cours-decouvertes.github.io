@@ -278,8 +278,6 @@
   "questions": {
     "numero": "Question {numero}",
     "reciter": "Je sais les réciter par cœur",
-    "invite": "Votre réponse…",
-    "surCetAppareil": "Vos réponses restent sur cet appareil.",
     "refus": "Attention : cet appareil refuse d’enregistrer. Votre réponse sera perdue."
   },
   "ordinateur": {

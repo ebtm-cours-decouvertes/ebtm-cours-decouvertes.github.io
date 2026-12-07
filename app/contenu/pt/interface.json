@@ -278,8 +278,6 @@
   "questions": {
     "numero": "Pergunta {numero}",
     "reciter": "Sei recitá-los de cor",
-    "invite": "A sua resposta…",
-    "surCetAppareil": "As suas respostas ficam neste dispositivo.",
     "refus": "Atenção: este dispositivo recusa gravar. A sua resposta será perdida."
   },
   "ordinateur": {

@@ -278,8 +278,6 @@
   "questions": {
     "numero": "Frage {numero}",
     "reciter": "Ich kann sie auswendig aufsagen",
-    "invite": "Ihre Antwort …",
-    "surCetAppareil": "Ihre Antworten bleiben auf diesem Gerät.",
     "refus": "Achtung: Dieses Gerät verweigert das Speichern. Ihre Antwort geht verloren."
   },
   "ordinateur": {
