@@ -30,7 +30,7 @@ import { marquerOnglet } from "../navigation/routeur.js";
 import { prendreNoteAMontrer } from "../notes/fenetre.js";
 import { retourNotes } from "../notes/liste.js";
 import { montrerNoteDansLecon, peindreNotes } from "../notes/passages.js";
-import { deuxChiffres, echapper, html, insecable } from "../outils/html.js";
+import { echapper, html, insecable } from "../outils/html.js";
 import { LOUPE } from "../outils/icones.js";
 import { enumerer, langueCourante, t } from "../outils/textes.js";
 
@@ -54,9 +54,8 @@ export async function afficherLecon(numero, ongletDemande) {
   const NOMS_ONGLETS = { lecture: t("lecon.onglets.lecture"), versets: t("lecon.onglets.versets"), questions: t("lecon.onglets.questions") };
   const enTete =
     onglet === "lecture"
-      ? html`<p class="lecon-numero" aria-hidden="true">${deuxChiffres(lecon.numero)}</p>
-            <h1 class="lecon-titre"><span class="visuellement-cache">${t("lecon.titreCache", { numero: lecon.numero })}</span>${echapper(lecon.titre)}</h1>
-            <p class="surtitre">${t("lecon.pages", { pages: echapper(lecon.pages) })}</p>`
+      ? html`<h1 class="lecon-titre"><span class="visuellement-cache">${t("lecon.titreCache", { numero: lecon.numero })}</span>${echapper(lecon.titre)}</h1>
+            <p class="surtitre">${t("lecon.numeroEtPages", { numero: lecon.numero, pages: echapper(lecon.pages) })}</p>`
       : html`<h1 class="visuellement-cache">
             ${t("lecon.titreOngletLecon", { numero: lecon.numero, titre: echapper(lecon.titre), onglet: NOMS_ONGLETS[onglet] })}
           </h1>`;

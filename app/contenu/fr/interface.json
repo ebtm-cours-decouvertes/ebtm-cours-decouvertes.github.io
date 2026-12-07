@@ -93,12 +93,17 @@
       "bouton": "Tout supprimer",
       "oui": "Oui, supprimer",
       "refus": "Attention : cet appareil refuse d’enregistrer. Les notes restent ici.",
-      "question": {
-        "one": "Supprimer définitivement ces {n} notes ? Elles ne pourront plus être récupérées.",
-        "other": "Supprimer définitivement ces {n} notes ? Elles ne pourront plus être récupérées."
+      "titre": {
+        "one": "Supprimer définitivement ces {n} notes ?",
+        "other": "Supprimer définitivement ces {n} notes ?"
+      },
+      "explication": {
+        "one": "Elles ne pourront plus être récupérées.",
+        "other": "Elles ne pourront plus être récupérées."
       },
       "fait": "Notes supprimées.",
-      "questionUne": "Supprimer définitivement cette note ? Elle ne pourra plus être récupérée.",
+      "titreUne": "Supprimer définitivement cette note ?",
+      "explicationUne": "Elle ne pourra plus être récupérée.",
       "faitUne": "Note supprimée."
     },
     "origine": "Leçon {numero} · {sorte}",
@@ -122,7 +127,8 @@
       "type": "Type de note",
       "retirer": {
         "bouton": "Retirer cette note",
-        "question": "Retirer cette note ? Le passage ne sera plus coloré.",
+        "titre": "Retirer cette note ?",
+        "explication": "Elle restera 30 jours dans « Récemment supprimées ».",
         "oui": "Oui, retirer"
       },
       "refus": "Attention : cet appareil refuse d’enregistrer. Votre note sera perdue."
@@ -204,7 +210,8 @@
       "bouton": "Effacer toutes mes réponses",
       "oui": "Oui, tout effacer",
       "fait": "Vos réponses ont été effacées.",
-      "question": "Êtes-vous sûr ? Toutes vos réponses, vos notes, les versets cochés et les leçons terminées seront effacés de cet appareil. C’est définitif, et ils ne sont enregistrés nulle part ailleurs."
+      "titre": "Effacer toutes vos réponses ?",
+      "explication": "Vos notes, les versets cochés et les leçons terminées seront aussi effacés de cet appareil. C’est définitif : rien n’est enregistré ailleurs."
     }
   },
   "plus": {
@@ -243,7 +250,7 @@
       }
     },
     "titreCache": "Leçon {numero} · ",
-    "pages": "Pages {pages} du livret",
+    "numeroEtPages": "Leçon {numero} · pages {pages} du livret",
     "titreOngletLecon": "Leçon {numero} · {titre} — {onglet}",
     "titreOnglet": "Leçon {numero} · {titre}",
     "entrainer": "S’entraîner aux versets",

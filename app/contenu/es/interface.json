@@ -93,12 +93,17 @@
       "bouton": "Eliminar todo",
       "oui": "Sí, eliminar",
       "refus": "Atención: este dispositivo se niega a guardar. Las notas permanecen aquí.",
-      "question": {
-        "one": "¿Eliminar definitivamente estas {n} notas? Ya no se podrán recuperar.",
-        "other": "¿Eliminar definitivamente estas {n} notas? Ya no se podrán recuperar."
+      "titre": {
+        "one": "¿Eliminar definitivamente estas {n} notas?",
+        "other": "¿Eliminar definitivamente estas {n} notas?"
+      },
+      "explication": {
+        "one": "Ya no se podrán recuperar.",
+        "other": "Ya no se podrán recuperar."
       },
       "fait": "Notas eliminadas.",
-      "questionUne": "¿Eliminar definitivamente esta nota? Ya no se podrá recuperar.",
+      "titreUne": "¿Eliminar definitivamente esta nota?",
+      "explicationUne": "Ya no se podrá recuperar.",
       "faitUne": "Nota eliminada."
     },
     "origine": "Lección {numero} · {sorte}",
@@ -122,7 +127,8 @@
       "type": "Tipo de nota",
       "retirer": {
         "bouton": "Quitar esta nota",
-        "question": "¿Quitar esta nota? El pasaje ya no estará coloreado.",
+        "titre": "¿Quitar esta nota?",
+        "explication": "Permanecerá 30 días en «Eliminadas recientemente».",
         "oui": "Sí, quitar"
       },
       "refus": "Atención: este dispositivo se niega a guardar. Su nota se perderá."
@@ -204,7 +210,8 @@
       "bouton": "Borrar todas mis respuestas",
       "oui": "Sí, borrar todo",
       "fait": "Sus respuestas se han borrado.",
-      "question": "¿Está seguro? Todas sus respuestas, sus notas, los versículos marcados y las lecciones terminadas se borrarán de este dispositivo. Es definitivo, y no están guardados en ningún otro lugar."
+      "titre": "¿Borrar todas sus respuestas?",
+      "explication": "Sus notas, los versículos marcados y las lecciones terminadas también se borrarán de este dispositivo. Es definitivo: no se guarda nada en ningún otro lugar."
     }
   },
   "plus": {
@@ -243,7 +250,7 @@
       }
     },
     "titreCache": "Lección {numero} · ",
-    "pages": "Páginas {pages} del cuadernillo",
+    "numeroEtPages": "Lección {numero} · páginas {pages} del cuadernillo",
     "titreOngletLecon": "Lección {numero} · {titre} — {onglet}",
     "titreOnglet": "Lección {numero} · {titre}",
     "entrainer": "Practicar los versículos",

@@ -93,12 +93,17 @@
       "bouton": "Delete all",
       "oui": "Yes, delete",
       "refus": "Warning: this device is refusing to save. The notes remain here.",
-      "question": {
-        "one": "Permanently delete {n} note? It can no longer be recovered.",
-        "other": "Permanently delete these {n} notes? They can no longer be recovered."
+      "titre": {
+        "one": "Permanently delete {n} note?",
+        "other": "Permanently delete these {n} notes?"
+      },
+      "explication": {
+        "one": "It can no longer be recovered.",
+        "other": "They can no longer be recovered."
       },
       "fait": "Notes deleted.",
-      "questionUne": "Permanently delete this note? It can no longer be recovered.",
+      "titreUne": "Permanently delete this note?",
+      "explicationUne": "It can no longer be recovered.",
       "faitUne": "Note deleted."
     },
     "origine": "Lesson {numero} · {sorte}",
@@ -122,7 +127,8 @@
       "type": "Type of note",
       "retirer": {
         "bouton": "Remove this note",
-        "question": "Remove this note? The passage will no longer be highlighted.",
+        "titre": "Remove this note?",
+        "explication": "It will stay in “Recently deleted” for 30 days.",
         "oui": "Yes, remove"
       },
       "refus": "Warning: this device is refusing to save. Your note will be lost."
@@ -204,7 +210,8 @@
       "bouton": "Erase all my answers",
       "oui": "Yes, erase everything",
       "fait": "Your answers have been erased.",
-      "question": "Are you sure? All your answers, your notes, the checked verses and the completed lessons will be erased from this device. This is permanent, and they are not saved anywhere else."
+      "titre": "Erase all your answers?",
+      "explication": "Your notes, the checked verses and the completed lessons will also be erased from this device. This is permanent: nothing is saved anywhere else."
     }
   },
   "plus": {
@@ -243,7 +250,7 @@
       }
     },
     "titreCache": "Lesson {numero} · ",
-    "pages": "Pages {pages} of the booklet",
+    "numeroEtPages": "Lesson {numero} · pages {pages} of the booklet",
     "titreOngletLecon": "Lesson {numero} · {titre} — {onglet}",
     "titreOnglet": "Lesson {numero} · {titre}",
     "entrainer": "Practice the verses",

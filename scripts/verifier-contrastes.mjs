@@ -137,26 +137,35 @@ const PAIRES = [
   // « OK » de la fenêtre d'une note (violet sur la carte).
   ["bouton « Retirer »", "fond", "danger", 4.5],
   ["« OK » de la fenêtre d’une note", "violet", "carte", 4.5],
-  // Les pastilles de couleur des notes (barre des choix, fenêtre, « Mes notes ») : éléments
-  // graphiques, 3 pour 1 sur la page, sur le choix enfoncé et sur le fond de leur passage.
+  // Les pastilles de couleur des notes (barre des choix, titre et menu de la fenêtre, « Mes
+  // notes ») : éléments graphiques, 3 pour 1 sur la page et sur le fond de leur passage. Le
+  // second sert aussi au bord du post-it pendant qu'on écrit (sa couleur de type sur son fond).
   ["pastille « Pas compris » sur page", "point-comprends", "fond", 3],
-  ["pastille « Pas compris » choix enfoncé", "point-comprends", "fond", 3],
   ["pastille « Pas compris » sur passage", "point-comprends", "note-comprends", 3],
   ["pastille « Ma question » sur page", "point-question", "fond", 3],
-  ["pastille « Ma question » choix enfoncé", "point-question", "fond", 3],
   ["pastille « Ma question » sur passage", "point-question", "note-question", 3],
   ["pastille « À vivre » sur page", "point-vivre", "fond", 3],
-  ["pastille « À vivre » choix enfoncé", "point-vivre", "fond", 3],
   ["pastille « À vivre » sur passage", "point-vivre", "note-vivre", 3],
   ["pastille « Pour prier » sur page", "point-prier", "fond", 3],
-  ["pastille « Pour prier » choix enfoncé", "point-prier", "fond", 3],
   ["pastille « Pour prier » sur passage", "point-prier", "note-prier", 3],
   ["pastille « Ça m’encourage » sur page", "point-encourage", "fond", 3],
-  ["pastille « Ça m’encourage » choix enfoncé", "point-encourage", "fond", 3],
   ["pastille « Ça m’encourage » sur passage", "point-encourage", "note-encourage", 3],
   ["pastille « À retenir » sur page", "point-retenir", "fond", 3],
-  ["pastille « À retenir » choix enfoncé", "point-retenir", "fond", 3],
   ["pastille « À retenir » sur passage", "point-retenir", "note-retenir", 3],
+  // La fenêtre d'une note (7 décembre 2026) : l'invitation grise dans le post-it, sur la couleur
+  // du type ; « Voir dans la leçon » au pied ; la poubelle rouge sur la carte (« texte rouge sur
+  // carte », plus haut).
+  ["invitation sur post-it « Pas compris »", "invite-postit", "note-comprends", 4.5],
+  ["invitation sur post-it « Ma question »", "invite-postit", "note-question", 4.5],
+  ["invitation sur post-it « À vivre »", "invite-postit", "note-vivre", 4.5],
+  ["invitation sur post-it « Pour prier »", "invite-postit", "note-prier", 4.5],
+  ["invitation sur post-it « Ça m’encourage »", "invite-postit", "note-encourage", 4.5],
+  ["invitation sur post-it « À retenir »", "invite-postit", "note-retenir", 4.5],
+  ["« Voir dans la leçon » de la fenêtre d’une note", "note-voir", "carte", 4.5],
+  // Les questions avant d'effacer, sur leur fond (plus clair que la carte en sombre).
+  ["titre d’une question avant d’effacer", "encre", "confirmation-fond", 4.5],
+  ["explication d’une question avant d’effacer", "texte-doux", "confirmation-fond", 4.5],
+  ["poubelle et « Oui » d’une question avant d’effacer", "danger-texte", "confirmation-fond", 4.5],
   // Le petit message du bas : couleurs du texte et du fond inversées.
   ["message du bas", "fond", "encre", 4.5],
   // Design « Épure » (26 novembre 2026) : bouton principal, filet épais,

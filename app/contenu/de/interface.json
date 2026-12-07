@@ -93,12 +93,17 @@
       "bouton": "Alle löschen",
       "oui": "Ja, löschen",
       "refus": "Achtung: Dieses Gerät verweigert das Speichern. Die Notizen bleiben hier.",
-      "question": {
-        "one": "Diese {n} Notiz endgültig löschen? Sie kann nicht wiederhergestellt werden.",
-        "other": "Diese {n} Notizen endgültig löschen? Sie können nicht wiederhergestellt werden."
+      "titre": {
+        "one": "Diese {n} Notiz endgültig löschen?",
+        "other": "Diese {n} Notizen endgültig löschen?"
+      },
+      "explication": {
+        "one": "Sie kann nicht wiederhergestellt werden.",
+        "other": "Sie können nicht wiederhergestellt werden."
       },
       "fait": "Notizen gelöscht.",
-      "questionUne": "Diese Notiz endgültig löschen? Sie kann nicht wiederhergestellt werden.",
+      "titreUne": "Diese Notiz endgültig löschen?",
+      "explicationUne": "Sie kann nicht wiederhergestellt werden.",
       "faitUne": "Notiz gelöscht."
     },
     "origine": "Lektion {numero} · {sorte}",
@@ -122,7 +127,8 @@
       "type": "Notizart",
       "retirer": {
         "bouton": "Diese Notiz entfernen",
-        "question": "Diese Notiz entfernen? Die Stelle ist dann nicht mehr farbig markiert.",
+        "titre": "Diese Notiz entfernen?",
+        "explication": "Sie bleibt 30 Tage unter „Zuletzt gelöscht“.",
         "oui": "Ja, entfernen"
       },
       "refus": "Achtung: Dieses Gerät verweigert das Speichern. Ihre Notiz geht verloren."
@@ -204,7 +210,8 @@
       "bouton": "Alle meine Antworten löschen",
       "oui": "Ja, alles löschen",
       "fait": "Ihre Antworten wurden gelöscht.",
-      "question": "Sind Sie sicher? Alle Ihre Antworten, Ihre Notizen, die abgehakten Verse und die abgeschlossenen Lektionen werden von diesem Gerät gelöscht. Das ist endgültig, und sie sind nirgendwo sonst gespeichert."
+      "titre": "Alle Ihre Antworten löschen?",
+      "explication": "Ihre Notizen, die abgehakten Verse und die abgeschlossenen Lektionen werden ebenfalls von diesem Gerät gelöscht. Das ist endgültig: Nichts davon ist anderswo gespeichert."
     }
   },
   "plus": {
@@ -243,7 +250,7 @@
       }
     },
     "titreCache": "Lektion {numero} · ",
-    "pages": "Seiten {pages} im Kursheft",
+    "numeroEtPages": "Lektion {numero} · Seiten {pages} im Kursheft",
     "titreOngletLecon": "Lektion {numero} · {titre} — {onglet}",
     "titreOnglet": "Lektion {numero} · {titre}",
     "entrainer": "Verse üben",

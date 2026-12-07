@@ -1469,12 +1469,17 @@ test("4 · Notes", "noter et écrire, rouvrir, changer de type, retirer puis ré
   await repos(page);
   t.verifier((await page.locator("#note-ecrit").inputValue()) === texte, "la note rouverte ne montre pas ce qui avait été écrit");
 
-  await page.locator('.feuille--note [data-choix-etiquette="prier"]').tap();
-  await pause(300);
+  // Le type se change par le titre, qui s'ouvre en menu (7 décembre 2026).
+  await page.locator(".feuille--note .note-type").tap();
+  await pause(700);
+  await page.locator('.note-menu__ligne[data-type="prier"]').tap();
+  await pause(700);
   notes = await notesEnregistrees(page);
   t.verifier(notes[0].etiquette === "prier", "changer de type dans la fenêtre n'est pas enregistré");
-  t.verifier((await page.locator("#note-titre").textContent()).trim() === "Pour prier", "le titre de la fenêtre ne suit pas le nouveau type");
-  t.verifier((await page.locator('.feuille--note [aria-pressed="true"]').count()) === 1, "il n'y a pas exactement un type marqué comme choisi");
+  t.verifier((await page.locator(".note-type__nom").textContent()).trim() === "Pour prier", "le titre de la fenêtre ne suit pas le nouveau type");
+  t.verifier((await page.locator(".note-type").getAttribute("aria-expanded")) === "false", "le menu du type reste ouvert après un choix");
+  const autres = await page.$$eval(".note-menu__ligne", (l) => l.map((x) => x.dataset.type));
+  t.verifier(autres.length === 5 && !autres.includes("prier"), `le menu ne propose pas les cinq autres types : ${autres.join(", ")}`);
 
   // Retirer : confirmation, annulation, puis retrait.
   await page.locator('.feuille--note [data-retirer="demander"]').tap();
@@ -1534,7 +1539,7 @@ test("4 · Notes", "« Tout supprimer » vide les notes récemment supprimées, 
   if (!t.verifier((await page.locator('[data-vider="demander"]').count()) === 1, `« Tout supprimer » n'apparaît pas sous les notes supprimées (écran : ${await page.evaluate(() => location.hash + " · " + document.querySelector("#principal").innerText.slice(0, 200).replace(/\s+/g, " "))})`)) return;
   await page.locator('[data-vider="demander"]').tap();
   t.verifier((await page.locator('[data-vider="confirmer"]').count()) === 1, "« Tout supprimer » ne demande pas de confirmation");
-  t.verifier((await page.locator(".reglage__avertissement").textContent()).includes("ces 2 notes"), "la confirmation ne dit pas combien de notes seront supprimées");
+  t.verifier((await page.locator("#confirmation-question").textContent()).includes("ces 2 notes"), "la confirmation ne dit pas combien de notes seront supprimées");
   await page.locator('[data-vider="annuler"]').tap();
   t.verifier((await page.locator('[data-vider="demander"]').count()) === 1, "« Annuler » ne revient pas au bouton « Tout supprimer »");
   t.verifier((await compter()).retirees === 2, "« Annuler » a supprimé des notes");
@@ -1588,6 +1593,51 @@ test("4 · Notes", "confirmations en deux temps : le focus va à « Annuler », 
   await page.waitForSelector('[data-vider="demander"]', { timeout: 3000 }).catch(() => {});
   await essayer("« Tout supprimer »", "vider");
   await controlerSante(t, page, "confirmations annulées");
+});
+
+// Le menu du titre de la fenêtre d'une note (7 décembre 2026) : il naît du titre, son rond tombe
+// sur celui du titre ; au clavier, flèche bas l'ouvre sur le premier type, Échap le referme seul
+// et rend le focus au titre ; la question avant de retirer dit les 30 jours. Témoin : le menu
+// décalé exprès de 6 px doit être repéré par la mesure.
+test("4 · Notes", "le menu du titre : aligné sur le titre, clavier, Échap", async (t) => {
+  const page = await t.page();
+  await aller(page, "/lecon/1");
+  const r = await noter(page, "geôlier", "question");
+  if (!t.verifier(!r.erreur, r.erreur)) return;
+  await page.waitForFunction(() => document.querySelector(".feuille--note").classList.contains("feuille--ouverte"), null, { timeout: 3000 }).catch(() => {});
+  await repos(page);
+  const ecart = () =>
+    page.evaluate(() => {
+      const a = document.querySelector(".note-type .pastille").getBoundingClientRect();
+      const b = document.querySelector(".note-menu__tete .pastille").getBoundingClientRect();
+      return Math.max(Math.abs(a.left - b.left), Math.abs(a.top - b.top));
+    });
+  await page.locator(".feuille--note .note-type").tap();
+  await pause(800);
+  const menu = page.locator(".note-menu");
+  t.verifier(await menu.evaluate((m) => getComputedStyle(m).visibility === "visible" && m.offsetHeight > 200), "le menu du titre ne s'ouvre pas en grand");
+  // Témoin : le menu décalé exprès.
+  await menu.evaluate((m) => (m.style.marginLeft = "6px"));
+  t.verifier((await ecart()) > 3, "la mesure ne repère pas un menu décalé exprès");
+  await menu.evaluate((m) => (m.style.marginLeft = ""));
+  const mesure = await ecart();
+  t.verifier(mesure <= 1, `le rond du menu n'est pas sur celui du titre (écart ${mesure.toFixed(1)} px)`);
+  await page.keyboard.press("Escape");
+  await pause(700);
+  t.verifier((await page.locator(".note-type").getAttribute("aria-expanded")) === "false", "Échap ne referme pas le menu du titre");
+  t.verifier(await page.evaluate(() => document.querySelector(".feuille--note").classList.contains("feuille--ouverte")), "Échap dans le menu ferme aussi la fenêtre de la note");
+  t.verifier(await page.evaluate(() => document.activeElement && document.activeElement.matches(".note-type")), "après Échap, le focus n'est pas revenu sur le titre");
+  await page.keyboard.press("ArrowDown");
+  await pause(300);
+  t.verifier(await page.evaluate(() => document.activeElement && document.activeElement.matches(".note-menu__ligne:first-child")), "flèche bas sur le titre n'ouvre pas le menu sur le premier type");
+  await page.keyboard.press("Escape");
+  await pause(700);
+  await page.locator('.feuille--note [data-retirer="demander"]').tap();
+  await pause(400);
+  t.verifier((await page.locator("#confirmation-explication").textContent()).includes("30"), "la question avant de retirer ne dit pas que la note reste 30 jours");
+  await page.locator('[data-retirer="annuler"]').tap();
+  await fermerNoteOuverte(page);
+  await controlerSante(t, page, "menu du titre");
 });
 
 test("4 · Notes", "les six types, puis l'onglet Notes et « Voir dans la leçon »", async (t) => {

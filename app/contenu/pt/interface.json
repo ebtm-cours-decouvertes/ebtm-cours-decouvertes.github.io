@@ -93,12 +93,17 @@
       "bouton": "Eliminar tudo",
       "oui": "Sim, eliminar",
       "refus": "Atenção: este dispositivo recusa gravar. As notas continuam aqui.",
-      "question": {
-        "one": "Eliminar definitivamente estas {n} notas? Não poderão ser recuperadas.",
-        "other": "Eliminar definitivamente estas {n} notas? Não poderão ser recuperadas."
+      "titre": {
+        "one": "Eliminar definitivamente estas {n} notas?",
+        "other": "Eliminar definitivamente estas {n} notas?"
+      },
+      "explication": {
+        "one": "Não poderão ser recuperadas.",
+        "other": "Não poderão ser recuperadas."
       },
       "fait": "Notas eliminadas.",
-      "questionUne": "Eliminar definitivamente esta nota? Não poderá ser recuperada.",
+      "titreUne": "Eliminar definitivamente esta nota?",
+      "explicationUne": "Não poderá ser recuperada.",
       "faitUne": "Nota eliminada."
     },
     "origine": "Lição {numero} · {sorte}",
@@ -122,7 +127,8 @@
       "type": "Tipo de nota",
       "retirer": {
         "bouton": "Retirar esta nota",
-        "question": "Retirar esta nota? A passagem deixará de estar colorida.",
+        "titre": "Retirar esta nota?",
+        "explication": "Ficará 30 dias em «Eliminadas recentemente».",
         "oui": "Sim, retirar"
       },
       "refus": "Atenção: este dispositivo recusa gravar. A sua nota será perdida."
@@ -204,7 +210,8 @@
       "bouton": "Apagar todas as minhas respostas",
       "oui": "Sim, apagar tudo",
       "fait": "As suas respostas foram apagadas.",
-      "question": "Tem a certeza? Todas as suas respostas, as suas notas, os versículos assinalados e as lições concluídas serão apagados deste dispositivo. É definitivo, e não estão guardados em mais lado nenhum."
+      "titre": "Apagar todas as suas respostas?",
+      "explication": "As suas notas, os versículos assinalados e as lições concluídas também serão apagados deste dispositivo. É definitivo: nada está guardado em mais lado nenhum."
     }
   },
   "plus": {
@@ -243,7 +250,7 @@
       }
     },
     "titreCache": "Lição {numero} · ",
-    "pages": "Páginas {pages} da brochura",
+    "numeroEtPages": "Lição {numero} · páginas {pages} da brochura",
     "titreOngletLecon": "Lição {numero} · {titre} — {onglet}",
     "titreOnglet": "Lição {numero} · {titre}",
     "entrainer": "Praticar os versículos",

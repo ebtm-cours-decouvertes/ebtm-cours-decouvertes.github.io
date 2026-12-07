@@ -6,11 +6,7 @@ import {
   mettreEnAttente,
   retirerDeLAttente,
 } from "../donnees/enregistrement.js";
-import {
-  boutonEnDeuxTemps,
-  demanderConfirmation,
-  questionEnDeuxTemps,
-} from "../fenetres/confirmation.js";
+import { demanderConfirmation, questionEnDeuxTemps } from "../fenetres/confirmation.js";
 import { cacherAnnonce } from "../interface/annonce.js";
 import { ajusterHauteur, zoneVisible } from "../interface/ecriture.js";
 import {
@@ -23,9 +19,11 @@ import { glisserPourFermer } from "../interface/glisser.js";
 import { figerPage, libererPage } from "../interface/lecture.js";
 import { principal } from "../interface/page.js";
 import { entrerFenetre, inscrireFenetre, sortirFenetre } from "../navigation/fenetres.js";
+import { CHEVRON, icone, TRACES } from "../outils/icones.js";
 import { langueCourante, t } from "../outils/textes.js";
-import { estRetiree, etiquetteDe, ETIQUETTES } from "./donnees.js";
+import { estRetiree, etiquetteDe } from "./donnees.js";
 import { rafraichirNotes } from "./liste.js";
+import { creerMenuType } from "./menu-type.js";
 import { espacesSimples, peindreNotes, rendreFocusAuPassage } from "./passages.js";
 import { mettreDeCote } from "./retrait.js";
 
@@ -33,45 +31,43 @@ export let fenetreNote = null;
 
 let zoneEcrit = null;
 
-let zoneRetrait = null;
+let menuType = null;
 
 function creerFenetreNote() {
   fenetreNote = document.createElement("div");
   fenetreNote.className = "feuille feuille--note";
   fenetreNote.hidden = true;
   fenetreNote.innerHTML = `
-    <div class="feuille__carte" role="dialog" aria-modal="true" aria-labelledby="note-titre">
+    <div class="feuille__carte" role="dialog" aria-modal="true" aria-labelledby="note-type">
       <div class="feuille__entete">
-        <p class="feuille__titre" id="note-titre"></p>
+        <div class="feuille__titre"></div>
+        <button type="button" class="note-fenetre__poubelle" data-retirer="demander"
+            aria-label="${t("notes.fenetre.retirer.bouton")}">${icone(TRACES.poubelle, 22, 2)}</button>
         <button type="button" class="feuille__fermer feuille__ok">${t("notes.fenetre.ok")}</button>
       </div>
       <div class="feuille__corps feuille__corps--note">
-        <p class="note-fenetre__lecon"></p>
-        <blockquote class="note-fenetre__passage"></blockquote>
-        <a class="note-fenetre__voir" href="#/" data-aller-note="" hidden>${t("notes.fenetre.voir")}</a>
-        <label class="visuellement-cache" for="note-ecrit">${t("notes.fenetre.ecrit")}</label>
-        <textarea id="note-ecrit" class="note-fenetre__ecrit" rows="3" autocomplete="off" autocapitalize="sentences"></textarea>
-        <p class="question__etat note-fenetre__etat" aria-live="polite"></p>
-        <p class="visuellement-cache" id="note-choix-titre">${t("notes.fenetre.type")}</p>
-        <div class="note-fenetre__choix" role="group" aria-labelledby="note-choix-titre">
-          ${ETIQUETTES.map(
-            (e) =>
-              `<button type="button" class="choix-note" data-choix-etiquette="${e.cle}" aria-pressed="false">` +
-              `<span class="pastille pastille--${e.cle}" aria-hidden="true"></span>${e.nom}</button>`
-          ).join("")}
+        <div class="note-fenetre__postit">
+          <p class="visuellement-cache note-fenetre__lecon"></p>
+          <blockquote class="note-fenetre__passage"></blockquote>
+          <label class="visuellement-cache" for="note-ecrit">${t("notes.fenetre.ecrit")}</label>
+          <textarea id="note-ecrit" class="note-fenetre__ecrit" rows="3" autocomplete="off" autocapitalize="sentences"></textarea>
+          <a class="note-fenetre__voir" href="#/" data-aller-note="" hidden><span>${t("notes.fenetre.voir")}</span>${CHEVRON}</a>
         </div>
-        <div class="note-fenetre__retrait"></div>
+        <p class="question__etat note-fenetre__etat" aria-live="polite"></p>
       </div>
     </div>`;
   document.body.appendChild(fenetreNote);
   zoneEcrit = fenetreNote.querySelector(".note-fenetre__ecrit");
-  zoneRetrait = fenetreNote.querySelector(".note-fenetre__retrait");
+  menuType = creerMenuType(fenetreNote.querySelector(".feuille__carte"), { surChoix: changerType });
 }
 
-const boutonRetrait = () => boutonEnDeuxTemps("retirer", t("notes.fenetre.retirer.bouton"));
-
 const confirmationRetrait = () =>
-  questionEnDeuxTemps("retirer", t("notes.fenetre.retirer.question"), t("notes.fenetre.retirer.oui"));
+  questionEnDeuxTemps(
+    "retirer",
+    t("notes.fenetre.retirer.titre"),
+    t("notes.fenetre.retirer.explication"),
+    t("notes.fenetre.retirer.oui")
+  );
 
 function calerSurZoneVisible() {
   if (!zoneVisible) return;
@@ -101,12 +97,18 @@ let noteAMontrer = null;
 
 function habillerFenetreNote(note) {
   const etiquette = etiquetteDe(note.etiquette);
-  fenetreNote.querySelector(".feuille__titre").textContent = etiquette.nom;
-  const passage = fenetreNote.querySelector(".note-fenetre__passage");
-  passage.className = `note-fenetre__passage note-fenetre__passage--${etiquette.cle}`;
-  for (const bouton of fenetreNote.querySelectorAll("[data-choix-etiquette]"))
-    bouton.setAttribute("aria-pressed", String(bouton.dataset.choixEtiquette === etiquette.cle));
+  menuType.mettreAJour(etiquette.cle);
+  fenetreNote.querySelector(".note-fenetre__postit").dataset.type = etiquette.cle;
   zoneEcrit.placeholder = etiquette.invite;
+}
+
+function changerType(cle) {
+  const note = noteOuverte && etat.notes[noteOuverte];
+  if (!note) return;
+  note.etiquette = cle;
+  enregistrerEtat();
+  habillerFenetreNote(note);
+  peindreNotes();
 }
 
 let noteDepuisListe = null;
@@ -128,7 +130,7 @@ export function ouvrirNote(id, { ecrire = false, depuisListe = false, aussitot =
   fenetreNote.querySelector(".note-fenetre__passage").textContent = espacesSimples(note.texte);
   zoneEcrit.value = note.ecrit || "";
   fenetreNote.querySelector(".note-fenetre__etat").textContent = "";
-  zoneRetrait.innerHTML = boutonRetrait();
+  menuType.fermer();
   habillerFenetreNote(note);
 
   if (!parHistorique) entrerFenetre({ type: "note", id, depuisListe });
@@ -146,6 +148,7 @@ export function fermerNote({ rendreFocus = true, aussitot = false, parHistorique
   const id = noteOuverte;
 
   if (document.activeElement === zoneEcrit) zoneEcrit.blur();
+  menuType.fermer();
   suivreZoneVisible(false);
   cacherFeuille(fenetreNote, { aussitot });
   neutraliserArrierePlan(false);
@@ -224,16 +227,6 @@ export function installerFenetreNote() {
     if (voir) {
 
       noteAMontrer = voir.dataset.allerNote;
-      return;
-    }
-    const choix = evenement.target.closest("[data-choix-etiquette]");
-    if (choix) {
-      const note = noteOuverte && etat.notes[noteOuverte];
-      if (!note) return;
-      note.etiquette = choix.dataset.choixEtiquette;
-      enregistrerEtat();
-      habillerFenetreNote(note);
-      peindreNotes();
       return;
     }
     const retrait = evenement.target.closest('[data-retirer="demander"]');

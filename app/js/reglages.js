@@ -161,7 +161,7 @@ export function htmlReglages({ complet }) {
 const boutonEffacer = () => boutonEnDeuxTemps("effacer", t("donnees.effacer.bouton"));
 
 const confirmationEffacer = () =>
-  questionEnDeuxTemps("effacer", t("donnees.effacer.question"), t("donnees.effacer.oui"));
+  questionEnDeuxTemps("effacer", t("donnees.effacer.titre"), t("donnees.effacer.explication"), t("donnees.effacer.oui"));
 
 export function rafraichirReglages(racine) {
   racine.querySelector('[data-reglage="taille"]').textContent = t(`reglages.taille.${NOMS_TAILLES[etat.taillePolice] || "normal"}`);

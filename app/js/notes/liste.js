@@ -123,7 +123,8 @@ const boutonVider = () => boutonEnDeuxTemps("vider", t("notes.vider.bouton"));
 const confirmationVider = (nombre) =>
   questionEnDeuxTemps(
     "vider",
-    nombre === 1 ? t("notes.vider.questionUne") : t("notes.vider.question", { n: nombre }),
+    nombre === 1 ? t("notes.vider.titreUne") : t("notes.vider.titre", { n: nombre }),
+    nombre === 1 ? t("notes.vider.explicationUne") : t("notes.vider.explication", { n: nombre }),
     t("notes.vider.oui")
   );
 
