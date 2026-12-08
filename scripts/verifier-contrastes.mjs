@@ -80,6 +80,7 @@ const PAIRES = [
   ["contour de « Cours » sur l’accueil", "contour-titre", "fond", 3],
   ["« Découvertes » sur l’accueil", "titre-accueil", "fond", 3],
   ["texte adouci sur carte", "texte-doux", "carte", 4.5],
+  ["leçon terminée sur l’accueil", "texte-termine", "carte", 4.5],
   ["titres et liens", "violet", "fond", 4.5],
   ["titres et liens sur carte", "violet", "carte", 4.5],
   ["sous-titres magenta", "magenta", "fond", 4.5],

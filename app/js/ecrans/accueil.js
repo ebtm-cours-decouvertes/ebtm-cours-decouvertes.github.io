@@ -25,7 +25,7 @@ export async function afficherAccueil() {
           <li>
             <a class="ligne-lecon${terminee ? " ligne-lecon--terminee" : ""}" href="#/lecon/${lecon.numero}">
               <span class="ligne-lecon__numero"><span class="visuellement-cache">${t("accueil.lecon")}</span>${deuxChiffres(lecon.numero)}</span>
-              <span class="ligne-lecon__titre">${echapper(lecon.titre)}${terminee ? html`<span class="ligne-lecon__etat">${t("accueil.terminee")}</span>` : ""}</span>
+              <span class="ligne-lecon__titre">${echapper(lecon.titre)}${terminee ? html` <span class="ligne-lecon__etat visuellement-cache">${t("accueil.terminee")}</span>` : ""}</span>
             </a>
           </li>
         `;

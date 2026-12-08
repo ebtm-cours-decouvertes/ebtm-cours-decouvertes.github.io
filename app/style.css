@@ -34,6 +34,8 @@
   --titre-accueil: #4a4450;
   --encre: #111111;
   --texte-doux: #666666;
+
+  --texte-termine: #767676;
   --fond: #ffffff;
   --carte: #ffffff;
   --bord: #e6e6e6;
@@ -157,6 +159,8 @@
   --contour-titre: #8f8794;
   --titre-accueil: #f2eef3;
   --texte-doux: #a79faa;
+
+  --texte-termine: #8f8794;
   --fond: #141114;
   --carte: #1d181e;
   --bord: #2e2930;
@@ -914,24 +918,33 @@ a[href^="#/"] {
   }
 }
 
-.ligne-lecon__etat {
-  display: block;
-  margin-top: 0.125rem;
-  color: var(--texte-doux);
-  font-family: var(--police);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0;
-  line-height: 1.3;
+.ligne-lecon--terminee {
+  box-shadow: 0 0 0 1px var(--nav-pastille-contour);
 }
 
 .ligne-lecon--terminee .ligne-lecon__numero,
 .ligne-lecon--terminee .ligne-lecon__titre {
-  color: var(--texte-doux);
+  color: var(--texte-termine);
 }
 
-.ligne-lecon--terminee .ligne-lecon__titre {
-  line-height: 1.25;
+.ligne-lecon--terminee .ligne-lecon__numero {
+  position: relative;
+  font-weight: 200;
+}
+
+.ligne-lecon--terminee .ligne-lecon__numero::after {
+  content: "";
+  position: absolute;
+  left: -0.333em;
+  top: 50%;
+  width: 2.167em;
+  height: 2.167em;
+  transform: translateY(-54%);
+  background: var(--filigrane);
+  opacity: 0.62;
+  -webkit-mask: url("icones/coche-terminee.svg") center / contain no-repeat;
+  mask: url("icones/coche-terminee.svg") center / contain no-repeat;
+  pointer-events: none;
 }
 
 .ligne-lecon > .icone {

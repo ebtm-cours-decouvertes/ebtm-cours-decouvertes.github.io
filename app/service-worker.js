@@ -1,4 +1,4 @@
-const VERSION = "2026-12-08-3";
+const VERSION = "2026-12-08-4";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -55,6 +55,7 @@ const FICHIERS = [
   "./icones/icone-maskable-512.png",
   "./icones/icone-180.png",
   "./icones/logo-ebtm-silhouette.png",
+  "./icones/coche-terminee.svg",
   "./qr-cours-decouvertes.png",
   "./contenu/langues.json",
   "./contenu/fr/index.json",
