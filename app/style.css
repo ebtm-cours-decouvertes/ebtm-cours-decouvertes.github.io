@@ -1603,13 +1603,11 @@ a[href^="#/"] {
 }
 
 .verset-carte {
-  margin: 1.75rem 0 0;
-  padding-top: 1rem;
-  border-top: 2px solid var(--filet-fort);
-}
-
-.verset-carte:first-child {
-  margin-top: 1rem;
+  margin: 1rem 0 0;
+  padding: 1rem 1.125rem 1.125rem;
+  border-radius: 16px;
+  background: var(--carte);
+  box-shadow: 0 0 0 1px var(--nav-pastille-contour), var(--carte-ombre);
 }
 
 .verset-carte__reference {
