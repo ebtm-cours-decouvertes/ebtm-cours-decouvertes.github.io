@@ -968,6 +968,23 @@ a[href^="#/"] {
   padding-left: calc(20px + 0.875rem);
 }
 
+.ligne-itineraire {
+  width: 100%;
+  border: 0;
+  text-align: start;
+}
+
+.ligne-application__pastille {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 12px;
+  background: var(--gris-leger);
+  color: var(--violet);
+}
+
 .titre-section {
   margin: 2.5rem 0 0;
   color: var(--encre);

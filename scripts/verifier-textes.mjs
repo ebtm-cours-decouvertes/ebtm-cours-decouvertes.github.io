@@ -54,9 +54,10 @@ function fichiersDeTextes(dossierApp) {
 
 // Un texte resté identique au français est presque toujours un oubli de traduction (relevé le
 // 4 décembre 2026 : quatre textes allemands recopiés du français). Ne passent que :
-// - les textes communs à toutes les langues (le nom de l'application, A− et A+) ;
+// - les textes communs à toutes les langues (le nom de l'application, A− et A+, les noms de
+//   Google Maps et de Waze, qui s'écrivent pareil partout) ;
 // - ceux qu'une langue écrit réellement comme le français, vérifiés un à un et listés ici.
-const COMMUNS = new Set(["application.nom", "application.titreOnglet", "application.nomCourt", "accueil.titreContour", "accueil.titrePlein", "reglages.taille.moins", "reglages.taille.plus"]);
+const COMMUNS = new Set(["application.nom", "application.titreOnglet", "application.nomCourt", "accueil.titreContour", "accueil.titrePlein", "reglages.taille.moins", "reglages.taille.plus", "itineraire.googleMaps", "itineraire.waze"]);
 const IDENTIQUES_ADMIS = {
   en: ["notes.titre", "notes.nombre", "notes.fenetre.ok", "reglages.taille.normal", "installation.titre", "aPropos.version", "lecon.onglets.questions", "questions.numero", "page.onglets.notes"],
   es: ["notes.fenetre.ok", "reglages.taille.normal"],

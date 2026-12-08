@@ -240,6 +240,12 @@
     "titre": "Церква"
   },
   "lienExterne": " (відкривається в браузері)",
+  "itineraire": {
+    "titre": "Відкрити в",
+    "googleMaps": "Google Maps",
+    "waze": "Waze",
+    "plans": "Карти Apple"
+  },
   "accueil": {
     "lecon": "Урок ",
     "terminee": "Завершено",

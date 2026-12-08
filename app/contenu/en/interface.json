@@ -232,6 +232,12 @@
     "titre": "Church"
   },
   "lienExterne": " (opens in the browser)",
+  "itineraire": {
+    "titre": "Open with",
+    "googleMaps": "Google Maps",
+    "waze": "Waze",
+    "plans": "Apple Maps"
+  },
   "accueil": {
     "lecon": "Lesson ",
     "terminee": "Completed",

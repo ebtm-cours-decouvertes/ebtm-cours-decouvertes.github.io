@@ -34,10 +34,21 @@ export async function afficherEglise() {
           </a>
         </li>`;
     }
+
+    if (l.type === "itineraire") {
+      return html`<li>
+          <button type="button" class="ligne-lecon ligne-lecon--icone ligne-lecon--detail ligne-itineraire" aria-haspopup="dialog"
+              data-adresse="${echapper(l.adresse)}" data-coordonnees="${l.coordonnees.join(",")}">
+            ${icone(TRACES.plan, 20, 1.6)}
+            <span class="ligne-lecon__titre">${echapper(l.titre)}</span>
+            ${l.detail ? html`<span class="ligne-lecon__detail">${echapper(l.detail)}</span>` : ""}
+          </button>
+        </li>`;
+    }
     if (l.type === "lien") {
       return html`<li>
           <a class="ligne-lecon ligne-lecon--icone ligne-lecon--detail" href="${echapper(l.adresse)}" target="_blank" rel="noopener">
-            ${icone(l.icone === "plan" ? TRACES.plan : TRACES.externe, 20, 1.6)}
+            ${icone(TRACES.externe, 20, 1.6)}
             <span class="ligne-lecon__titre">${echapper(l.titre)}<span class="visuellement-cache">${t("lienExterne")}</span></span>
             ${l.detail ? html`<span class="ligne-lecon__detail">${echapper(l.detail)}</span>` : ""}
           </a>

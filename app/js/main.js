@@ -12,6 +12,7 @@ import {
   installerConfirmation,
 } from "./fenetres/confirmation.js";
 import { fermerLoupe, installerFigure, loupe } from "./fenetres/figure.js";
+import { fenetreItineraire, fermerItineraire, installerItineraire } from "./fenetres/itineraire.js";
 import { fermerVerset, feuille, installerVerset } from "./fenetres/verset.js";
 import { installerHorsConnexion } from "./hors-connexion.js";
 import { installerInstallation } from "./installation.js";
@@ -56,6 +57,8 @@ installerSelection();
 installerAnnonce();
 installerFenetreNote();
 
+installerItineraire();
+
 document.addEventListener("keydown", (evenement) => {
   if (evenement.key !== "Escape") return;
 
@@ -63,6 +66,7 @@ document.addEventListener("keydown", (evenement) => {
   if (feuilleOuverte(reglages)) fermerReglages();
   if (feuilleOuverte(loupe)) fermerLoupe();
   if (feuilleOuverte(feuille)) fermerVerset();
+  if (feuilleOuverte(fenetreItineraire)) fermerItineraire();
   if (barreNotesVisible()) cacherBarreNotes();
   if (feuilleOuverte(fenetreNote)) fermerNote();
 });

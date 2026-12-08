@@ -232,6 +232,12 @@
     "titre": "A igreja"
   },
   "lienExterne": " (abre no navegador)",
+  "itineraire": {
+    "titre": "Abrir com",
+    "googleMaps": "Google Maps",
+    "waze": "Waze",
+    "plans": "Mapas da Apple"
+  },
   "accueil": {
     "lecon": "Lição ",
     "terminee": "Concluída",

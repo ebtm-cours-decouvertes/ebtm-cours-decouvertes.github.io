@@ -232,6 +232,12 @@
     "titre": "L’église"
   },
   "lienExterne": " (s’ouvre dans le navigateur)",
+  "itineraire": {
+    "titre": "Ouvrir avec",
+    "googleMaps": "Google Maps",
+    "waze": "Waze",
+    "plans": "Plans"
+  },
   "accueil": {
     "lecon": "Leçon ",
     "terminee": "Terminée",

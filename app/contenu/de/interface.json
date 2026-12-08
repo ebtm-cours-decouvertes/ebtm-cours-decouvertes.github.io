@@ -232,6 +232,12 @@
     "titre": "Gemeinde"
   },
   "lienExterne": " (öffnet sich im Browser)",
+  "itineraire": {
+    "titre": "Öffnen mit",
+    "googleMaps": "Google Maps",
+    "waze": "Waze",
+    "plans": "Apple Karten"
+  },
   "accueil": {
     "lecon": "Lektion ",
     "terminee": "Abgeschlossen",

@@ -1,4 +1,4 @@
-const VERSION = "2026-12-08-1";
+const VERSION = "2026-12-08-2";
 const CACHE = `cours-decouvertes-${VERSION}`;
 
 const FICHIERS = [
@@ -16,6 +16,7 @@ const FICHIERS = [
   "./js/ecrans/plus.js",
   "./js/fenetres/confirmation.js",
   "./js/fenetres/figure.js",
+  "./js/fenetres/itineraire.js",
   "./js/fenetres/verset.js",
   "./js/hors-connexion.js",
   "./js/installation.js",

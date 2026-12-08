@@ -30,11 +30,14 @@
       "titre": "Як дістатися до церкви",
       "lignes": [
         {
-          "type": "lien",
-          "icone": "plan",
+          "type": "itineraire",
           "titre": "195 avenue des États-Unis, Toulouse",
           "detail": "У глухому провулку; паркування в провулку або на бічному проїзді",
-          "adresse": "https://maps.apple.com/?q=195%20avenue%20des%20%C3%89tats-Unis%2C%20Toulouse"
+          "adresse": "195 avenue des États-Unis, 31200 Toulouse",
+          "coordonnees": [
+            43.640245,
+            1.4281
+          ]
         },
         {
           "type": "texte",

@@ -853,6 +853,13 @@ const FENETRES = [
     ouvrir: (page) => toucher(page, "#panneau-lecture .ref"),
     declencheur: "#panneau-lecture .ref",
   },
+  {
+    nom: "Ouvrir avec (adresse de l'église)",
+    depart: "/eglise",
+    feuille: ".feuille:has(#itineraire-titre)",
+    ouvrir: (page) => toucher(page, ".ligne-itineraire"),
+    declencheur: ".ligne-itineraire",
+  },
 ];
 const FERMETURES = [
   ["le bouton de fermeture", (page, f) => toucher(page, `${f.feuille} .feuille__fermer`)],
@@ -963,6 +970,64 @@ if (LECON_AVEC_FIGURE)
       await controlerSante(t, page, `loupe fermée par ${commentFermer}`);
     }
   });
+
+// L'adresse de l'église propose Google Maps, Waze et Plans, dans cet ordre (choix de Sébastien,
+// 8 décembre 2026), chacun par le lien que l'éditeur documente (fenetres/itineraire.js).
+// « defautsCartes » juge une liste de liens ; le témoin lui soumet d'abord une liste abîmée.
+function defautsCartes(liens, eglise) {
+  const defauts = [];
+  const attendus = [
+    ["Google Maps", (u) => u.origin === "https://www.google.com" && u.pathname === "/maps/search/" && u.searchParams.get("api") === "1" && u.searchParams.get("query") === eglise.adresse],
+    ["Waze", (u) => u.origin === "https://waze.com" && u.pathname === "/ul" && u.searchParams.get("ll") === eglise.coordonnees.join(",") && u.searchParams.get("navigate") === "yes"],
+    ["Plans", (u) => u.origin === "https://maps.apple.com" && u.searchParams.get("q") === eglise.adresse],
+  ];
+  if (liens.length !== attendus.length) defauts.push(`${liens.length} application(s) proposée(s) au lieu de ${attendus.length}`);
+  attendus.forEach(([nom, juste], i) => {
+    const lien = liens[i];
+    if (!lien) return;
+    if (!lien.nom.startsWith(nom)) defauts.push(`en position ${i + 1} : « ${lien.nom} » au lieu de ${nom}`);
+    else if (!juste(new URL(lien.href))) defauts.push(`lien de ${nom} inattendu : ${lien.href}`);
+    if (lien.target !== "_blank" || !/noopener/.test(lien.rel)) defauts.push(`${nom} ne s'ouvre pas à part avec « noopener »`);
+  });
+  return defauts;
+}
+
+test("2 · Navigation et transitions", "adresse de l'église : Google Maps, Waze, Plans, dans cet ordre", async (t) => {
+  const eglise = JSON.parse(fs.readFileSync(path.join(APP, "contenu", "fr", "eglise.json"), "utf8"))
+    .blocs.flatMap((b) => b.lignes)
+    .find((l) => l.type === "itineraire");
+  if (!t.verifier(eglise, "contenu/fr/eglise.json n'a plus de ligne « itineraire »")) return;
+  // Témoin : ordre inversé, Waze sans coordonnées, Plans sans « noopener ».
+  const abime = [
+    { nom: "Waze", href: "https://waze.com/ul?q=Toulouse", target: "_blank", rel: "noopener" },
+    { nom: "Google Maps", href: "https://www.google.com/maps/search/?api=1&query=x", target: "_blank", rel: "noopener" },
+    { nom: "Plans", href: "https://maps.apple.com/?q=x", target: "_blank", rel: "" },
+  ];
+  const vus = defautsCartes(abime, eglise).join(" | ");
+  for (const mot of ["position 1", "noopener"]) t.verifier(vus.includes(mot), `le contrôle des liens ne repère pas le défaut posé exprès : ${mot}`);
+
+  const page = await t.page({ mouvement: false });
+  await aller(page, "/eglise");
+  const bouton = await page.evaluate(() => {
+    const b = document.querySelector(".ligne-itineraire");
+    return b ? { balise: b.tagName, popup: b.getAttribute("aria-haspopup") } : null;
+  });
+  if (!t.verifier(bouton, "l'adresse de l'église n'est pas affichée")) return;
+  t.verifier(bouton.balise === "BUTTON" && bouton.popup === "dialog", "l'adresse n'est pas un bouton annoncé comme ouvrant une fenêtre");
+  await toucher(page, ".ligne-itineraire");
+  await pause(500);
+  const liens = await page.evaluate(() =>
+    [...document.querySelectorAll(".feuille:has(#itineraire-titre) a")].map((a) => ({ nom: a.textContent.trim(), href: a.href, target: a.target, rel: a.rel }))
+  );
+  for (const d of defautsCartes(liens, eglise)) t.defaut(d);
+  // Choisir une application referme la fenêtre : au retour dans le cours, elle n'est plus là.
+  // Le lien n'est pas suivi pendant le test (aucune requête ne doit sortir).
+  await page.evaluate(() => document.addEventListener("click", (e) => e.target.closest(".ligne-application") && e.preventDefault(), true));
+  await toucher(page, ".ligne-application", { index: 1 });
+  await pause(700);
+  t.verifier(await page.evaluate(() => document.querySelector(".feuille:has(#itineraire-titre)").hidden), "choisir une application laisse la fenêtre ouverte");
+  await controlerSante(t, page, "application choisie");
+});
 
 // Onglet Plus, « Partager le cours » : le QR code est dans la page, un toucher l'agrandit
 // (loupe, fond blanc), et le bouton partage l'adresse qui ouvre l'invitation à installer.
