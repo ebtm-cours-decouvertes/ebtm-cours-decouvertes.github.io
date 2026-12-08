@@ -2606,6 +2606,8 @@ body.avec-navigation .annonce {
 .note-fenetre__postit {
   --postit-fond: var(--note-question);
   --postit-point: var(--point-question);
+
+  flex: none;
   overflow: hidden;
   padding: 1rem 1.1rem 0.75rem;
   border: 1px solid color-mix(in srgb, var(--postit-point) 25%, transparent);
