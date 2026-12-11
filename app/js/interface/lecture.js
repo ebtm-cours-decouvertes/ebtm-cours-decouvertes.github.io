@@ -114,11 +114,74 @@ export function reprendreLecture(cle) {
   window.scrollTo(0, Math.max(0, y));
 }
 
+const rvb = (valeur) => {
+  const m = /^#([0-9a-f]{6})$/i.exec(valeur.trim());
+  return m ? [0, 2, 4].map((i) => parseInt(m[1].slice(i, i + 2), 16)) : null;
+};
+let teintesLueur = null;
+let derniereCouleurTheme = null;
+
+const RELECTURE_MS = 100;
+let pointFixe = null;
+let derniereRelecture = 0;
+let relectureDifferee = null;
+
+function faireRelireCouleurHeure() {
+  clearTimeout(relectureDifferee);
+  const ecart = performance.now() - derniereRelecture;
+  if (ecart < RELECTURE_MS) {
+    relectureDifferee = setTimeout(faireRelireCouleurHeure, RELECTURE_MS - ecart);
+    return;
+  }
+  derniereRelecture = performance.now();
+  if (!pointFixe) {
+    pointFixe = document.createElement("div");
+    pointFixe.className = "relecture-heure";
+    pointFixe.setAttribute("aria-hidden", "true");
+    document.body.append(pointFixe);
+  }
+  pointFixe.style.display = pointFixe.style.display === "none" ? "" : "none";
+}
+
+export function suivreLueurMaintenant() {
+  suivreLueur(Math.max(0, window.scrollY));
+}
+
+function suivreLueur(y) {
+  barre.style.setProperty("--defile", `${y}px`);
+  const racine = document.documentElement;
+  const apparence = racine.dataset.apparence || "clair";
+  if (!teintesLueur || teintesLueur.apparence !== apparence) {
+    const styles = getComputedStyle(racine);
+    teintesLueur = {
+      apparence,
+      haut: rvb(styles.getPropertyValue("--lueur-haut")),
+      fond: rvb(styles.getPropertyValue("--fond")),
+      hauteur: parseFloat(styles.getPropertyValue("--lueur-hauteur")) || 440,
+    };
+  }
+  const { haut, fond, hauteur } = teintesLueur;
+  if (!haut || !fond) return;
+  const part = Math.min(1, y / hauteur);
+  const couleur = `rgb(${haut.map((v, i) => Math.round(v + (fond[i] - v) * part)).join(" ")})`;
+  barre.style.setProperty("--lueur-ici", couleur);
+  racine.style.backgroundColor = couleur;
+  document.body.style.backgroundColor = couleur;
+
+  if (couleur !== derniereCouleurTheme) {
+    derniereCouleurTheme = couleur;
+    const theme = document.querySelector('meta[name="theme-color"]');
+    if (theme) theme.setAttribute("content", couleur);
+    faireRelireCouleurHeure();
+  }
+}
+
 function surDefilement() {
 
   if (pageFigee !== null) return;
   const y = Math.max(0, window.scrollY);
   barre.classList.toggle("barre--flottante", y > SEUIL_OMBRE);
+  suivreLueur(y);
 
   clearTimeout(minuterieAlignement);
   minuterieAlignement = setTimeout(auRepos, ALIGNEMENT_MS);
@@ -178,4 +241,7 @@ export function installerLecture() {
   navigationBas.addEventListener("focusin", montrerOnglets);
 
   window.addEventListener("scroll", surDefilement, { passive: true });
+
+  new MutationObserver(() => suivreLueur(Math.max(0, window.scrollY))).observe(document.documentElement, { attributes: true, attributeFilter: ["data-apparence"] });
+  suivreLueur(Math.max(0, window.scrollY));
 }

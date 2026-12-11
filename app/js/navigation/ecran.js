@@ -1,4 +1,4 @@
-import { reposerBarre } from "../interface/lecture.js";
+import { reposerBarre, suivreLueurMaintenant } from "../interface/lecture.js";
 import {
   boutonAffichage,
   principal,
@@ -82,6 +82,7 @@ export function afficherDans(contenuHtml, titreDocument, { garderOnglets = false
   ecranAffiche = { cle, html: contenuHtml };
   document.title = titreDocument ? t("application.titreOnglet", { titre: titreDocument }) : t("application.nom");
   if (!retourVersListe) window.scrollTo(0, 0);
+  suivreLueurMaintenant();
   const titre = principal.querySelector("h1");
   if (titre) titre.setAttribute("tabindex", "-1");
   if (ongletGarde && ongletGarde.isConnected) ongletGarde.focus({ preventScroll: true });

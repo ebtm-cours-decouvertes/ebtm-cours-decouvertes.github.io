@@ -33,9 +33,6 @@ function appliquerApparence() {
   if (sombre) document.documentElement.dataset.apparence = "sombre";
   else delete document.documentElement.dataset.apparence;
 
-  const fond = getComputedStyle(document.documentElement).getPropertyValue("--fond").trim();
-  const couleurTheme = document.querySelector('meta[name="theme-color"]');
-  if (couleurTheme && fond) couleurTheme.setAttribute("content", fond);
 }
 
 function recalerSur(repere) {

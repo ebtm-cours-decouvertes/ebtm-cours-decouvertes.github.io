@@ -37,6 +37,10 @@
 
   --texte-termine: #767676;
   --fond: #ffffff;
+
+  --lueur-haut: #f1e6f2;
+  --lueur-hauteur: 440px;
+  --lueur: linear-gradient(180deg, #f1e6f2 0px, #ffffff 440px);
   --carte: #ffffff;
   --bord: #e6e6e6;
 
@@ -162,6 +166,8 @@
 
   --texte-termine: #8f8794;
   --fond: #141114;
+  --lueur-haut: var(--fond);
+  --lueur: none;
   --carte: #1d181e;
   --bord: #2e2930;
   --filet-fort: #f2eef3;
@@ -232,7 +238,7 @@ html {
   font-size: calc(100% * var(--echelle));
   -webkit-text-size-adjust: 100%;
   -webkit-tap-highlight-color: var(--toucher);
-  background: var(--fond);
+  background-color: var(--lueur-haut);
 }
 
 body {
@@ -240,6 +246,9 @@ body {
 
   min-height: 100vh;
   min-height: 100dvh;
+  background-color: var(--lueur-haut);
+  background-image: var(--lueur);
+  background-repeat: no-repeat;
   color: var(--encre);
   font-family: var(--police);
   line-height: 1.55;
@@ -297,7 +306,8 @@ button {
   left: 0;
   right: 0;
   z-index: 20;
-  background: var(--fond);
+
+  background: var(--lueur) 0 calc(-1 * var(--defile, 0px)) / 100% var(--lueur-hauteur) no-repeat, var(--lueur-ici, var(--lueur-haut));
   border-bottom: 1px solid transparent;
 
   transform: translate3d(0, 0, 0);
@@ -311,15 +321,20 @@ button {
   top: var(--bas-entete, 100%);
   height: 28px;
   pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    var(--fond) 0%,
-    color-mix(in srgb, var(--fond) 85%, transparent) 20%,
-    color-mix(in srgb, var(--fond) 60%, transparent) 45%,
-    color-mix(in srgb, var(--fond) 30%, transparent) 70%,
-    color-mix(in srgb, var(--fond) 10%, transparent) 88%,
-    transparent 100%
-  );
+
+  background: var(--lueur) 0 calc(-1 * (var(--bas-entete, 0px) + var(--defile, 0px))) / 100% var(--lueur-hauteur) no-repeat, var(--fond);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 0.85) 20%, rgb(0 0 0 / 0.6) 45%, rgb(0 0 0 / 0.3) 70%, rgb(0 0 0 / 0.1) 88%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 0.85) 20%, rgb(0 0 0 / 0.6) 45%, rgb(0 0 0 / 0.3) 70%, rgb(0 0 0 / 0.1) 88%, transparent 100%);
+}
+
+.relecture-heure {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
 }
 
 .barre:not(:has(.bouton-retour, .bouton-barre:not([hidden]), .onglets)) {
@@ -395,7 +410,8 @@ html:has(main.ecran--entre) .barre--onglets {
 }
 
 .entete {
-  background: var(--fond);
+
+  background: var(--lueur) 0 calc(-1 * var(--defile, 0px)) / 100% var(--lueur-hauteur) no-repeat, var(--lueur-ici, var(--lueur-haut));
   padding-top: calc(max(12px, env(safe-area-inset-top)) - 0.6rem);
 }
 
@@ -1266,7 +1282,10 @@ a[href^="#/"] {
 .invite {
   margin-top: 1.5rem;
   padding: 1rem 1rem 0.5rem;
-  background: var(--gris-leger);
+
+  background: var(--carte);
+  border-radius: 16px;
+  box-shadow: var(--carte-ombre);
 }
 
 .invite__titre {
@@ -2762,7 +2781,9 @@ body.avec-navigation .annonce {
   margin: 1.25rem 0 0;
   padding: 1.1rem 1rem 1rem;
   border-radius: 16px;
-  background: var(--gris-leger);
+
+  background: var(--carte);
+  box-shadow: var(--carte-ombre);
   pointer-events: none;
 }
 
@@ -2824,7 +2845,7 @@ body.avec-navigation .annonce {
   margin-left: 0.5rem;
   vertical-align: -5px;
   font-size: 0.75rem;
-  box-shadow: 0 0 0 2px var(--gris-leger);
+  box-shadow: 0 0 0 2px var(--carte);
 }
 
 .notes-aide__barre {
@@ -3188,7 +3209,8 @@ html:has(main.ecran--entre) body {
 
 @media (prefers-reduced-motion: no-preference) {
   main.ecran--entre {
-    background: var(--fond);
+
+    background: var(--lueur) no-repeat, var(--fond);
     min-height: 100dvh;
     animation: ecran-entre var(--ecran-entree) var(--ecran-courbe) both;
   }
