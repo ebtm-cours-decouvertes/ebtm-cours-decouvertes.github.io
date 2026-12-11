@@ -392,7 +392,9 @@ html:has(main.ecran--entre) .barre--onglets #zone-onglets {
 
 html:has(main.ecran--attente) .barre--onglets,
 html:has(main.ecran--entre) .barre--onglets {
-  border-bottom-color: var(--lueur-ici, var(--fond));
+  background:
+    var(--lueur) 0 calc(-1 * var(--defile, 0px)) / 100% var(--lueur-hauteur) no-repeat,
+    var(--lueur-ici, var(--fond));
 }
 
 .barre--onglets .onglets::before,
@@ -3216,7 +3218,9 @@ html:has(main.ecran--entre) body {
 @media (prefers-reduced-motion: no-preference) {
   main.ecran--entre {
 
-    background: var(--lueur) no-repeat, var(--fond);
+    background:
+      var(--lueur) 0 calc(-1 * var(--haut-ecran, 0px)) / 100% var(--lueur-hauteur) no-repeat,
+      var(--fond);
     min-height: 100dvh;
     animation: ecran-entre var(--ecran-entree) var(--ecran-courbe) both;
   }

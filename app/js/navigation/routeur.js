@@ -152,12 +152,15 @@ async function router(evenement) {
 
     const depasse = -principal.getBoundingClientRect().top;
     principal.style.clipPath = depasse > 0 ? `inset(${Math.ceil(depasse)}px 0 0 0)` : "";
+
+    principal.style.setProperty("--haut-ecran", `${Math.round(window.scrollY - depasse)}px`);
     principal.classList.add("ecran--entre");
     if (calque) calque.classList.add("calque-quitte--part");
     await attendre(dureeDuStyle("--ecran-entree") + 40);
     if (jeton === navigation) {
       principal.classList.remove(...CLASSES_ECRAN);
       principal.style.clipPath = "";
+      principal.style.removeProperty("--haut-ecran");
       retirerCalque();
     }
   }
