@@ -1382,6 +1382,19 @@ test("3 · Réponses et réglages", "choix de la langue dans Plus : la ligne se 
   await pause(700);
   e = await lire();
   if (!t.verifier(e.ouverte === "true" && !e.inerte && e.hauteur > 200, `après un toucher, la liste ne se déplie pas (${decrire(e)})`)) return;
+  // Chaque langue porte aussi son nom dans la langue de l'écran, entre parenthèses (« Українська
+  // (ukrainien) », recommandation du W3C, choisie par Sébastien le 11 décembre 2026), marqué dans
+  // cette langue pour que le lecteur d'écran la lise avec la bonne voix.
+  const traductions = await page.evaluate(() =>
+    [...document.querySelectorAll("#principal [data-langue]")].map((b) => {
+      const p = b.querySelector(".choix-langue__traduction");
+      return { code: b.dataset.langue, texte: p ? p.textContent : "", lang: p ? p.getAttribute("lang") : null };
+    })
+  );
+  const pageLang = await page.evaluate(() => document.documentElement.lang);
+  for (const x of traductions)
+    t.verifier(/^\(.+\)$/.test(x.texte) && x.lang === pageLang, `« ${x.code} » n'a pas son nom traduit entre parenthèses, dans la langue de la page (« ${x.texte} », lang ${x.lang})`);
+  t.verifier(traductions.some((x) => x.code === "uk" && x.texte === "(ukrainien)"), `l'ukrainien ne se lit pas « (ukrainien) » en français (${JSON.stringify(traductions.find((x) => x.code === "uk"))})`);
   await page.locator(tete).focus();
   await page.keyboard.press("Enter");
   await pause(700);

@@ -874,6 +874,11 @@ a[href^="#/"] {
   border-radius: 16px;
 }
 
+.choix-langue__traduction {
+  color: var(--texte-doux);
+  hyphens: manual;
+}
+
 .choix-langue__chevron {
   display: flex;
   margin-inline-start: auto;

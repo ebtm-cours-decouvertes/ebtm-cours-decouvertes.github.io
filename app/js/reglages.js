@@ -69,9 +69,23 @@ const NOMS_TAILLES = { "-1": "petit", 0: "normal", 1: "grand", 2: "tresGrand" };
 
 const adresseDuCours = () => location.origin + location.pathname + "?installer";
 
+function nomTraduit(code) {
+  try {
+    const ecran = document.documentElement.lang || langueCourante();
+    const nom = new Intl.DisplayNames([ecran], { type: "language" }).of(code);
+    return nom && nom !== code ? { ecran, nom } : null;
+  } catch {
+    return null;
+  }
+}
+
 function htmlLangues() {
   if (langues.length < 2) return "";
   const courante = langues.find((l) => l.code === langueCourante()) || langues[0];
+  const traduction = (code) => {
+    const n = nomTraduit(code);
+    return n ? html` <span class="choix-langue__traduction" lang="${echapper(n.ecran)}">(${echapper(n.nom)})</span>` : "";
+  };
   return html`<h2 class="titre-section" id="langue-titre">${t("reglages.langue")}</h2>
       <div class="choix-langue">
         <button type="button" class="ligne-lecon ligne-lecon--fine choix-langue__tete" data-reglage="langues"
@@ -86,7 +100,7 @@ function htmlLangues() {
               .map(
                 (l) => html`<li>
                   <button type="button" class="ligne-lecon ligne-lecon--fine" data-langue="${echapper(l.code)}" lang="${echapper(l.code)}"
-                    ><span class="ligne-lecon__titre">${echapper(l.nom)}</span></button>
+                    ><span class="ligne-lecon__titre">${echapper(l.nom)}${traduction(l.code)}</span></button>
                 </li>`
               )
               .join("")}
