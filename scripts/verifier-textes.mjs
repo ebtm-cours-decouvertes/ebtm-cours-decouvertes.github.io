@@ -63,6 +63,7 @@ const IDENTIQUES_ADMIS = {
   es: ["notes.fenetre.ok", "reglages.taille.normal"],
   pt: ["notes.fenetre.ok", "reglages.taille.normal"],
   de: ["notes.fenetre.ok", "reglages.taille.normal", "installation.titre", "aPropos.version"],
+  it: ["notes.fenetre.ok"],
 };
 
 export function controler(dossierApp) {

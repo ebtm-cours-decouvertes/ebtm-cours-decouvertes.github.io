@@ -1,0 +1,136 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "La domenica",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10:00",
+          "texte": "Caffè di benvenuto."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30",
+          "texte": "Culto con canti, letture e predicazione, circa un’ora e mezza."
+        },
+        {
+          "type": "texte",
+          "debut": "Bambini",
+          "texte": "Spazio bimbi per i bambini da 0 a 3 anni; quelli da 4 a 11 anni vanno a Envol durante la predicazione."
+        },
+        {
+          "type": "texte",
+          "debut": "Traduzioni",
+          "texte": "Inglese, arabo, persiano, portoghese e lingua dei segni francese (LSF). Bibbie in prestito sul posto."
+        }
+      ]
+    },
+    {
+      "titre": "Venire in chiesa",
+      "lignes": [
+        {
+          "type": "itineraire",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "Nel vicolo cieco; parcheggio nel vicolo cieco o nel controviale",
+          "adresse": "195 avenue des États-Unis, 31200 Toulouse",
+          "coordonnees": [
+            43.640245,
+            1.4281
+          ]
+        },
+        {
+          "type": "texte",
+          "debut": "Metropolitana",
+          "texte": "Navetta da La Vache la domenica, dalle 9:50 alle 10:10, e dopo il culto."
+        },
+        {
+          "type": "texte",
+          "debut": "Autobus",
+          "texte": "Linea 29, fermata Dulong."
+        }
+      ]
+    },
+    {
+      "titre": "Integrarsi",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Gruppi di casa",
+          "detail": "Ogni settimana, nei quartieri dell’area metropolitana",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "Formazione",
+          "detail": "Percorsi per crescere nella fede",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "Squadre di servizio",
+          "detail": "Accoglienza, navetta, bambini, lavori…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "Gruppi di interesse",
+          "detail": "Sport, escursionismo, musica, giochi…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "Gioventù",
+          "detail": "SMS (ragazzi delle medie), G2J, Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "Ascoltare le predicazioni",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Predicazioni recenti",
+          "detail": "Sul sito della chiesa",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "Canale YouTube",
+          "detail": "Culti in diretta e in video",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "Podcast",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "Contattare un pastore",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "Pastore",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "Pastore",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "Restiamo in contatto",
+          "detail": "Appuntamento, richiesta di preghiera, gruppo di casa",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}

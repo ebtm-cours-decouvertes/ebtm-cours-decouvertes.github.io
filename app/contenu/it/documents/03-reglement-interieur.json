@@ -1,0 +1,148 @@
+{
+  "numero": 3,
+  "slug": "reglement-interieur",
+  "titre": "Regolamento interno",
+  "pages": "21-25",
+  "sections": [
+    {
+      "titre": "INTRODUZIONE",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La Chiesa locale è stata suscitata da Dio per offrirgli l’adorazione che gli è supremamente dovuta, per servirgli da testimonianza in mezzo agli uomini, e per vegliare e contribuire al perfezionamento dei suoi membri, da cui dipende la qualità della sua adorazione e della sua testimonianza."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Chiesa riconosce come solo capo Gesù Cristo, suo Signore, e ha come unica base e norma di dottrina e di vita: la Bibbia, Parola di Dio. Detto questo, la sua fede e le sue pratiche si articolano e si esprimono nella sua Confessione di Fede, nei Principi Ecclesiastici della sua unione di chiese (l’AEEBLF), nell’Impegno Morale dei Membri, in questo Regolamento Interno e in diversi supporti di riferimento. I casi di condotta i cui principi decisionali non figurano in questi documenti saranno esaminati in seno al Consiglio."
+        }
+      ]
+    },
+    {
+      "titre": "I. I MEMBRI",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Le condizioni per diventare membro"
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Soddisfare le condizioni definite nello Statuto, cioè riconoscere Gesù Cristo come Signore e Salvatore e prendere l’impegno di conformare la propria vita alla volontà di Dio, dando segni di questo impegno nella propria vita, ed essere stato/a battezzato/a per immersione a un’età che permette di comprendere il significato di questo atto.",
+            "Leggere e accettare la confessione di fede, il regolamento interno e l’impegno del membro dell’EBTM",
+            "Seguire un percorso di integrazione",
+            "Manifestare un coinvolgimento reale nella vita di chiesa (tipicamente un gruppo di quartiere).",
+            "Presentare la domanda a un membro del consiglio, che verifica che le condizioni siano soddisfatte. Se il candidato viene da un’altra chiesa, potrebbe presentare un attestato di battesimo e una lettera di raccomandazione della sua chiesa di provenienza.",
+            "Essere presentato e sottoposto a un voto di approvazione durante un’Assemblea Generale."
+          ]
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La perdita della qualità di membro"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La qualità di membro attivo può perdersi per dimissioni volontarie, in seguito a decesso, o per un cambiamento di residenza in un luogo lontano. Può anche perdersi per una mancata partecipazione o un evidente disinteresse per la vita della Chiesa per più di 6 mesi, o per decisione disciplinare del Consiglio per colpa grave."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Nei casi di una mancata partecipazione temporanea o di una decisione disciplinare del consiglio, la qualità di membro potrà essere ristabilita per decisione del consiglio."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La sottoposizione alla disciplina"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Per certe condotte scorrette persistenti, la Chiesa può trovarsi a dover sottoporre un credente alla disciplina secondo il procedimento biblico (Mt 18:15-17; 1 Co 6:11-13; Eb 12:15-16). La sanzione può essere un avvertimento, l’allontanamento dalla partecipazione alla Cena, la cessazione di un’attività particolare esercitata nella Chiesa, la perdita della qualità di membro votante. Il consiglio comunica alla persona sanzionata in che cosa consiste il provvedimento disciplinare e, in certi casi, ne informa l’assemblea. La persona sanzionata è tuttavia invitata a frequentare regolarmente la Chiesa durante il periodo di disciplina. Trascorso il periodo di disciplina, il consiglio reintegra la persona sottoposta a disciplina dopo un esame del suo comportamento. La persistenza in ciò che ha condotto al provvedimento disciplinare può portare all’esclusione."
+        }
+      ]
+    },
+    {
+      "titre": "I RESPONSABILI",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "I diaconi"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il diaconato è descritto in 1 Timoteo 3:8-13 e Atti 6:1-7. La Chiesa sceglierà persone maggiorenni (uomini o donne) che manifestano queste qualità bibliche, nonché una disposizione e dei doni particolari di servizio. Il consiglio definisce il numero di diaconi e di diaconesse desiderati. I candidati al diaconato seguono un percorso di formazione, sono proposti dal consiglio e confermati dall’assemblea alla maggioranza dei due terzi. Il mandato del diaconato è fissato a tre anni, rinnovabile. Un diacono che non soddisfacesse più le prescrizioni di 1 Timoteo 3 perderà la sua qualità di diacono."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Gli anziani"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Secondo alcuni passi biblici (1 Timoteo 3:1-7, Tito 1:5-9, Atti 14:23), la chiesa si doterà di anziani per assicurarne la direzione. Gli anziani, provenienti dalla chiesa locale, sono proposti dal Consiglio secondo i criteri biblici, seguono un percorso di formazione e sono confermati dall’assemblea alla maggioranza dei tre quarti con voto a scrutinio segreto dopo un anno di prova. Il mandato di un anziano è fissato a cinque anni, rinnovabile."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "I pastori"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Arrivando spesso dall’esterno della chiesa, ma non necessariamente, deve essere in accordo con la confessione di fede della chiesa, lo statuto dell’associazione e il regolamento interno. Deve poter testimoniare di una chiamata divina a questo ministero e manifestarne i doni. La sua chiamata deve essere stata riconosciuta da un collegio di anziani e di pastori (cfr. 1 Ti 4:14). Deve possedere le stesse qualità morali degli anziani (cfr. 1 Ti 3:1-7). Sarà proposto alle funzioni pastorali nella chiesa dal consiglio e confermato con voto dell’Assemblea (con voto a scrutinio segreto alla maggioranza dei due terzi), e ciò dopo un periodo di prova definito dal consiglio e dal pastore candidato. Occupato interamente in quest’opera, dovrebbe percepire una remunerazione equivalente a uno stipendio medio nella regione e nella chiesa. Lo stipendio è proposto dal consiglio e votato in Assemblea Generale (cfr. 1 Co 9:13-14). Il ministero del pastore in seno alla chiesa dovrà essere confermato con voto dell’assemblea dopo un mandato di 5 anni."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "Il Consiglio"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il Consiglio è composto dal/dai pastore/i e dagli anziani. Il Consiglio si occupa della direzione della chiesa e veglia sul suo stato spirituale. Può associarsi i diaconi o qualsiasi altra persona, secondo la loro competenza, per aiutare nell’organizzazione e nelle decisioni della chiesa. Per incoraggiare il ricambio e preservare la continuità dell’opera, il limite di età per partecipare al consiglio è di 70 anni."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "I tirocinanti"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Chiesa può avere nel suo seno, per aiutare nell’opera del ministero, dei missionari che stanno imparando la lingua, o anche degli studenti o diplomati di un Istituto Biblico in tirocinio pratico. Per essere tirocinante, la persona deve soddisfare tutti i requisiti di un membro e di un responsabile spirituale nella Chiesa. Poi, con il consiglio, deve essere stabilito un contratto chiaro che precisi la sua attività e il suo ministero nella Chiesa, la durata del tirocinio e ogni eventuale remunerazione. In quanto tirocinante, può essere chiamato a partecipare ad attività pastorali, riunioni del consiglio e momenti di formazione. Il consiglio della Chiesa avrà il diritto di porre fine a un tirocinio che si riveli insoddisfacente o che porti turbamento nella Chiesa."
+        }
+      ]
+    },
+    {
+      "titre": "LE ORDINANZE",
+      "blocs": [
+        {
+          "type": "sous-titre",
+          "texte": "Il Battesimo"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Conformemente all’insegnamento della Parola di Dio, confermato dalla pratica delle Chiese apostoliche, il battesimo è l’immersione del credente che confessa, in questo atto simbolico, la sua morte e la sua risurrezione spirituali con Cristo e il suo impegno a seguirlo. Per essere battezzati bisogna farne domanda, seguire i corsi di formazione, incontrare il Consiglio che esamina la candidatura e testimoniare pubblicamente della propria fede. Se il candidato è minorenne, il Consiglio si assicurerà dell’autorizzazione dei genitori."
+        },
+        {
+          "type": "sous-titre",
+          "texte": "La Santa Cena (o Cena del Signore)"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Poiché la Cena è la commemorazione e la proclamazione della morte del Signore finché egli venga, sono invitati a parteciparvi soltanto coloro che credono con il cuore nel Signore Gesù Cristo, che lo hanno confessato con il loro battesimo per immersione e che vivono a posto con il Signore. La Santa Cena è presieduta da un pastore o da un anziano, aiutato preferibilmente dai diaconi. L’anziano spiegherà il senso dei simboli e preciserà le condizioni di partecipazione."
+        }
+      ]
+    },
+    {
+      "titre": "IL MATRIMONIO",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Per celebrare un matrimonio in seno alla chiesa e nei suoi locali, devono essere rispettati i seguenti principi; saranno verificati dal consiglio per ogni richiesta di utilizzare i locali dell’EBTM per celebrare un matrimonio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Istituito da Dio fin dalla creazione, il matrimonio unisce necessariamente un uomo e una donna, e ciò in modo profondo, definitivo e straordinario (Ge 2:24). Pur esistendo per la felicità dell’essere umano, per il bene della società, per la procreazione e per l’educazione dei figli (Ge 1:28, Ge 2:18, Ef 6:1-4), crediamo che il matrimonio esista prima di tutto per illustrare e riflettere l’unione definitiva e gloriosa di Cristo e della sua Chiesa (Ef 5:32, Ap 19:7). Poiché il matrimonio riflette una cosa così nobile e così preziosa, la chiesa ha il dovere di preservare e di onorare questa istituzione rispettando e ricordando le norme divine stabilite, non solo per il proprio bene e per il bene dei suoi membri, ma per la preservazione del Vangelo e per la gloria di Dio in questo mondo."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "In Francia l’atto legale ha luogo in municipio e può essere seguito da un’eventuale cerimonia religiosa. Accettando che una tale cerimonia si svolga nei suoi locali, l’EBTM riconosce un desiderio e un impegno della coppia di vivere secondo i principi biblici del matrimonio. Sarebbe contraddittorio, per una coppia e per l’EBTM, chiedere la benedizione divina su un’unione che manifestamente non è nella volontà di Dio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Le coppie che si sposano nella chiesa avranno seguito i corsi sul matrimonio. La data della celebrazione del matrimonio deve essere comunicata al consiglio, ed essere nota almeno 2 mesi prima del matrimonio. Gli organizzatori vigileranno affinché non ci siano eccessi o pratiche che nuocerebbero alla testimonianza evangelica della chiesa."
+        }
+      ]
+    }
+  ]
+}

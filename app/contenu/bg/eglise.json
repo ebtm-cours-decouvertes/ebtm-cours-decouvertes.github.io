@@ -1,0 +1,136 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "Неделя",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10:00 ч.",
+          "texte": "Кафе за добре дошли."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30 ч.",
+          "texte": "Богослужение с песни, четения и проповед, около час и половина."
+        },
+        {
+          "type": "texte",
+          "debut": "Деца",
+          "texte": "Детска стая за 0-3 години; децата на 4-11 години отиват в Envol по време на проповедта."
+        },
+        {
+          "type": "texte",
+          "debut": "Преводи",
+          "texte": "Английски, арабски, персийски, португалски и жестов език (LSF). Библии на заем на място."
+        }
+      ]
+    },
+    {
+      "titre": "Как да стигнете до църквата",
+      "lignes": [
+        {
+          "type": "itineraire",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "В задънената улица; паркиране в задънената улица или в страничната алея",
+          "adresse": "195 avenue des États-Unis, 31200 Toulouse",
+          "coordonnees": [
+            43.640245,
+            1.4281
+          ]
+        },
+        {
+          "type": "texte",
+          "debut": "Метро",
+          "texte": "Совалка от La Vache в неделя, от 9:50 до 10:10 ч., и след богослужението."
+        },
+        {
+          "type": "texte",
+          "debut": "Автобус",
+          "texte": "Линия 29, спирка Dulong."
+        }
+      ]
+    },
+    {
+      "titre": "Да се включите",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Домашни групи",
+          "detail": "Всяка седмица, в кварталите на метрополния район",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "Обучения",
+          "detail": "Програми за израстване във вярата",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "Екипи за служене",
+          "detail": "Посрещане, совалка, деца, ремонтни работи…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "Групи по интереси",
+          "detail": "Спорт, туризъм, музика, игри…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "Младежи",
+          "detail": "SMS (ученици от прогимназията), G2J, Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "Слушане на проповеди",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "Последни проповеди",
+          "detail": "На сайта на църквата",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "Канал в YouTube",
+          "detail": "Богослужения на живо и на видео",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "Подкаст",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "Да се свържете с пастор",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "Пастор",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "Пастор",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "Да останем във връзка",
+          "detail": "Среща, молитвена нужда, домашна група",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}

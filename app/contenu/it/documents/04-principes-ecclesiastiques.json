@@ -1,0 +1,80 @@
+{
+  "numero": 4,
+  "slug": "principes-ecclesiastiques",
+  "titre": "Principi ecclesiastici",
+  "soustitre": "della nostra unione di chiese, l’Association Baptiste",
+  "pages": "26-28",
+  "sections": [
+    {
+      "titre": "1. La Chiesa locale",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Crediamo che la Chiesa locale sia un’assemblea di persone che hanno riconosciuto in Gesù Cristo il loro Salvatore e il loro Signore, e che hanno manifestato, con il loro battesimo, il loro impegno a servirlo nella comunione dei loro fratelli."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ogni Chiesa locale deve, nella misura dei mezzi che le sono stati affidati dal suo Signore e nelle circostanze che sono le sue, contribuire all’edificazione del Corpo di Cristo, aiutando i cristiani a progredire nella fede e nella santificazione. Con la sua vita e con quella dei suoi membri, rende testimonianza alla grazia di Dio, di cui celebra la gloria con il suo culto. Annuncia il Vangelo e coltiva una visione missionaria. Attenta ai bisogni del mondo che la circonda, si sforza di rispondervi con saggezza, in uno spirito di compassione e di generosità."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Chiesa locale ha un solo Signore, Gesù Cristo. Autonoma e responsabile per se stessa davanti a Dio, è indipendente in materia religiosa da qualsiasi altra autorità. Non può tuttavia vivere nell’isolamento e deve, nella misura del possibile, cercare e mantenere relazioni fraterne con altre Chiese che condividono la stessa fede. Per le Chiese che ne sono membri, l’Association évangélique d’Églises baptistes de langue française è il luogo privilegiato in cui possono vivere un’interdipendenza e una solidarietà rispettose della loro personalità."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Crediamo che le Chiese debbano essere separate dallo Stato. I cristiani si sottomettono alle autorità civili, salvo nel caso in cui queste volessero costringerli ad agire contro la loro coscienza; intercedono per esse nell’interesse della pace, della giustizia e della libertà."
+        }
+      ]
+    },
+    {
+      "titre": "2. Ministeri",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Crediamo che ogni cristiano sia chiamato a mettere al servizio degli altri i doni che ha ricevuto da Dio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Secondo il Nuovo Testamento, la conduzione della Chiesa è affidata a dei responsabili che possono essere designati in modi diversi: anziani, pastori, conduttori… Insieme vegliano sulla qualità dell’insegnamento e della vita spirituale della Chiesa locale. Senza mai dominare sui loro fratelli, si sforzano di essere esempi di vita cristiana, ricordando che dovranno rendere conto a Dio del loro servizio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "La Chiesa locale ha altri responsabili per svolgere le sue diverse missioni. Spetta a essa discernere le persone più qualificate, per le loro competenze e il loro carattere cristiano, a compiere questi incarichi. Qualunque sia la loro funzione, quelli o quelle che ne sono incaricati la assumono sotto il controllo della Chiesa, in uno spirito di disinteresse, di umiltà, di saggezza e di amore."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "È privilegio e dovere dei membri della Chiesa sostenere quelli che la servono, assecondarli nel loro compito e avere per loro amore e rispetto, a motivo dell’opera che compiono."
+        }
+      ]
+    },
+    {
+      "titre": "3. Funzionamento",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Crediamo che la Chiesa locale sia sovrana in tutti gli ambiti che riguardano la sua vita spirituale. Questa sovranità si esprime nelle assemblee dei membri debitamente costituite. In esse la Chiesa si sforza di discernere, alla luce delle Scritture e nella sottomissione al suo Signore Gesù Cristo, come realizzare la vocazione che Dio le rivolge. Ciascuno dei suoi membri si mette, secondo i suoi mezzi, al servizio di questa vocazione."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L’ammissione dei nuovi membri, pronunciata dalla Chiesa locale, crea fra tutti loro un’unione che implica diritti e doveri, comuni o reciproci."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Crediamo che il rispetto dei diritti della coscienza individuale sia insegnato dalla Bibbia. Nessuna convinzione religiosa può dunque essere il frutto di una costrizione. Per questo nessuno può unirsi a una Chiesa locale se non di sua spontanea volontà e con piena cognizione di causa. Allo stesso modo, ciascuno resta libero di ritirarsene, se tale è la sua scelta."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Uno dei doveri della Chiesa è condurre ciascuno dei suoi membri verso la maturità spirituale mediante l’insegnamento della Parola di Dio e l’esortazione fraterna. Ma possono riscontrarsi in essa atteggiamenti od opinioni che contraddicono il Vangelo in modo grave ed evidente. La Chiesa locale può allora trovarsi nell’obbligo di escludere, dopo averli solennemente avvertiti, quelli dei suoi membri la cui professione di fede è smentita dalla loro condotta, o che si disinteressano manifestamente della sua vita, e che respingono le esortazioni che vengono loro rivolte. Essi devono tuttavia continuare a beneficiare della benevolenza e della sollecitudine di coloro che hanno avuto il dolore di separarsi da loro. Possono, su loro richiesta, essere riammessi nella Chiesa, se si constata che sono cambiati."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Consapevoli delle esigenze della vocazione che ci è rivolta e della grandezza della speranza che vi è legata, ci affidiamo «a colui che può, mediante la potenza che opera in noi, fare infinitamente al di là di tutto ciò che chiediamo o pensiamo,"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "A lui la gloria nella Chiesa e in Gesù Cristo.» (Efesini 3:20,21)"
+        }
+      ]
+    }
+  ]
+}

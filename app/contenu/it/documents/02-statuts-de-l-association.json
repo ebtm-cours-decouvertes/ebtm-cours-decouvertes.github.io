@@ -1,0 +1,208 @@
+{
+  "numero": 2,
+  "slug": "statuts-de-l-association",
+  "titre": "Statuto dell’associazione",
+  "pages": "17-20",
+  "sections": [
+    {
+      "titre": "Articolo 1: Fondazione",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Questa associazione cultuale è fondata conformemente alle disposizioni della legge del 1° luglio 1901 e del 9 dicembre 1905. Assume la denominazione: «EGLISE BAPTISTE TOULOUSE METROPOLE»."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 2: Scopo",
+      "blocs": [
+        {
+          "type": "liste",
+          "elements": [
+            "L’esercizio e la celebrazione del culto protestante evangelico battista in tutte le sue forme",
+            "L’acquisto, la locazione e la manutenzione di locali ed edifici necessari al culto",
+            "Provvedere in tutto o in parte alle spese e ai bisogni di questo culto",
+            "La remunerazione e la formazione dei pastori ministri di culto e di ogni persona che occupi una funzione nell’esercizio e nella conduzione del culto",
+            "La cooperazione religiosa internazionale, tra comunità di culto e tra denominazioni, per la pratica del culto protestante, evangelico, battista."
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 3: Sede sociale",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La sua sede è a Tolosa, 195, avenue des Etats-Unis - 31200 Toulouse. Questa sede potrà essere trasferita altrove per decisione dell’Assemblea Generale."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 4: Circoscrizione geografica dell’associazione",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La circoscrizione dell’associazione comprende la Francia e si estende al mondo intero."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 5: Limitazioni d’azione",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L’associazione si fa divieto di ogni scopo o azione o discussione politica."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 6: Condizioni per essere membro",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Per essere membro dell’associazione bisogna farne domanda a uno dei membri del Consiglio della Chiesa e sottomettersi alle seguenti condizioni:"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "1. aver fatto un’esperienza reale della salvezza in Gesù Cristo, seguita dal battesimo per immersione, secondo le Scritture."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "2. soddisfare le condizioni religiose definite nella Confessione di Fede e nel Regolamento Interno della chiesa, che saranno verificate dal/dai pastore/i, assistito/i dal Consiglio."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "3. Prendere l’impegno di sostenere l’associazione con un’offerta regolare, data liberamente. Senza essere imposta, la decima sarà consigliata."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "4. L’ammissione, decisa dal/dai pastore/i e dal Consiglio della chiesa, sarà poi sottoposta alla ratifica della chiesa in occasione della successiva Assemblea Generale, a condizione che sia trascorso un termine minimo di tre mesi dal giorno in cui la domanda di ammissione è stata presentata dal candidato. In casi del tutto eccezionali, questo termine di tre mesi potrà essere ridotto."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 7: Ammissione come elettore",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ogni membro dell’associazione, ammesso conformemente all’articolo 6, è elettore di diritto, purché abbia raggiunto la maggiore età di 18 anni."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 8: Recesso e radiazione dalla qualità di membro",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ogni membro dell’associazione può recedere in qualsiasi momento, con uno scritto indirizzato al pastore principale, che ne informa il Consiglio, poi la chiesa. Le persone che non soddisfano più le condizioni dell’articolo 6 comma 2 potranno essere escluse su decisione del/dei pastore/i seguito/i dal Consiglio, che ne informeranno la chiesa in occasione della successiva Assemblea Generale."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 9: Responsabili in seno all’Associazione",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L’associazione è amministrata da un Consiglio composto dal/dai pastore/i, il primo dei quali è anche il Presidente dell’associazione, e dagli anziani. Il pastore, Presidente dell’associazione, e il Consiglio scelgono fra tutti i membri dell’associazione un Ufficio di presidenza composto da un Vicepresidente, un Segretario, un Tesoriere e un Tesoriere aggiunto. Questo Ufficio di presidenza è presentato in Assemblea Generale e ratificato membro per membro a scrutinio segreto e alla maggioranza dei due terzi. I mandati dei membri dell’Ufficio di presidenza hanno una durata di 3 anni e sono rinnovabili."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 10: Mandato dei diaconi",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "I diaconi sono eletti, a scrutinio segreto, alla maggioranza dei due terzi dei membri presenti o rappresentati per delega, all’Assemblea Generale, a condizione che soddisfino le condizioni definite nel Regolamento Interno."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il Consiglio può convocare un’Assemblea Generale Straordinaria per votare sull’eventuale radiazione di un diacono. La maggioranza semplice dei membri presenti o rappresentati è allora abilitata a convalidare questa azione. Questa Assemblea sarà convocata almeno 15 giorni prima della data del voto."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 11: Mandato di pastore e mandato di anziano",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Ogni pastore o anziano è presentato a suo tempo alla chiesa dal Consiglio, ed eletto dall’Assemblea Generale della chiesa, a scrutinio segreto e alla maggioranza dei tre quarti dei membri presenti o rappresentati. Questa Assemblea Generale sarà convocata almeno 15 giorni prima dell’elezione."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Il Consiglio può convocare un’Assemblea Generale Straordinaria per votare sulle eventuali dimissioni di un pastore o di un anziano o sulla sua radiazione per colpa grave. La maggioranza semplice dei membri presenti o rappresentati è allora abilitata a convalidare questa azione. Questa Assemblea sarà convocata almeno 15 giorni prima della data del voto."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 12: Funzioni dei membri del Consiglio",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il Consiglio si occupa di tutte le questioni di ordine spirituale e della disciplina in seno all’associazione. Ha il dovere di vigilare affinché l’associazione non devii dal suo oggetto. Il Consiglio ha i poteri che gli sono conferiti dall’associazione per gestirne gli interessi e rappresentarla nei confronti dei terzi o davanti ai tribunali. Redige e chiude i conti annuali, compila l’inventario dei beni dell’associazione, delibera e decide, in Assemblea Generale, sulle proposte da fare, stabilisce l’ordine del giorno e convoca le dette Assemblee, sia Ordinarie sia Straordinarie. Redige il bilancio preventivo dell’associazione, presenta all’approvazione dell’Assemblea Generale Ordinaria il rendiconto dell’esercizio chiuso. L’esercizio finanziario comincia il primo gennaio e si chiude il trentuno dicembre di ogni anno."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 13: Convocazione del Consiglio",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il Consiglio si riunisce su convocazione del pastore principale o su richiesta della metà dei membri del consiglio. In caso di incapacità del pastore, il consiglio potrà riunirsi su convocazione di uno dei suoi membri. Le decisioni del Consiglio sono prese alla maggioranza semplice dei membri presenti; in caso di parità di voti prevale il voto del Presidente."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 14: Poteri del Presidente o di uno dei suoi rappresentanti",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il Presidente, in caso di impedimento il Vicepresidente o qualsiasi altro membro delegato a tale scopo dall’associazione, può rappresentare in giudizio l’associazione e firmare validamente qualsiasi atto, per scrittura privata e per atto pubblico, a nome dell’associazione, alle condizioni prescritte nel regolamento interno. È incaricato di adempiere ogni formalità amministrativa stabilita dalle leggi e dai regolamenti in vigore. Inoltre, l’associazione può, con mandato speciale e per uno o più affari determinati, delegare i propri poteri a un terzo, come meglio crederà, il quale renderà conto al consiglio."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 15: Responsabilità penale",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il patrimonio dell’associazione risponde da solo degli impegni contratti. Nessun membro del Consiglio o dell’associazione può essere ritenuto penalmente come personalmente responsabile."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 16: Assemblee Generali",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "16a L’associazione si riunisce una volta all’anno in forma di Assemblea Generale Ordinaria, per rendere conto della propria gestione, sia finanziaria sia spirituale"
+        },
+        {
+          "type": "paragraphe",
+          "texte": "16b L’associazione si riunisce in Assemblea Generale Straordinaria ogni volta che il Consiglio lo desidera, per modificare l’ufficio di presidenza o lo statuto, o per qualsiasi altra decisione importante. Le convocazioni saranno inviate almeno 15 giorni prima della data fissata."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 17: Modifica dello statuto",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Il presente statuto potrà essere modificato soltanto in un’Assemblea Generale Straordinaria, e ciò alla maggioranza dei due terzi dei membri presenti o rappresentati."
+        }
+      ]
+    },
+    {
+      "titre": "Articolo 18: Scioglimento dell’Associazione",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "In caso di scioglimento volontario dell’associazione deliberato da almeno due terzi dei membri presenti all’Assemblea Generale Straordinaria, uno o più liquidatori sono nominati dall’assemblea generale a beneficio di una o più associazioni aventi lo stesso oggetto."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "*Fatto a Tolosa, il 28 agosto 2022*"
+        }
+      ]
+    }
+  ]
+}

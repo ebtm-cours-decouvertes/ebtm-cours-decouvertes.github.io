@@ -6,6 +6,9 @@
 //   node scripts/tester-application.mjs --seulement=notes  les tests dont la famille ou le nom
 //                                                          contient ce mot
 //   node scripts/tester-application.mjs --fenetre          navigateur visible (pour regarder)
+//   node scripts/tester-application.mjs --seulement=parcours --langue=it
+//                                                          tous les écrans dans une autre langue
+//                                                          (les autres familles attendent le français)
 //
 // Rien n'est ajouté à l'application : l'outil pilote le Google Chrome du Mac avec Playwright,
 // déjà installé avec la compétence « verifier-animations » (ou désigné par PLAYWRIGHT_CORE).
@@ -33,6 +36,9 @@ const SORTIE = path.join(RACINE, "docs", "tests");
 const CAPTURES = path.join(SORTIE, "captures");
 const SEULEMENT = ((ARGUMENTS.find((a) => a.startsWith("--seulement=")) || "").split("=")[1] || "").toLowerCase();
 const FENETRE = ARGUMENTS.includes("--fenetre");
+// « --langue=<code> » : l'état de départ du parcours choisit cette langue (contenu/langues.json).
+const LANGUE = (ARGUMENTS.find((a) => a.startsWith("--langue=")) || "").slice("--langue=".length);
+const NOMBRE_DE_LANGUES = JSON.parse(fs.readFileSync(path.join(APP, "contenu", "langues.json"), "utf8")).length;
 
 const CLE = "cours-decouvertes";
 const UA_IPHONE =
@@ -477,6 +483,7 @@ const ETAT_REMPLI = {
   reponses: { 1: { 2: "Il a créé le monde." }, 3: { 1: "Une réponse en cours." } },
   recitations: { 1: true },
   terminees: { 2: true },
+  ...(LANGUE ? { langue: LANGUE } : {}),
 };
 
 const CHARGES = ['<img src=x onerror="window.__piege=1">', '"><script>window.__piege=1</script>', "<svg onload=window.__piege=1>", "javascript:window.__piege=1", "</textarea><img src=x onerror=window.__piege=1>", "${window.__piege=1}", "**<b onmouseover=window.__piege=1>gras</b>**"];
@@ -587,6 +594,12 @@ for (const config of CONFIGURATIONS)
     const relever = (message, ecran) => releves.set(message, [...(releves.get(message) || []), ecran]);
     for (const ecran of tousLesEcrans()) {
       const avant = t.journal.length;
+      // Avec --langue, un parcours resté en français ne prouverait rien.
+      if (LANGUE && ecran === "/") {
+        await aller(page, ecran);
+        const lang = await page.evaluate(() => document.documentElement.lang);
+        if (!t.verifier(lang.startsWith(LANGUE), `la page est en « ${lang} » au lieu de « ${LANGUE} »`)) return;
+      }
       if (!(await aller(page, ecran))) relever("l'écran ne se stabilise pas (4 s)", ecran);
       for (const probleme of await etatSain(page)) relever(probleme, ecran);
       const r = await inspecter(page);
@@ -1364,7 +1377,7 @@ test("3 · Réponses et réglages", "choix de la langue dans Plus : la ligne se 
   const decrire = (e) => `aria-expanded ${e.ouverte}, inert ${e.inerte}, ${e.hauteur} px`;
   let e = await lire();
   t.verifier(e.ouverte === "false" && e.inerte && e.hauteur === 0, `au départ, la liste des langues n'est pas repliée (${decrire(e)})`);
-  t.verifier(e.langues === 5, `la liste propose ${e.langues} langue(s) au lieu des cinq autres`);
+  t.verifier(e.langues === NOMBRE_DE_LANGUES - 1, `la liste propose ${e.langues} langue(s) au lieu des ${NOMBRE_DE_LANGUES - 1} autres`);
   await toucher(page, tete);
   await pause(700);
   e = await lire();

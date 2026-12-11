@@ -1,0 +1,34 @@
+{
+  "eglise": "Église Baptiste Toulouse Métropole",
+  "edition": "Tolosa — Quarta edizione, rivista nel 2025",
+  "droits": "© 2026 Église Baptiste Toulouse Métropole. Tutti i diritti riservati.",
+  "versionApplication": "2.0",
+  "paragraphes": [
+    "I corsi di scoperta sono uno strumento messo a punto nella nostra chiesa nel corso degli anni. Ogni pastore dell’EBTM vi ha lavorato, desideroso di trasmettere l’insegnamento della Parola di Dio ai nuovi cristiani secondo l’ordine dato dal nostro Signore in Matteo 28:19-20: *«Andate, fate discepoli di tutte le nazioni, battezzandoli nel nome del Padre, del Figlio e dello Spirito Santo, e insegnate loro a osservare tutto ciò che vi ho comandato. Ed ecco, io sono con voi tutti i giorni, fino alla fine del mondo.»*",
+    "Negli ultimi anni questi studi sono stati ulteriormente migliorati, e vediamo l’impatto di questo insegnamento nella vita delle persone che li seguono, come pure sull’insieme della nostra comunità. Abbiamo preso l’abitudine di fare diverse sessioni all’anno con piccoli gruppi e a volte in modo individuale.",
+    {
+      "type": "verset",
+      "texte": "Andate, fate **discepoli** di tutte le nazioni, battezzandoli nel nome del Padre, del Figlio e dello Spirito Santo, e insegnate loro a osservare tutto ciò che vi ho comandato.",
+      "reference": "Gesù"
+    },
+    "Una lezione alla settimana ci sembra un buon ritmo. Gli studi sono presentati nell’ordine seguente:",
+    {
+      "type": "liste",
+      "elements": [
+        "1. Il piano della salvezza",
+        "2. Seguire il Maestro",
+        "3. Una vita trasformata",
+        "4. Il battesimo",
+        "5. Le prove",
+        "6. Leggere la Bibbia",
+        "7. La preghiera",
+        "8. La testimonianza cristiana",
+        "9. Unirsi a una chiesa",
+        "10. L’EBTM e io"
+      ]
+    },
+    "A volte viene organizzato un ultimo incontro, durante il quale ciascuno dà la propria testimonianza di conversione; diventa un momento prezioso e utile per rafforzare la fede e per dare gloria a Dio!",
+    "Ogni lezione contiene una serie di domande alle quali i partecipanti devono rispondere a casa. La lezione successiva comincia con una correzione delle domande, che ci permette di valutare la comprensione e, se necessario, di rispiegare. In ogni lezione ci sono due versetti da imparare a memoria, il che rappresenta una vera sfida per alcuni. Ogni incontro comincia con la preghiera e si conclude con la preghiera di ciascuno. Molto spesso è l’occasione, per i nuovi cristiani, di pregare per la prima volta in pubblico.",
+    "Capita spesso che persone già salde nella fede seguano questi studi allo scopo di essere esse stesse capaci di insegnarli ad altri."
+  ]
+}
