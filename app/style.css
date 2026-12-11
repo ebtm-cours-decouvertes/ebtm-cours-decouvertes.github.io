@@ -378,7 +378,13 @@ button {
 
 html:has(main.ecran--attente) .barre--onglets #zone-onglets,
 html:has(main.ecran--entre) .barre--onglets #zone-onglets {
-  background-color: var(--fond);
+
+  background-color: var(--lueur-ici, var(--fond));
+
+  background-image: var(--lueur);
+  background-position: 0 calc(-1 * (var(--bas-entete, 0px) + var(--defile, 0px)));
+  background-size: 100% var(--lueur-hauteur);
+  background-repeat: no-repeat;
   transition:
     transform var(--barre-mouvement) var(--barre-courbe),
     background-color 0s;
@@ -386,7 +392,7 @@ html:has(main.ecran--entre) .barre--onglets #zone-onglets {
 
 html:has(main.ecran--attente) .barre--onglets,
 html:has(main.ecran--entre) .barre--onglets {
-  border-bottom-color: var(--fond);
+  border-bottom-color: var(--lueur-ici, var(--fond));
 }
 
 .barre--onglets .onglets::before,
