@@ -1394,6 +1394,11 @@ test("3 · Réponses et réglages", "choix de la langue dans Plus : la ligne se 
   const pageLang = await page.evaluate(() => document.documentElement.lang);
   for (const x of traductions)
     t.verifier(/^\(.+\)$/.test(x.texte) && x.lang === pageLang, `« ${x.code} » n'a pas son nom traduit entre parenthèses, dans la langue de la page (« ${x.texte} », lang ${x.lang})`);
+  // Les autres langues, classées par leur nom dans leur langue, dans le même ordre quelle que soit
+  // la langue de l'écran : alphabet latin, puis cyrillique (Sébastien, 11 décembre 2026).
+  const noms = await page.evaluate(() => [...document.querySelectorAll("#principal [data-langue] > .ligne-lecon__titre")].map((s) => s.firstChild.textContent.trim()));
+  const classes = [...noms].sort(new Intl.Collator("en").compare);
+  t.verifier(noms.join() === classes.join(), `les langues ne sont pas classées par leur nom : ${noms.join(", ")}`);
   t.verifier(traductions.some((x) => x.code === "uk" && x.texte === "(ukrainien)"), `l'ukrainien ne se lit pas « (ukrainien) » en français (${JSON.stringify(traductions.find((x) => x.code === "uk"))})`);
   await page.locator(tete).focus();
   await page.keyboard.press("Enter");

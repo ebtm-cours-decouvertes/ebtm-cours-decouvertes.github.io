@@ -97,6 +97,8 @@ function htmlLangues() {
           <ul class="choix-langue__liste">
             ${langues
               .filter((l) => l !== courante)
+
+              .sort((a, b) => a.nom.localeCompare(b.nom, "en"))
               .map(
                 (l) => html`<li>
                   <button type="button" class="ligne-lecon ligne-lecon--fine" data-langue="${echapper(l.code)}" lang="${echapper(l.code)}"
