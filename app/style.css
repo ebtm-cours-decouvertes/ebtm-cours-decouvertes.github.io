@@ -379,7 +379,7 @@ button {
 html:has(main.ecran--attente) .barre--onglets #zone-onglets,
 html:has(main.ecran--entre) .barre--onglets #zone-onglets {
 
-  background-color: var(--lueur-ici, var(--fond));
+  background-color: var(--lueur-rangee, var(--fond));
 
   background-image: var(--lueur);
   background-position: 0 calc(-1 * (var(--bas-entete, 0px) + var(--defile, 0px)));
@@ -400,11 +400,6 @@ html:has(main.ecran--entre) .barre--onglets {
 .barre--onglets .onglets::before,
 .barre--onglets .onglet {
   pointer-events: auto;
-}
-
-.barre--onglets .onglets::before {
-  box-shadow: inset 0 1px 0 var(--onglets-reflet-haut), var(--onglets-ombre);
-  transition: box-shadow var(--barre-mouvement) var(--barre-courbe);
 }
 
 .barre--rangee-mobile.barre--onglets-rangees #zone-onglets {
@@ -1150,6 +1145,9 @@ a[href^="#/"] {
   backdrop-filter: blur(10px) saturate(1.8);
   border: 1px solid transparent;
   border-radius: var(--onglets-rayon);
+
+  box-shadow: inset 0 1px 0 var(--onglets-reflet-haut), var(--onglets-ombre);
+  transition: box-shadow var(--barre-mouvement) var(--barre-courbe);
 }
 
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {

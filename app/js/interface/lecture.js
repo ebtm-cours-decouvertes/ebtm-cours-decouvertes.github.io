@@ -147,6 +147,10 @@ export function suivreLueurMaintenant() {
   suivreLueur(Math.max(0, window.scrollY));
 }
 
+const MI_RANGEE = 28;
+
+let hauteurEntete = 0;
+
 function suivreLueur(y) {
   barre.style.setProperty("--defile", `${y}px`);
   const racine = document.documentElement;
@@ -162,9 +166,14 @@ function suivreLueur(y) {
   }
   const { haut, fond, hauteur } = teintesLueur;
   if (!haut || !fond) return;
-  const part = Math.min(1, y / hauteur);
-  const couleur = `rgb(${haut.map((v, i) => Math.round(v + (fond[i] - v) * part)).join(" ")})`;
+  const teinte = (decalage) => {
+    const part = Math.min(1, decalage / hauteur);
+    return `rgb(${haut.map((v, i) => Math.round(v + (fond[i] - v) * part)).join(" ")})`;
+  };
+  const couleur = teinte(y);
   barre.style.setProperty("--lueur-ici", couleur);
+
+  barre.style.setProperty("--lueur-rangee", teinte(y + hauteurEntete + MI_RANGEE));
   racine.style.backgroundColor = couleur;
   document.body.style.backgroundColor = couleur;
 
@@ -244,4 +253,11 @@ export function installerLecture() {
 
   new MutationObserver(() => suivreLueur(Math.max(0, window.scrollY))).observe(document.documentElement, { attributes: true, attributeFilter: ["data-apparence"] });
   suivreLueur(Math.max(0, window.scrollY));
+  const entete = barre.querySelector(".entete");
+  if (entete && "ResizeObserver" in window) {
+    new ResizeObserver(() => {
+      hauteurEntete = entete.getBoundingClientRect().height;
+      suivreLueur(Math.max(0, window.scrollY));
+    }).observe(entete, { box: "border-box" });
+  }
 }

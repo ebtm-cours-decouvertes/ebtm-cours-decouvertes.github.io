@@ -30,6 +30,8 @@ export let hauteurBarre = 0;
 export function ajusterHauteurBarre() {
   hauteurBarre = barre.getBoundingClientRect().height;
   document.body.style.paddingTop = `${hauteurBarre}px`;
+
+  document.body.style.setProperty("--haut-ecran", `${hauteurBarre}px`);
 }
 
 function traduirePage() {
