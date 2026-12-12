@@ -6,5 +6,6 @@
   {"code": "de", "nom": "Deutsch", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
   {"code": "uk", "nom": "Українська", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
   {"code": "it", "nom": "Italiano", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
-  {"code": "bg", "nom": "Български", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]}
+  {"code": "bg", "nom": "Български", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]},
+  {"code": "ar", "nom": "العربية", "sens": "rtl", "figures": ["origine-autres-religions.png", "origine-christianisme.png", "trinite.png"]}
 ]

@@ -1,0 +1,136 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "يوم الأحد",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10:00",
+          "texte": "قهوة الترحيب."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30",
+          "texte": "اجتماع العبادة بالترانيم والقراءات والعظة، نحو ساعة ونصف."
+        },
+        {
+          "type": "texte",
+          "debut": "الأطفال",
+          "texte": "حضانة لمن هم بين 0 و3 سنوات؛ ومن هم بين 4 و11 سنة ينضمّون إلى Envol في أثناء العظة."
+        },
+        {
+          "type": "texte",
+          "debut": "الترجمة",
+          "texte": "الإنجليزية، والعربية، والفارسية، والبرتغالية، ولغة الإشارة الفرنسية (LSF). كتب مقدسة للإعارة في المكان."
+        }
+      ]
+    },
+    {
+      "titre": "الوصول إلى الكنيسة",
+      "lignes": [
+        {
+          "type": "itineraire",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "في الطريق المسدود؛ موقف السيارات في الطريق المسدود أو في الطريق الجانبي",
+          "adresse": "195 avenue des États-Unis, 31200 Toulouse",
+          "coordonnees": [
+            43.640245,
+            1.4281
+          ]
+        },
+        {
+          "type": "texte",
+          "debut": "المترو",
+          "texte": "حافلة نقل من محطة La Vache يوم الأحد، من 9:50 إلى 10:10، وبعد اجتماع العبادة."
+        },
+        {
+          "type": "texte",
+          "debut": "الحافلة",
+          "texte": "الخط 29، محطة Dulong."
+        }
+      ]
+    },
+    {
+      "titre": "الاندماج",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "المجموعات البيتية",
+          "detail": "كل أسبوع، في أحياء منطقة تولوز الكبرى",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "الدورات التدريبية",
+          "detail": "مسارات للنموّ في الإيمان",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "فرق الخدمة",
+          "detail": "الاستقبال، حافلة النقل، الأطفال، الأشغال…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "مجموعات الاهتمامات",
+          "detail": "الرياضة، المشي في الطبيعة، الموسيقى، الألعاب…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "الشبيبة",
+          "detail": "SMS (تلاميذ المرحلة المتوسطة)، G2J، Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "الاستماع إلى العظات",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "أحدث العظات",
+          "detail": "على موقع الكنيسة",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "قناة يوتيوب",
+          "detail": "اجتماعات العبادة مباشرة وبالفيديو",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "بودكاست",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "التواصل مع راعٍ",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "راعٍ",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "راعٍ",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "لنبقَ على تواصل",
+          "detail": "موعد، طلب صلاة، مجموعة بيتية",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}
