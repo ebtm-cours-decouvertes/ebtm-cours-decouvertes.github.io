@@ -47,6 +47,10 @@ for (const [nom, schema] of Object.entries(SCHEMAS)) {
     }
     for (const t of schema.textes) {
       const s = document.createElement("div");
+      // Le sens du texte vient de sa propre écriture (W3C, « dir=auto » pour un texte inséré) :
+      // sans lui, une phrase arabe ou persane prenait le sens de la page, et sa virgule finale
+      // passait en tête de ligne (relevé par la relecture du persan, 12 décembre 2026).
+      s.dir = "auto";
       s.textContent = t.texte;
       s.style.cssText = `position:absolute;left:${t.x}px;top:${t.y}px;transform:translate(-50%,-50%) rotate(${t.angle || 0}deg);white-space:pre;text-align:center;
         font:${t.graisse || 400} ${t.taille}px/${t.interligne || 1.2} ${t.police};color:${t.couleur || "#333"};letter-spacing:${t.espacement || 0}`;

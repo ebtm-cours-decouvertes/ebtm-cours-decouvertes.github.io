@@ -1043,6 +1043,10 @@ a[href^="#/"] {
   margin-top: 1.75rem;
 }
 
+:root:is(:lang(ar), :lang(fa)) .titre-section {
+  padding-bottom: 0.3em;
+}
+
 .titre-section + .liste-lignes {
   margin-top: 0.75rem;
 }

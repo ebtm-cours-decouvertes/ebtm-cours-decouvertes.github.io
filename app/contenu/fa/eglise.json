@@ -1,0 +1,136 @@
+{
+  "source": "Informations reprises du site de l'église, https://ebtm.fr, lu le 26 novembre 2026. À mettre à jour si le site change (horaires, navette, numéros).",
+  "blocs": [
+    {
+      "titre": "یکشنبه‌ها",
+      "lignes": [
+        {
+          "type": "texte",
+          "debut": "10:00",
+          "texte": "قهوهٔ خوشامدگویی."
+        },
+        {
+          "type": "texte",
+          "debut": "10:30",
+          "texte": "جلسهٔ پرستشی با سرود، قرائت کتاب‌مقدس و موعظه، حدود یک ساعت و نیم."
+        },
+        {
+          "type": "texte",
+          "debut": "کودکان",
+          "texte": "مهدکودک برای کودکان 0 تا 3 سال؛ کودکان 4 تا 11 ساله در زمان موعظه به Envol می‌پیوندند."
+        },
+        {
+          "type": "texte",
+          "debut": "ترجمه",
+          "texte": "انگلیسی، عربی، فارسی، پرتغالی و زبان اشارهٔ فرانسوی (LSF). کتاب‌مقدس برای امانت در محل موجود است."
+        }
+      ]
+    },
+    {
+      "titre": "آمدن به کلیسا",
+      "lignes": [
+        {
+          "type": "itineraire",
+          "titre": "195 avenue des États-Unis, Toulouse",
+          "detail": "در کوچهٔ بن‌بست؛ پارکینگ در کوچهٔ بن‌بست یا در خیابان فرعی کناری",
+          "adresse": "195 avenue des États-Unis, 31200 Toulouse",
+          "coordonnees": [
+            43.640245,
+            1.4281
+          ]
+        },
+        {
+          "type": "texte",
+          "debut": "مترو",
+          "texte": "سرویس رفت‌وآمد از ایستگاه La Vache در روز یکشنبه، از 9:50 تا 10:10، و پس از جلسهٔ پرستشی."
+        },
+        {
+          "type": "texte",
+          "debut": "اتوبوس",
+          "texte": "خط 29، ایستگاه Dulong."
+        }
+      ]
+    },
+    {
+      "titre": "پیوستن به زندگی کلیسا",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "گروه‌های خانگی",
+          "detail": "هر هفته، در محله‌های کلان‌شهر تولوز",
+          "adresse": "https://ebtm.fr/groupes-de-maison/"
+        },
+        {
+          "type": "lien",
+          "titre": "آموزش‌ها",
+          "detail": "دوره‌هایی برای رشد در ایمان",
+          "adresse": "https://ebtm.fr/formations/"
+        },
+        {
+          "type": "lien",
+          "titre": "گروه‌های خدمت",
+          "detail": "خوشامدگویی، سرویس رفت‌وآمد، کودکان، تعمیرات…",
+          "adresse": "https://ebtm.fr/project/servez-dans-une-equipe/"
+        },
+        {
+          "type": "lien",
+          "titre": "گروه‌های علاقه‌مندی",
+          "detail": "ورزش، پیاده‌روی در طبیعت، موسیقی، بازی…",
+          "adresse": "https://ebtm.fr/gp-interet/"
+        },
+        {
+          "type": "lien",
+          "titre": "جوانان",
+          "detail": "SMS (دانش‌آموزان دورهٔ متوسطهٔ اول)، G2J، Jeunes actifs",
+          "adresse": "https://ebtm.fr/jeunesse/"
+        }
+      ]
+    },
+    {
+      "titre": "گوش دادن به موعظه‌ها",
+      "lignes": [
+        {
+          "type": "lien",
+          "titre": "موعظه‌های اخیر",
+          "detail": "در وب‌سایت کلیسا",
+          "adresse": "https://ebtm.fr/ressources/"
+        },
+        {
+          "type": "lien",
+          "titre": "کانال یوتیوب",
+          "detail": "جلسات پرستشی به‌صورت زنده و ویدیویی",
+          "adresse": "https://www.youtube.com/c/eglisebaptistetoulousemetropole"
+        },
+        {
+          "type": "lien",
+          "titre": "پادکست",
+          "detail": "Apple Podcasts",
+          "adresse": "https://podcasts.apple.com/fr/podcast/eglise-baptiste-toulouse-metropole/id1205912184"
+        }
+      ]
+    },
+    {
+      "titre": "تماس با یک شبان",
+      "lignes": [
+        {
+          "type": "telephone",
+          "nom": "Vincent Bourrel",
+          "role": "شبان",
+          "numero": "06 80 10 19 33"
+        },
+        {
+          "type": "telephone",
+          "nom": "Samuel Niblack",
+          "role": "شبان",
+          "numero": "06 03 10 14 88"
+        },
+        {
+          "type": "lien",
+          "titre": "در تماس بمانیم",
+          "detail": "قرار ملاقات، درخواست دعا، گروه خانگی",
+          "adresse": "https://ebtm.fr/rec/"
+        }
+      ]
+    }
+  ]
+}

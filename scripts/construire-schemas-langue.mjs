@@ -38,7 +38,11 @@ for (const [figure, places] of Object.entries(PLACES)) {
     textes: modele[figure].textes.map((t, i) => {
       const [cle, largeurMax, surFond] = places[i];
       const traduit = trouver(cle).split(/\s*\/\s*/).join("\n");
-      return { ...t, texte: traduit, police: repli(t.police), largeurMax, ...(surFond ? { surFond } : {}) };
+      // L'écriture arabe (arabe, persan) paraît plus petite que le latin à taille égale : un
+      // cinquième de plus (Apple, « Right to left » : agrandir d'environ deux points). Vu le
+      // 12 décembre 2026 sur le « est » vertical de la Trinité, à peine lisible en persan.
+      const taille = /[\u0600-\u06FF]/.test(traduit) ? Math.round(t.taille * 1.2) : t.taille;
+      return { ...t, texte: traduit, taille, police: repli(t.police), largeurMax, ...(surFond ? { surFond } : {}) };
     }),
   };
 }
