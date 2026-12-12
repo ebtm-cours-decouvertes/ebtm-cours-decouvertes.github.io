@@ -1,5 +1,5 @@
 import { icone, TRACES } from "../outils/icones.js";
-import { t } from "../outils/textes.js";
+import { deDroiteAGauche, t } from "../outils/textes.js";
 import { ETIQUETTES, etiquetteDe } from "./donnees.js";
 
 const MARGE = 12;
@@ -32,10 +32,12 @@ export function creerMenuType(carte, { surChoix }) {
 
   const lignes = () => [...menu.querySelectorAll(".note-menu__ligne")];
 
+  let depuisLeDebut = 0;
   function caler() {
     const b = bouton.getBoundingClientRect();
     const c = carte.getBoundingClientRect();
-    menu.style.left = `${b.left - c.left - MARGE}px`;
+    depuisLeDebut = (deDroiteAGauche() ? c.right - b.right : b.left - c.left) - MARGE;
+    menu.style.insetInlineStart = `${depuisLeDebut}px`;
     menu.style.top = `${b.top - c.top}px`;
     menu.style.width = `${b.width + 2 * MARGE}px`;
     menu.style.height = `${b.height}px`;
@@ -63,7 +65,7 @@ export function creerMenuType(carte, { surChoix }) {
     menu.offsetWidth;
     menu.classList.add("note-menu--ouvert");
     bouton.setAttribute("aria-expanded", "true");
-    const largeurMax = carte.clientWidth - parseFloat(menu.style.left) - 8;
+    const largeurMax = carte.clientWidth - depuisLeDebut - 8;
     menu.style.width = `${Math.min(interieur.offsetWidth, largeurMax)}px`;
     menu.style.height = `${interieur.offsetHeight}px`;
 

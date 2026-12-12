@@ -313,7 +313,7 @@ function rendreQuestions(lecon) {
             <label class="question__intitule" for="${id}">
               <span class="etiquette">${t("questions.numero", { numero: question.numero })}</span>${enrichir(question.texte)}
             </label>
-            <textarea id="${id}" data-lecon="${numero}" data-question="${question.numero}" rows="5"
+            <textarea id="${id}" data-lecon="${numero}" data-question="${question.numero}" rows="5" dir="auto"
               autocomplete="off" autocapitalize="sentences">${echapper(reponse(numero, question.numero))}</textarea>
             <p class="question__etat" aria-live="polite"></p>
           </div>

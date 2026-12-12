@@ -1,5 +1,5 @@
-export const icone = (chemins, taille = 24, trait = 1.9) =>
-  `<svg class="icone" viewBox="0 0 24 24" width="${taille}" height="${taille}" aria-hidden="true" focusable="false"
+export const icone = (chemins, taille = 24, trait = 1.9, classe = "") =>
+  `<svg class="icone${classe ? ` ${classe}` : ""}" viewBox="0 0 24 24" width="${taille}" height="${taille}" aria-hidden="true" focusable="false"
       fill="none" stroke="currentColor" stroke-width="${trait}" stroke-linecap="round" stroke-linejoin="round">${chemins}</svg>`;
 
 export const TRACES = {
@@ -42,4 +42,4 @@ export const LOUPE = `<svg viewBox="0 0 20 20" width="15" height="15" aria-hidde
       stroke-width="2" /><path d="M12.7 12.7 L17 17" fill="none" stroke="currentColor"
       stroke-width="2" stroke-linecap="round" /></svg>`;
 
-export const CHEVRON = icone(TRACES.chevronDroite, 18);
+export const CHEVRON = icone(TRACES.chevronDroite, 18, 1.9, "icone--sens");

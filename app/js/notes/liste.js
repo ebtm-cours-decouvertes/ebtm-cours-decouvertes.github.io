@@ -155,7 +155,7 @@ export async function afficherSupprimees() {
               ><span class="pastille pastille--${etiquette.cle}" aria-hidden="true"></span>${t("notes.origine", { numero: Number(note.lecon), sorte: etiquette.nom })}</span
             >
             <span class="ligne-note__passage">${t("notes.citation", { passage })}</span>
-            ${ecrit ? html`<span class="ligne-note__ecrit">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
+            ${ecrit ? html`<span class="ligne-note__ecrit" dir="auto">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
           </span>
           <button type="button" class="bouton-recuperer" data-recuperer-note="${note.id}">
             ${t("notes.recuperer")}<span class="visuellement-cache">${t("notes.laNote", { passage })}</span>
@@ -212,7 +212,7 @@ function afficherDossier(lecon, etiquette, notes) {
           <a class="ligne-note" href="#/lecon/${lecon.numero}/lecture" data-ouvrir-note="${note.id}" aria-haspopup="dialog">
             <span class="ligne-note__texte">
               <span class="ligne-note__passage">${t("notes.citation", { passage })}</span>
-              ${ecrit ? html`<span class="ligne-note__ecrit">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
+              ${ecrit ? html`<span class="ligne-note__ecrit" dir="auto">${echapper(ecrit).replace(/\n/g, "<br>")}</span>` : ""}
             </span>
             ${CHEVRON}
           </a>

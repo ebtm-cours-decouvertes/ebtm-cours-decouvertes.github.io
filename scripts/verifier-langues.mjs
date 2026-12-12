@@ -84,6 +84,10 @@ export function controler(dossierApp) {
     } catch {}
     if (!valide) erreurs.push(`${l.code} : étiquette « ${l.etiquette} » invalide (attendu : ${l.code}-XX, forme BCP 47)`);
   }
+  // « sens » (facultatif) : "rtl" pour une langue qui s'écrit de droite à gauche ; rien d'autre.
+  for (const l of langues.filter((x) => x && x.sens !== undefined)) {
+    if (l.sens !== "rtl") erreurs.push(`${l.code} : sens « ${l.sens} » invalide (seul "rtl" se déclare ; sans lui, de gauche à droite)`);
+  }
   const taille = (f) => {
     const b = fs.readFileSync(f);
     return b.toString("ascii", 12, 16) === "IHDR" ? `${b.readUInt32BE(16)}×${b.readUInt32BE(20)}` : "inconnue";
@@ -188,6 +192,7 @@ function temoins() {
     ["témoin : figure traduite d'une autre taille repérée", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", figures: ["a.png"] }], "contenu/figures/a.png": png(600, 400), "contenu/en/figures/a.png": png(601, 400) }), (e) => e.some((x) => x.includes("de taille 601×400"))],
     ["témoin : versets déclarés sans fichiers repérés", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français", versets: true }, { code: "en", nom: "English", versets: true }] }), (e) => e.some((x) => x.startsWith("en : « versets » déclarés"))],
     ["témoin : étiquette de langue invalide repérée", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", etiquette: "pt_PT" }] }), (e) => e.some((x) => x.includes("étiquette « pt_PT » invalide"))],
+    ["témoin : sens d'écriture invalide repéré", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }, { code: "en", nom: "English", sens: "droite" }] }), (e) => e.some((x) => x.includes("sens « droite » invalide"))],
     ["témoin : dossier de langue non listé repéré", (f) => ({ ...f, "contenu/langues.json": [{ code: "fr", nom: "Français" }] }), (e) => e.some((x) => x.includes("en : dossier contenu/en/ absent de langues.json"))],
   ];
   let echecs = 0;

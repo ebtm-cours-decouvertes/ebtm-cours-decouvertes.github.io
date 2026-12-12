@@ -560,6 +560,7 @@ for (const [script, attendu] of [
   ["verifier-contrastes.mjs", /Tous les contrastes atteignent le seuil/],
   ["verifier-contenu.mjs", /^OK/m],
   ["verifier-modules.mjs", /^Modules : OK/m],
+  ["verifier-sens.mjs", /^Sens d'écriture : OK/m],
   ["verifier-textes.mjs", /^Textes de l'interface : OK/m],
   ["verifier-langues.mjs", /^Langues du cours : OK/m],
   ["verifier-versets.mjs", /^OK/m],
@@ -1146,6 +1147,110 @@ test("2 · Navigation et transitions", "durées : les fenêtres et les écrans f
   t.note(`Affichage : ouverture ${ouverture} ms (réglée à ${durees.ouverture} ms), fermeture ${fermeture} ms (réglée à ${durees.fermeture} ms), entrée d'écran réglée à ${durees.ecran} ms`);
   t.verifier(ouverture < durees.ouverture + 700, `l'ouverture d'une fenêtre dure ${ouverture} ms pour ${durees.ouverture} ms prévues`);
   t.verifier(fermeture < durees.fermeture + 700, `la fermeture d'une fenêtre dure ${fermeture} ms pour ${durees.fermeture} ms prévues`);
+});
+
+// De droite à gauche (arabe, persan : docs/plan-arabe.md). Aucune langue du cours ne s'écrit
+// encore ainsi : le test déclare le français « rtl » dans la liste des langues qu'il sert à la
+// page, sans toucher à l'application. Il vérifie ce que le navigateur ne retourne pas seul : le
+// sens de la page, la bulle de la barre du bas, les flèches du clavier, le glisser pour retirer
+// une note, le chevron de retour, l'écran qui arrive. Le contrôle verifier-sens.mjs garde la
+// feuille de style ; ce test garde le comportement.
+async function pageDeDroiteAGauche(t, { abimer = false } = {}) {
+  const page = await t.page();
+  await page.context().route("**/contenu/langues.json", async (route) => {
+    const reponse = await route.fetch();
+    const langues = await reponse.json();
+    langues.find((l) => l.code === "fr").sens = "rtl";
+    await route.fulfill({ response: reponse, json: langues });
+  });
+  // Le défaut posé exprès du témoin : la feuille de style ne suit plus le sens (--sens resté à 1).
+  if (abimer) await page.context().addInitScript(() => document.addEventListener("DOMContentLoaded", () => document.head.insertAdjacentHTML("beforeend", "<style>:root[dir=rtl]{--sens:1 !important}</style>")));
+  await aller(page, "/lecon/1");
+  const note = await page.evaluate(() => {
+    const bloc = document.querySelector("#panneau-lecture [data-bloc]");
+    return { lecon: 1, bloc: bloc.dataset.bloc, debut: 0, fin: 12, texte: bloc.textContent.slice(0, 12), etiquette: "question", ecrit: "Note", cree: 1 };
+  });
+  await page.evaluate(([cle, n]) => localStorage.setItem(cle, JSON.stringify({ notes: { n1: n } })), [CLE, note]);
+  await recharger(page);
+  await repos(page);
+  return page;
+}
+
+async function defautsDeDroiteAGauche(page) {
+  const defauts = [];
+  const dir = await page.evaluate(() => document.documentElement.dir);
+  if (dir !== "rtl") return [`la page est en dir « ${dir} » au lieu de « rtl »`];
+  // L'écran qui arrive vient de la gauche : à 40 % de son entrée, il est encore décalé à gauche.
+  await aller(page, "/");
+  await page.evaluate(() => (location.hash = "/lecon/1"));
+  const decalage = await page.evaluate(
+    () =>
+      new Promise((ok) => {
+        const essai = (n) => {
+          const a = document.getAnimations().find((x) => x.animationName === "ecran-entre");
+          if (!a && n < 60) return requestAnimationFrame(() => essai(n + 1));
+          if (!a) return ok(null);
+          a.pause();
+          a.currentTime = a.effect.getComputedTiming().activeDuration * 0.4;
+          requestAnimationFrame(() => ok(new DOMMatrix(getComputedStyle(a.effect.target).transform).m41));
+        };
+        essai(0);
+      })
+  );
+  if (decalage === null) defauts.push("l'entrée de l'écran n'a pas été vue");
+  else if (!(decalage < 0)) defauts.push(`l'écran qui arrive vient de la droite (décalage ${Math.round(decalage)} px à 40 %)`);
+  await page.evaluate(() => document.getAnimations().forEach((a) => a.finish()));
+  await repos(page);
+  // Le chevron de retour pointe vers la droite.
+  const echelle = await page.evaluate(() => getComputedStyle(document.querySelector(".bouton-retour .icone")).scale);
+  if (echelle !== "-1 1") defauts.push(`le chevron de retour n'est pas retourné (scale « ${echelle} »)`);
+  // Flèche gauche : l'onglet suivant.
+  await page.locator("#onglet-lecture").focus();
+  await page.keyboard.press("ArrowLeft");
+  await repos(page);
+  const adresse = await page.evaluate(() => location.hash);
+  if (!adresse.endsWith("/versets")) defauts.push(`la flèche gauche mène à ${adresse} au lieu de l'onglet suivant (Versets)`);
+  // La bulle de la barre du bas est sous l'onglet ouvert.
+  await aller(page, "/notes");
+  const bulle = await page.evaluate(() => {
+    const b = document.querySelector(".navigation__bulle").getBoundingClientRect();
+    const o = document.querySelector('.navigation [aria-current="page"]').getBoundingClientRect();
+    return Math.abs(b.left + b.width / 2 - (o.left + o.width / 2));
+  });
+  if (bulle > 2) defauts.push(`la bulle de la barre du bas est à ${Math.round(bulle)} px de l'onglet ouvert`);
+  // Glisser vers la droite ouvre la ligne ; « Retirer » est à gauche, la ligne décalée à droite.
+  await aller(page, "/notes/1/question");
+  const ligne = await page.locator(".ligne-note-cadre a.ligne-note").first().boundingBox();
+  if (!ligne) return [...defauts, "aucune ligne de note à glisser"];
+  const cdp = await page.context().newCDPSession(page);
+  const y = ligne.y + ligne.height / 2;
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: ligne.x + 40, y }] });
+  for (let k = 1; k <= 10; k++) {
+    await cdp.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x: ligne.x + 40 + 12 * k, y }] });
+    await pause(16);
+  }
+  await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] });
+  await repos(page);
+  const ouverte = await page.evaluate(() => {
+    const cadre = document.querySelector(".ligne-note-cadre");
+    const retirer = cadre.querySelector(".ligne-note__retirer").getBoundingClientRect();
+    const l = cadre.querySelector(".ligne-note");
+    return { ouverte: cadre.classList.contains("ligne-note-cadre--ouverte"), x: new DOMMatrix(getComputedStyle(l).transform).m41, retirer: retirer.left + retirer.width / 2, cadre: cadre.getBoundingClientRect().left + cadre.getBoundingClientRect().width / 2 };
+  });
+  if (!ouverte.ouverte) defauts.push("glisser une note vers la droite ne l'ouvre pas");
+  else {
+    if (!(ouverte.x > 0)) defauts.push(`la ligne ouverte est décalée de ${Math.round(ouverte.x)} px au lieu de glisser vers la droite`);
+    if (!(ouverte.retirer < ouverte.cadre)) defauts.push("« Retirer » n'est pas à gauche de la ligne");
+  }
+  return defauts;
+}
+
+test("2 · Navigation et transitions", "de droite à gauche : sens de la page, flèches, bulle, glisser, transition", async (t) => {
+  // Témoin d'abord : la même vérification sur une page dont la feuille de style ignore le sens.
+  const temoin = await defautsDeDroiteAGauche(await pageDeDroiteAGauche(t, { abimer: true }));
+  if (!t.verifier(temoin.length > 0, "témoin : une feuille de style qui ignore le sens n'est pas repérée")) return;
+  t.note(`Témoin repéré : ${temoin[0]}`);
+  for (const d of await defautsDeDroiteAGauche(await pageDeDroiteAGauche(t))) t.defaut(d);
 });
 
 // ---------------------------------------------------------------------------

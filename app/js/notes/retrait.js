@@ -4,7 +4,7 @@ import { eteindreAppui } from "../interface/appui.js";
 import { principal } from "../interface/page.js";
 import { aChaqueAffichage, oublierEcranAffiche } from "../navigation/ecran.js";
 import { moinsDeMouvement } from "../outils/appareil.js";
-import { t } from "../outils/textes.js";
+import { deDroiteAGauche, t } from "../outils/textes.js";
 import { boutonModifier, enModification, rafraichirNotes } from "./liste.js";
 
 const LARGEUR_RETIRER = 88;
@@ -130,6 +130,7 @@ export function mettreDeCote(id) {
 }
 
 let glisse = null;
+const sensX = () => (deDroiteAGauche() ? -1 : 1);
 
 function finirGlisse(annule) {
   if (!glisse) return;
@@ -144,7 +145,7 @@ function finirGlisse(annule) {
   const largeur = cadre.getBoundingClientRect().width;
   if (!annule && x < -largeur * 0.6) {
 
-    ligne.style.transform = `translateX(${-largeur}px)`;
+    ligne.style.transform = `translateX(${-largeur * sensX()}px)`;
     retirerDepuisListe(cadre);
     return;
   }
@@ -205,7 +206,7 @@ export function installerRetrait() {
 
   principal.addEventListener("pointermove", (evenement) => {
     if (!glisse || evenement.pointerId !== glisse.id) return;
-    const dx = evenement.clientX - glisse.x0;
+    const dx = (evenement.clientX - glisse.x0) * sensX();
     const dy = evenement.clientY - glisse.y0;
     if (!glisse.actif) {
       if (Math.abs(dy) > 10 && Math.abs(dy) > Math.abs(dx)) {
@@ -229,7 +230,7 @@ export function installerRetrait() {
     const largeur = glisse.cadre.getBoundingClientRect().width;
     glisse.x = Math.max(-largeur, Math.min(0, glisse.depart + dx));
     glisse.ligne.style.transition = "none";
-    glisse.ligne.style.transform = `translateX(${glisse.x}px)`;
+    glisse.ligne.style.transform = `translateX(${glisse.x * sensX()}px)`;
 
     const retirer = glisse.cadre.querySelector(".ligne-note__retirer");
     if (retirer) {

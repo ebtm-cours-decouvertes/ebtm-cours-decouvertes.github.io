@@ -44,6 +44,11 @@ export function etiquetteDe(code) {
   return (langue && langue.etiquette) || code;
 }
 
+export function sensDe(code) {
+  const langue = langues.find((l) => l.code === code);
+  return langue && langue.sens === "rtl" ? "rtl" : "ltr";
+}
+
 export function aDesVersets(code) {
   const langue = langues.find((l) => l.code === code);
   return Boolean(langue && langue.versets);

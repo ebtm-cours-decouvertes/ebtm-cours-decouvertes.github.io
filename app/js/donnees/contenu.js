@@ -16,10 +16,10 @@ export async function chargerJson(chemin) {
 
 let versetsDansLaLangue = true;
 
-export async function chargerTextes(langue = "fr", { versets = true, etiquette = langue } = {}) {
+export async function chargerTextes(langue = "fr", { versets = true, etiquette = langue, sens = "ltr" } = {}) {
   dossierLangue = `contenu/${langue}`;
   versetsDansLaLangue = versets;
-  definirTextes(langue, await chargerJson(dansLaLangue("interface.json")), etiquette);
+  definirTextes(langue, await chargerJson(dansLaLangue("interface.json")), etiquette, sens);
 }
 
 export async function chargerIndex() {

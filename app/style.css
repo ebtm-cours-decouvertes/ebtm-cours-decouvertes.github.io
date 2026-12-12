@@ -21,6 +21,8 @@
 
 :root {
 
+  --sens: 1;
+
   --police: "Inter Tight", system-ui, -apple-system, "Segoe UI", sans-serif;
   --police-titres: "Bricolage Grotesque", var(--police);
 
@@ -152,6 +154,14 @@
   color-scheme: light;
 }
 
+:root[dir="rtl"] {
+  --sens: -1;
+}
+
+:root[dir="rtl"] .icone--sens {
+  scale: -1 1;
+}
+
 :root[data-apparence="sombre"] {
   color-scheme: dark;
   --violet: #d9a6e6;
@@ -273,7 +283,7 @@ button {
 .saut {
   position: absolute;
   top: -100%;
-  left: 0.5rem;
+  inset-inline-start: 0.5rem;
   z-index: 200;
   padding: 0.7rem 1rem;
   background: var(--carte);
@@ -303,8 +313,7 @@ button {
 .barre {
   position: fixed;
   top: 0;
-  left: 0;
-  right: 0;
+  inset-inline: 0;
   z-index: 20;
 
   background: var(--lueur) 0 calc(-1 * var(--defile, 0px)) / 100% var(--lueur-hauteur) no-repeat, var(--lueur-ici, var(--lueur-haut));
@@ -316,8 +325,7 @@ button {
 .barre--flottante::before {
   content: "";
   position: absolute;
-  left: 0;
-  right: 0;
+  inset-inline: 0;
   top: var(--bas-entete, 100%);
   height: 28px;
   pointer-events: none;
@@ -437,8 +445,9 @@ html:has(main.ecran--entre) .barre--onglets {
   gap: 0.2rem;
   min-height: max(2.75rem, 44px);
   min-width: max(2.75rem, 44px);
-  margin-left: -0.5rem;
-  padding: 0 0.5rem 0 0.25rem;
+  margin-inline-start: -0.5rem;
+  padding-block: 0;
+  padding-inline: 0.25rem 0.5rem;
   font-weight: 500;
   font-size: 1rem;
   text-decoration: none;
@@ -511,7 +520,7 @@ html:has(main.ecran--entre) .barre--onglets {
 }
 
 .entete__contenu > .bouton-barre:last-child {
-  margin-right: -0.6rem;
+  margin-inline-end: -0.6rem;
 }
 
 #ouvrir-reglages {
@@ -528,8 +537,7 @@ html:has(main.ecran--entre) .barre--onglets {
 .navigation {
   position: fixed;
   z-index: 30;
-  left: 14px;
-  right: 14px;
+  inset-inline: 14px;
   bottom: calc(14px + env(safe-area-inset-bottom));
   max-width: 32rem;
   margin: 0 auto;
@@ -616,12 +624,12 @@ body:has(main textarea:focus, > .barre-notes:not([hidden])) .navigation {
   position: absolute;
   top: 6px;
   bottom: 6px;
-  left: 6px;
+  inset-inline-start: 6px;
   width: calc((100% - 12px - 6px) / 4);
   border-radius: 31px;
   background: var(--nav-bulle);
   box-shadow: var(--nav-bulle-ombre);
-  translate: calc(var(--onglet, 0) * (100% + 2px)) 0;
+  translate: calc(var(--onglet, 0) * (100% + 2px) * var(--sens)) 0;
   pointer-events: none;
 }
 
@@ -697,7 +705,7 @@ main h1:focus {
 .accueil-tete__filigrane {
   position: absolute;
   top: max(calc(var(--tete-haut) - 12.99cqi), 6px);
-  left: calc(var(--tete-cote) + 28.58cqi);
+  inset-inline-start: calc(var(--tete-cote) + 28.58cqi);
   width: 88.7cqi;
   aspect-ratio: 500 / 265;
   background: var(--filigrane);
@@ -830,9 +838,9 @@ a[href^="#/"] {
 .ligne-lecon__numero {
   flex: none;
   width: 2.75rem;
-  margin-right: 0.25rem;
-  padding-right: 0.5rem;
-  border-right: 1px solid var(--bord);
+  margin-inline-end: 0.25rem;
+  padding-inline-end: 0.5rem;
+  border-inline-end: 1px solid var(--bord);
   color: var(--encre);
   font-family: var(--police-titres);
   font-size: 1.5rem;
@@ -959,7 +967,7 @@ a[href^="#/"] {
 .ligne-lecon--terminee .ligne-lecon__numero::after {
   content: "";
   position: absolute;
-  left: -0.333em;
+  inset-inline-start: -0.333em;
   top: 50%;
   width: 2.167em;
   height: 2.167em;
@@ -998,11 +1006,11 @@ a[href^="#/"] {
 }
 
 .ligne-lecon__numero ~ .ligne-lecon__detail {
-  padding-left: calc(2.75rem + 0.25rem + 0.875rem);
+  padding-inline-start: calc(2.75rem + 0.25rem + 0.875rem);
 }
 
 .ligne-lecon--icone > .icone:first-child ~ .ligne-lecon__detail {
-  padding-left: calc(20px + 0.875rem);
+  padding-inline-start: calc(20px + 0.875rem);
 }
 
 .ligne-itineraire {
@@ -1070,13 +1078,13 @@ a[href^="#/"] {
 
 .ligne-lecon--dossier .ligne-lecon__numero {
   width: 1rem;
-  margin-right: 0;
-  padding-right: 0;
-  border-right: 0;
+  margin-inline-end: 0;
+  padding-inline-end: 0;
+  border-inline-end: 0;
 }
 
 .ligne-lecon--dossier .ligne-lecon__numero ~ .ligne-lecon__detail {
-  padding-left: calc(1rem + 0.875rem);
+  padding-inline-start: calc(1rem + 0.875rem);
 }
 
 .ligne-lecon--dossier .pastille {
@@ -1308,7 +1316,7 @@ a[href^="#/"] {
 
 .invite__etapes {
   margin: 0 0 0.85rem;
-  padding-left: 1.3rem;
+  padding-inline-start: 1.3rem;
   font-size: 0.95rem;
   line-height: 1.9;
 }
@@ -1428,7 +1436,7 @@ a[href^="#/"] {
 
 .lecture ul {
   margin: 0 0 1rem;
-  padding-left: 1.3rem;
+  padding-inline-start: 1.3rem;
 }
 
 .lecture li {
@@ -1460,8 +1468,8 @@ a[href^="#/"] {
 }
 
 .encart--citation {
-  padding-left: 1rem;
-  border-left: 2px solid var(--filet-fort);
+  padding-inline-start: 1rem;
+  border-inline-start: 2px solid var(--filet-fort);
   font-style: italic;
 }
 
@@ -1632,7 +1640,7 @@ a[href^="#/"] {
 .loupe__fermer {
   position: absolute;
   top: calc(0.75rem + env(safe-area-inset-top));
-  right: 0.75rem;
+  inset-inline-end: 0.75rem;
   width: max(2.75rem, 44px);
   height: max(2.75rem, 44px);
   display: grid;
@@ -2119,7 +2127,7 @@ a.bouton-principal--secondaire {
 .passage__numero {
   display: inline-block;
   min-width: 1.4em;
-  margin-right: 0.2em;
+  margin-inline-end: 0.2em;
   font-size: 0.72em;
   font-weight: 700;
   color: var(--violet);
@@ -2471,7 +2479,7 @@ body.avec-navigation .annonce {
 
 .annonce__bouton {
   min-height: max(2.75rem, 44px);
-  margin-right: -0.6rem;
+  margin-inline-end: -0.6rem;
   padding: 0 0.8rem;
   border: none;
   border-radius: 0;
@@ -2500,7 +2508,7 @@ body.avec-navigation .annonce {
   width: auto;
   min-width: max(2.75rem, 44px);
   padding: 0 0.6rem;
-  margin-right: -0.6rem;
+  margin-inline-end: -0.6rem;
   color: var(--violet);
   font: inherit;
   font-size: 1.05rem;
@@ -2521,8 +2529,7 @@ body.avec-navigation .annonce {
   .feuille--note.feuille--clavier .feuille__carte::after {
     content: "";
     position: absolute;
-    left: 0;
-    right: 0;
+    inset-inline: 0;
     top: calc(100% - 1px);
     height: 100vh;
     background: var(--carte);
@@ -2758,7 +2765,7 @@ body.avec-navigation .annonce {
   counter-increment: etape;
   position: relative;
   margin: 0.6rem 0;
-  padding-left: 2.1rem;
+  padding-inline-start: 2.1rem;
 }
 
 .notes-aide__etapes li::before,
@@ -2779,7 +2786,7 @@ body.avec-navigation .annonce {
 .etapes-pastilles li::before {
   content: counter(etape);
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0.1rem;
 }
 
@@ -2824,14 +2831,14 @@ body.avec-navigation .annonce {
 }
 
 .notes-aide__poignee::before {
-  left: -1px;
+  inset-inline-start: -1px;
   top: -0.15em;
   width: 2px;
   height: 1.35em;
 }
 
 .notes-aide__poignee::after {
-  left: -5px;
+  inset-inline-start: -5px;
   width: 10px;
   height: 10px;
   border-radius: 50%;
@@ -2848,7 +2855,7 @@ body.avec-navigation .annonce {
 .notes-aide__repere {
   width: 22px;
   height: 22px;
-  margin-left: 0.5rem;
+  margin-inline-start: 0.5rem;
   vertical-align: -5px;
   font-size: 0.75rem;
   box-shadow: 0 0 0 2px var(--carte);
@@ -2869,7 +2876,7 @@ body.avec-navigation .annonce {
 .notes-aide__repere--barre {
   position: absolute;
   top: -9px;
-  right: -8px;
+  inset-inline-end: -8px;
   margin: 0;
 }
 
@@ -2890,15 +2897,14 @@ body.avec-navigation .annonce {
 
 .notes-aide__dessin .ligne-lecon {
   margin-bottom: 0;
-  padding-right: 0.75rem;
-  padding-left: 0.75rem;
+  padding-inline: 0.75rem;
   gap: 0.6rem;
 }
 
 .notes-points {
   display: inline-flex;
   gap: 0.3rem;
-  margin-left: 0.5rem;
+  margin-inline-start: 0.5rem;
   vertical-align: middle;
 }
 
@@ -2944,7 +2950,7 @@ body.avec-navigation .annonce {
 }
 
 .bouton-recuperer {
-  margin-left: auto;
+  margin-inline-start: auto;
   min-height: max(2.75rem, 44px);
   padding: 0 0.9rem;
   border: 1px solid var(--encre);
@@ -2998,7 +3004,7 @@ body.avec-navigation .annonce {
 .ligne-note__retirer {
   position: absolute;
   top: 0;
-  right: 0.75rem;
+  inset-inline-end: 0.75rem;
   bottom: 0.625rem;
   width: 88px;
   border: none;
@@ -3028,11 +3034,11 @@ body.avec-navigation .annonce {
 }
 
 .ligne-note-cadre--ouverte .ligne-note {
-  transform: translateX(-88px);
+  transform: translateX(calc(-88px * var(--sens)));
 }
 
 .liste-notes--modification .ligne-note {
-  margin-right: calc(88px + 0.5rem);
+  margin-inline-end: calc(88px + 0.5rem);
 }
 
 .liste-notes--modification .ligne-note > .icone {
@@ -3070,8 +3076,8 @@ body.avec-navigation .annonce {
 }
 
 .ligne-note__ecrit {
-  padding-left: 0.75rem;
-  border-left: 2px solid var(--bord);
+  padding-inline-start: 0.75rem;
+  border-inline-start: 2px solid var(--bord);
   font-size: 0.98rem;
   line-height: 1.5;
 }
@@ -3140,7 +3146,7 @@ body.avec-navigation .annonce {
   margin-top: 0.4rem;
   color: var(--texte-doux);
   font-size: 0.8125rem;
-  text-align: left;
+  text-align: start;
 }
 
 .partage__qr {
@@ -3189,8 +3195,7 @@ body.avec-navigation .annonce {
 
 .calque-quitte {
   position: fixed;
-  left: 0;
-  right: 0;
+  inset-inline: 0;
   z-index: 0;
   max-width: 720px;
   margin: 0 auto;
@@ -3228,10 +3233,10 @@ html:has(main.ecran--entre) body {
     position: absolute;
     top: 0;
     bottom: 0;
-    right: 100%;
+    inset-inline-end: 100%;
     width: 44px;
     background: linear-gradient(
-      to left,
+      calc(180deg + 90deg * var(--sens)),
       rgba(28, 18, 30, 0.08),
       rgba(28, 18, 30, 0.035) 45%,
       rgba(28, 18, 30, 0)
@@ -3271,13 +3276,13 @@ html:has(main.ecran--entre) body {
 
 @keyframes ecran-entre {
   from {
-    transform: translate3d(100%, 0, 0);
+    transform: translate3d(calc(100% * var(--sens)), 0, 0);
   }
 }
 
 @keyframes calque-quitte {
   to {
-    transform: translate3d(-25%, 0, 0);
+    transform: translate3d(calc(-25% * var(--sens)), 0, 0);
     opacity: 0.7;
   }
 }

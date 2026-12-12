@@ -50,7 +50,7 @@ function creerFenetreNote() {
           <p class="visuellement-cache note-fenetre__lecon"></p>
           <blockquote class="note-fenetre__passage"></blockquote>
           <label class="visuellement-cache" for="note-ecrit">${t("notes.fenetre.ecrit")}</label>
-          <textarea id="note-ecrit" class="note-fenetre__ecrit" rows="3" autocomplete="off" autocapitalize="sentences"></textarea>
+          <textarea id="note-ecrit" class="note-fenetre__ecrit" rows="3" dir="auto" autocomplete="off" autocapitalize="sentences"></textarea>
           <a class="note-fenetre__voir" href="#/" data-aller-note="" hidden><span>${t("notes.fenetre.voir")}</span>${CHEVRON}</a>
         </div>
         <p class="question__etat note-fenetre__etat" aria-live="polite"></p>

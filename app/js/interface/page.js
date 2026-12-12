@@ -1,5 +1,5 @@
 import { icone, TRACES } from "../outils/icones.js";
-import { etiquetteCourante, t } from "../outils/textes.js";
+import { etiquetteCourante, sensCourant, t } from "../outils/textes.js";
 
 export const principal = document.getElementById("principal");
 
@@ -18,7 +18,7 @@ export const navigationBas = document.getElementById("navigation");
 export const ICONES_ONGLETS = { "/": "livre", "/notes": "crayon", "/eglise": "personnes", "/plus": "roue" };
 
 export const lienRetour = (cle, nom, { retour = false } = {}) =>
-  `<a class="bouton-retour" href="#${cle}" ${retour ? "data-retour" : ""}>${icone(TRACES.chevronGauche, 20, 2)}<span
+  `<a class="bouton-retour" href="#${cle}" ${retour ? "data-retour" : ""}>${icone(TRACES.chevronGauche, 20, 2, "icone--sens")}<span
       class="visuellement-cache">${t("retour.vers")}</span><span class="bouton-retour__nom">${nom}</span></a>`;
 
 export const retourLecons = () => lienRetour("/", t("retour.lecons"));
@@ -36,6 +36,7 @@ export function ajusterHauteurBarre() {
 
 function traduirePage() {
   document.documentElement.lang = etiquetteCourante();
+  document.documentElement.dir = sensCourant();
   for (const element of document.querySelectorAll("[data-texte]")) element.textContent = t(element.dataset.texte);
   for (const element of document.querySelectorAll("[data-texte-aria-label]")) {
     element.setAttribute("aria-label", t(element.dataset.texteAriaLabel));

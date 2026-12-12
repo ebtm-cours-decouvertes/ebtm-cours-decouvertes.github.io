@@ -4,6 +4,7 @@ import { garderAllumee } from "../interface/appui.js";
 import { pageFigee } from "../interface/lecture.js";
 import { principal, zoneOnglets } from "../interface/page.js";
 import { attendre, dureeDuStyle, moinsDeMouvement, prochaineImage } from "../outils/appareil.js";
+import { deDroiteAGauche } from "../outils/textes.js";
 import { afficherErreur, poserRetourVersListe } from "./ecran.js";
 import { fenetreActive, fermerFenetreActive, suivreFenetreDeLEtape } from "./fenetres.js";
 import {
@@ -235,9 +236,10 @@ export function installerRouteur() {
     if (!onglets.length) return;
     const courant = onglets.indexOf(document.activeElement);
     if (courant < 0) return;
+    const pas = deDroiteAGauche() ? -1 : 1;
     const deplacements = {
-      ArrowRight: courant + 1,
-      ArrowLeft: courant - 1,
+      ArrowRight: courant + pas,
+      ArrowLeft: courant - pas,
       Home: 0,
       End: onglets.length - 1,
     };

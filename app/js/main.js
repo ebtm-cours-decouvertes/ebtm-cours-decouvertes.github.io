@@ -1,6 +1,6 @@
 import { chargerTextes } from "./donnees/contenu.js";
 import { installerEnregistrementAuDepart } from "./donnees/enregistrement.js";
-import { aDesVersets, chargerLangues, etiquetteDe, langueDeDepart } from "./donnees/langue.js";
+import { aDesVersets, chargerLangues, etiquetteDe, langueDeDepart, sensDe } from "./donnees/langue.js";
 import { afficherAPropos } from "./ecrans/a-propos.js";
 import { afficherAccueil } from "./ecrans/accueil.js";
 import { afficherDocument, afficherEglise } from "./ecrans/eglise.js";
@@ -35,7 +35,7 @@ import { fermerReglages, installerReglages, reglages } from "./reglages.js";
 try {
   await chargerLangues();
   const langue = langueDeDepart();
-  await chargerTextes(langue, { versets: aDesVersets(langue), etiquette: etiquetteDe(langue) });
+  await chargerTextes(langue, { versets: aDesVersets(langue), etiquette: etiquetteDe(langue), sens: sensDe(langue) });
 } catch (erreur) {
   console.error(erreur);
   document.getElementById("principal").textContent =
