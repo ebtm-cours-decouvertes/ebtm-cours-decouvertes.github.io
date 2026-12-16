@@ -1,3 +1,4 @@
+import { principal } from "./interface/page.js";
 import { allerVersOnglet } from "./navigation/historique.js";
 import { afficherChemin } from "./navigation/routeur.js";
 import { auDoigt, dejaInstallee, surIPhone, versionSafari } from "./outils/appareil.js";
@@ -173,16 +174,38 @@ export function inviteInstallation() {
   return "";
 }
 
+function mettreInviteAJour() {
+  if (location.hash !== "#/" && location.hash !== "") return;
+
+  if (principal.querySelector(".installation")) {
+    if (installationDifferee) afficherChemin("/");
+    return;
+  }
+  const liste = principal.querySelector(":scope > .liste-lignes");
+  if (!liste) return;
+  const modele = document.createElement("template");
+  modele.innerHTML = inviteInstallation();
+  const nouvelle = modele.content.firstElementChild;
+  const actuelle = document.getElementById("invite-installation");
+  if (!actuelle && !nouvelle) return;
+  if (actuelle && nouvelle && actuelle.isEqualNode(nouvelle)) return;
+
+  if ((actuelle || liste).getBoundingClientRect().top < 0) return;
+  if (!actuelle) liste.before(nouvelle);
+  else if (nouvelle) actuelle.replaceWith(nouvelle);
+  else actuelle.remove();
+}
+
 export function installerInstallation() {
   setTimeout(() => {
     apiInstallationAttendue = false;
-    if (!installationDifferee && (location.hash === "#/" || location.hash === "")) afficherChemin("/");
+    if (!installationDifferee) mettreInviteAJour();
   }, 1500);
 
   window.addEventListener("beforeinstallprompt", (evenement) => {
     evenement.preventDefault();
     installationDifferee = evenement;
-    if (location.hash === "#/" || location.hash === "") afficherChemin("/");
+    mettreInviteAJour();
   });
 
   window.addEventListener("appinstalled", noterInstallation);

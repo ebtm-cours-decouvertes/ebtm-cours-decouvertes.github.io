@@ -13,6 +13,8 @@ export function typographie(html) {
   return horsBalises(html, (texte) => texte.replace(/ (?=[?!:;»])/g, "\u00a0").replace(/« /g, "«\u00a0"));
 }
 
+export const DANS_UN_MOT = "\\p{L}\\p{N}\\p{M}\\u200c\\u200d";
+
 export function insecable(texte) {
   return String(texte).replace(/ /g, "\u00a0");
 }

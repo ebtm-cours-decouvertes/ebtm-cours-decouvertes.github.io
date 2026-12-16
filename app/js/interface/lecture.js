@@ -72,6 +72,9 @@ export function blocsDuPanneau() {
   let conteneur = principal.querySelector(".panneau:not([hidden])");
   if (!conteneur) return [];
 
+  const article = conteneur.querySelector(":scope > article.lecture");
+  if (article) return [...article.children, ...[...conteneur.children].filter((enfant) => enfant !== article)];
+
   while (conteneur.children.length === 1 && conteneur.firstElementChild.children.length > 1) {
     conteneur = conteneur.firstElementChild;
   }

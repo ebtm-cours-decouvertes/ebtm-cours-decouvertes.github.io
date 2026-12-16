@@ -3,6 +3,7 @@ import { annonceGardee, annoncer, cacherAnnonce } from "../interface/annonce.js"
 import { brancherAutourDesFeuilles, dureeFermetureFeuille } from "../interface/feuilles.js";
 import { avantChaqueEcran } from "../navigation/routeur.js";
 import { auDoigt } from "../outils/appareil.js";
+import { DANS_UN_MOT } from "../outils/html.js";
 import { langueCourante, t } from "../outils/textes.js";
 import { etiquetteDe, ETIQUETTES } from "./donnees.js";
 import { fenetreNote, ouvrirNote } from "./fenetre.js";
@@ -13,6 +14,8 @@ import {
   rendreFocusAuPassage,
   texteDuBloc,
 } from "./passages.js";
+
+const DANS_UN_MOT_OU_LIE = new RegExp(`[${DANS_UN_MOT}’'-]`, "u");
 
 function lireSelection() {
   const selection = window.getSelection();
@@ -29,7 +32,7 @@ function lireSelection() {
   let fin = bloc.contains(plage.endContainer) ? positionDans(bloc, plage.endContainer, plage.endOffset) : texte.length;
   while (debut < fin && /\s/.test(texte[debut])) debut++;
   while (fin > debut && /\s/.test(texte[fin - 1])) fin--;
-  const lettre = (c) => c !== undefined && /[\p{L}\p{N}’'-]/u.test(c);
+  const lettre = (c) => c !== undefined && DANS_UN_MOT_OU_LIE.test(c);
   while (debut > 0 && lettre(texte[debut - 1]) && lettre(texte[debut])) debut--;
   while (fin < texte.length && lettre(texte[fin]) && lettre(texte[fin - 1])) fin++;
   if (fin - debut < 2) return null;

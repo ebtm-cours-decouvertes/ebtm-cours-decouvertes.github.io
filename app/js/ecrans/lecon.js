@@ -30,7 +30,7 @@ import { marquerOnglet } from "../navigation/routeur.js";
 import { prendreNoteAMontrer } from "../notes/fenetre.js";
 import { retourNotes } from "../notes/liste.js";
 import { montrerNoteDansLecon, peindreNotes } from "../notes/passages.js";
-import { echapper, html, insecable } from "../outils/html.js";
+import { DANS_UN_MOT, echapper, html, insecable } from "../outils/html.js";
 import { LOUPE } from "../outils/icones.js";
 import { enumerer, langueCourante, t } from "../outils/textes.js";
 
@@ -60,13 +60,15 @@ export async function afficherLecon(numero, ongletDemande) {
             ${t("lecon.titreOngletLecon", { numero: lecon.numero, titre: echapper(lecon.titre), onglet: NOMS_ONGLETS[onglet] })}
           </h1>`;
 
+  const panneauDOnglet = disponibles.length > 1 ? 'role="tabpanel" aria-labelledby="onglet-lecture"' : "";
+
   const rangeeEnPlace = zoneOnglets.querySelector(`.onglets[data-lecon="${numero}"]`);
 
   afficherDans(
     html`
         ${enTete}
 
-        <section id="panneau-lecture" class="panneau" role="tabpanel" aria-labelledby="onglet-lecture" data-lecon="${numero}" ${onglet !== "lecture" ? "hidden" : ""}>
+        <section id="panneau-lecture" class="panneau" ${panneauDOnglet} data-lecon="${numero}" ${onglet !== "lecture" ? "hidden" : ""}>
           ${rendreLecture(lecon, numero, dernier === "lecture")}
         </section>
         ${
@@ -228,8 +230,10 @@ export function rendreBloc(bloc, adresse) {
   }
 }
 
+const MOT = new RegExp(`[\\p{L}\\p{N}][${DANS_UN_MOT}]*(?:[’'-][\\p{L}\\p{N}][${DANS_UN_MOT}]*)*`, "gu");
+
 function premieresLettres(texte) {
-  return texte.replace(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu, (mot) => mot[0]);
+  return texte.replace(MOT, (mot) => mot[0]);
 }
 
 function rendreVersets(lecon) {
