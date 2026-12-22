@@ -73,6 +73,48 @@ test("2 · Navigation et transitions", "barre du bas : les quatre onglets et le 
   t.verifier((await page.evaluate(() => location.hash.replace(/^#\/?$/, ""))) === "", `depuis Plus, le retour mène à ${await page.evaluate(() => location.hash)} au lieu de l'accueil`);
 });
 
+// Une bulle qui glisse et s'étire à la fois attendait parfois 0,4 s sur l'ancien onglet, sur
+// l'iPhone de Sébastien (vidéo du 22 décembre 2026) : Safari traite ensemble les déplacements
+// d'un même élément. Chrome n'a pas ce défaut ; on contrôle donc la construction : la bulle
+// glisse, son dessin s'étire, et aucun élément ne porte deux de ces mouvements.
+test("2 · Navigation et transitions", "bulles : un seul mouvement par élément", async (t) => {
+  const page = await t.page();
+  // Les mouvements en cours juste après le toucher, rangés par élément (et pseudo-élément).
+  const mouvements = (declencheur) =>
+    page.evaluate(async (selecteur) => {
+      document.querySelector(selecteur).click();
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      const parElement = new Map();
+      for (const animation of document.getAnimations()) {
+        const { target, pseudoElement } = animation.effect;
+        const classe = target.classList[0] || target.tagName;
+        if (!/bulle/.test(classe)) continue;
+        const nom = classe + (pseudoElement || "");
+        const proprietes = animation.effect.getKeyframes().flatMap((k) => Object.keys(k));
+        const deplacements = ["translate", "scale", "rotate", "transform"].filter((p) => proprietes.includes(p));
+        parElement.set(nom, [...new Set([...(parElement.get(nom) || []), ...deplacements])]);
+      }
+      return Object.fromEntries(parElement);
+    }, declencheur);
+  const enDouble = (releve) => Object.entries(releve).filter(([, liste]) => liste.length > 1);
+  const cas = [
+    ["/eglise", '#navigation [data-onglet="/"]', "barre du bas", "navigation__bulle"],
+    ["/lecon/1", "#onglet-questions", "onglets d'une leçon", "bandeau-bulle"],
+  ];
+  for (const [ecran, bouton, nom, bulle] of cas) {
+    await aller(page, ecran);
+    const releve = await mouvements(bouton);
+    t.verifier((releve[bulle] || []).includes("translate"), `${nom} : la bulle ne glisse pas (${JSON.stringify(releve)})`);
+    t.verifier((releve[`${bulle}::before`] || []).includes("scale"), `${nom} : la bulle ne s'étire pas (${JSON.stringify(releve)})`);
+    for (const [element, liste] of enDouble(releve)) t.defaut(`${nom} : ${element} porte plusieurs mouvements (${liste.join(", ")})`);
+    await repos(page);
+  }
+  // Témoin : l'étirement remis sur la bulle elle-même, comme avant, doit être repéré.
+  await page.addStyleTag({ content: ".navigation__bulle--bouge { animation: etirer 0.4s ease-out; }" });
+  await aller(page, "/eglise");
+  t.verifier(enDouble(await mouvements('#navigation [data-onglet="/"]')).length === 1, "le contrôle ne repère pas deux mouvements remis exprès sur la bulle");
+});
+
 test("2 · Navigation et transitions", "Versets et Questions : la rangée reste, la barre du bas part en descendant", async (t) => {
   // Choix de Sébastien le 2 décembre 2026 (vidéo « barres-quatre-options ») : en descendant, la
   // barre du bas part dans les trois onglets ; la rangée Lecture / Versets / Questions seulement

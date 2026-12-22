@@ -3,7 +3,7 @@
 
 import fs from "node:fs";
 import path from "node:path";
-import { APP, BASE, ETAT_REMPLI, INDEX, NOMBRE_DE_LANGUES, abimerModule, aller, controlerSante, etatEnregistre, inspecter, pause, recharger, repos, retour, test, toucher } from "./outil.mjs";
+import { APP, BASE, CLE, ETAT_REMPLI, INDEX, NOMBRE_DE_LANGUES, abimerModule, aller, controlerSante, etatEnregistre, inspecter, pause, recharger, repos, retour, test, toucher } from "./outil.mjs";
 
 // ---------------------------------------------------------------------------
 // Famille 3 — réponses, progression, réglages
@@ -336,7 +336,11 @@ async function defautsDeLaPlaceLue(t, numero, { abimer = false } = {}) {
   if (!pose()) return { page, pose: false, defauts: [] };
   const defauts = [];
   await page.evaluate(() => window.scrollTo(0, Math.round(document.body.scrollHeight / 2)));
-  await pause(1200);
+  // La place s'enregistre un peu après l'arrêt du défilement (mesuré en ligne : entre 1 et 2 s
+  // quand le téléphone est occupé). On l'attend, quatre secondes au plus, plutôt qu'un délai fixe.
+  await page
+    .waitForFunction(([cle, lecture]) => typeof ((JSON.parse(localStorage.getItem(cle) || "{}").lectures || {})[lecture]) === "number", [CLE, `${numero}/lecture`], { timeout: 4000 })
+    .catch(() => {});
   const lu = await blocLu(page);
   const retenue = (((await etatEnregistre(page)) || {}).lectures || {})[`${numero}/lecture`];
   if (typeof retenue !== "number") defauts.push(`au milieu de la leçon ${numero}, aucune place de lecture n'est retenue`);
